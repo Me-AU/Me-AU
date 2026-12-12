@@ -29,7 +29,7 @@
 
 ## Engineering case studies
 
-The [engineering collection](https://github.com/Me-AU/engineering-case-studies) documents nineteen projects with architecture diagrams, sample inputs and outputs, and verification notes.
+The [engineering collection](https://github.com/Me-AU/engineering-case-studies) documents twenty-one projects with architecture diagrams, sample inputs and outputs, and verification notes.
 
 | Work | Cases |
 |---|---|
@@ -40,6 +40,7 @@ The [engineering collection](https://github.com/Me-AU/engineering-case-studies) 
 | Visual and workflow review | [Image regions](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/image-region-extraction.md) · [Pixel masks](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/segmentation-labels.md) · [Draft history](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/visual-review-workspace.md) |
 | Time series and simulation | [Market screen](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/market-research-dashboard.md) · [Signal modeling](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/industrial-signal-modeling.md) · [Parking flow](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/parking-flow-simulation.md) |
 | Provenance and inventory | [Candidate checks](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/candidate-provenance.md) · [Size-level stock](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/size-level-inventory.md) |
+| Vision integration | [Action-segmentation batching](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/action-segmentation-batching.md) · [Python 3 renderer compatibility](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/renderer-python3.md) |
 
 ## Reproducible data demos
 
