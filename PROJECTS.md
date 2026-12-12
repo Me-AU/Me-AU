@@ -2,7 +2,7 @@
 
 [Back to profile](https://github.com/Me-AU)
 
-[Read selected case studies](CASE-STUDIES.md)
+[Read selected case studies](CASE-STUDIES.md) · [Run the work samples](WORK-SAMPLES.md)
 
 ## Research and geometric learning
 

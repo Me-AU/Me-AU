@@ -1,13 +1,33 @@
 # Syed Ahsan Ullah Tanweer
 
-I'm an AI and software engineer and technical co-founder at GeMorph. I build applied research prototypes, software products, and data pipelines through startup and freelance work. I graduated in Software Engineering from NUST SEECS in 2025.
+**AI and software engineer · Technical co-founder at GeMorph · Independent engineering work**
+
+I build systems that turn messy inputs into things people can use, from research experiments with 3D geometry to products and data pipelines. At GeMorph, I work across research and product engineering. My freelance work has focused on data collection, workflow automation, and building for runs that can fail and resume.
+
+I graduated in Software Engineering from NUST SEECS in 2025.
+
+[Project index](PROJECTS.md) · [Case studies](CASE-STUDIES.md) · [Reproducible examples](WORK-SAMPLES.md) · [LinkedIn](https://www.linkedin.com/in/ahsan-ullah-tanweer/)
 
 ## Selected work
 
-| Project | My work |
-|---|---|
-| [GeMorph research prototype](CASE-STUDIES.md#gemorph-final-year-research-prototype) | Three-person final-year research project at NUST exploring genomic data and 3D facial modeling. |
-| [Pricegram](CASE-STUDIES.md#pricegram) | Crawlers and data pipelines for a team product that compared prices across online stores. |
-| [SpiralNet++ adaptation](CASE-STUDIES.md#spiralnet-and-3d-cgan-adaptations) | Changes to reconstruction, data loading, and utilities in an upstream mesh learning implementation. |
+### GeMorph · From a research question to a prototype
 
-[Browse the project index](PROJECTS.md)
+Our three-person NUST team explored how genomic data relates to 3D facial modeling. The work brought together data preparation, mesh representations, and model experiments. I worked on the prototype as part of the student team and now serve as a technical co-founder at GeMorph. [NUST lab record](https://vision.seecs.edu.pk/projects/gemorph-generating-3d-facial-models-genomic) · [Case study](CASE-STUDIES.md#gemorph-final-year-research-prototype)
+
+### Pricegram · The data behind a comparison product
+
+I worked on the crawlers and data pipeline in a team product for comparing prices across stores. I helped separate product discovery from detail extraction, organize retailer-specific scripts, and handle failures in browser-driven collection. Pricegram reached the finals of NUST’s FICS 2023 program. [Crawler](https://github.com/Me-AU/pricegram-crawler) · [Case study](CASE-STUDIES.md#pricegram)
+
+### Geometric learning · Making model behavior easier to check
+
+I adapted SpiralNet++ for reconstruction experiments and worked on a PyTorch implementation of paired 3D generation. The public work shows changes to mesh reconstruction, data loading, and model code. The accompanying CPU checks use known inputs to verify evaluation behavior and model interfaces. [Forks and results](CASE-STUDIES.md#spiralnet-and-3d-cgan-adaptations) · [Reproduce the checks](WORK-SAMPLES.md#geometry-adaptation-checks)
+
+## Try the work
+
+- **Recover an interrupted batch.** Run a checkpoint-and-resume workflow with Python and SQLite. The sample shows what was already processed, what remains, and why a repeat run does not duplicate output. [Batch Recovery](https://github.com/Me-AU/batch-recovery-demo)
+- **See exactly what changed.** Compare two parcel snapshots and inspect the resulting additions, removals, and field-level differences. [Parcel Snapshot Diff](https://github.com/Me-AU/parcel-snapshot-diff)
+- **Locate a mesh-fit error.** The example below uses an invented triangulated surface with a known local deformation. The error map shows where the fit differs and the verification notes explain what the checks establish. [Geometry work sample](WORK-SAMPLES.md#locating-error-in-a-mesh-fit)
+
+[![Synthetic mesh fit visual showing a reference triangulated surface, the fitted surface, and a heatmap of the localized error](assets/mesh-fit-preview.png)](WORK-SAMPLES.md#locating-error-in-a-mesh-fit)
+
+For more software and applied vision work, browse the [project index](PROJECTS.md).
