@@ -1,0 +1,37 @@
+# Project index
+
+[Back to profile](https://github.com/Me-AU)
+
+[Read selected case studies](CASE-STUDIES.md)
+
+## Research and geometric learning
+
+| Project | Work |
+|---|---|
+| [GeMorph final-year project](https://vision.seecs.edu.pk/projects/gemorph-generating-3d-facial-models-genomic) | Three-person NUST team prototype exploring genomic data and 3D facial modeling. I participated as a student team member. [Repository](https://github.com/Me-AU/GeMorph) |
+| [SpiralNet++ adaptation](https://github.com/Me-AU/spiralnet_plus) | Changes to reconstruction, data-loading, and supporting utilities in an existing mesh learning implementation. [Upstream](https://github.com/sw-gong/spiralnet_plus) |
+| [3D-CGAN adaptation](https://github.com/Me-AU/3D-CGAN) | Experimental changes to a PyTorch generator/discriminator implementation and its notebook and utilities. [Upstream](https://github.com/cihanongun/3D-CGAN) |
+
+## Applied vision projects
+
+| Project | Work |
+|---|---|
+| [VisionRD AI Hackathon 2024](https://github.com/Me-AU/VRD-AI-Hackathon24) | Contributions to a hackathon computer-vision repository with a model backbone and data loaders. [Upstream](https://github.com/visionrd-ai/AI-Hackathon24) |
+| [Bridge-Prompt adaptation](https://github.com/Me-AU/Bridge-Prompt) | A contribution to an existing approach to recognizing the order of actions in instructional videos. [Upstream](https://github.com/ttlmh/Bridge-Prompt) |
+
+## Products and systems
+
+| Project | Work |
+|---|---|
+| [Pricegram](https://github.com/Me-AU/pricegram) | Team product for price comparison. I contributed crawler and data-pipeline work. [Crawler source](https://github.com/Me-AU/pricegram-crawler) |
+| [CloudSnap](https://github.com/Me-AU/CloudSnap) | Team photo-gallery project. I built the Node.js usage-monitoring component, which records usage and exposes a separate email alert endpoint. [Service source](https://github.com/Me-AU/usage-monitoring-microservice) |
+
+## University projects and exercises
+
+| Project | Work |
+|---|---|
+| [OpenHouseManagement](https://github.com/Me-AU/OpenHouseManagement) | Laravel and Blade application covering parts of the NUST SEECS evaluation workflow. |
+| [SemesterScribe](https://github.com/Me-AU/SemesterScribe) | E-book catalog prototype using React, Express, and Mongoose. |
+| [Data engineering exercises](https://github.com/Me-AU/data-eng-tasks) | SQL, MongoDB, and feature engineering exercises. |
+| [Sorting algorithm comparison](https://github.com/Me-AU/DAA-compare-sorting-algos) | Python implementations of nine sorting algorithms with a comparison report. |
+| [PHP web spider](https://github.com/Me-AU/web-crawler) | A small PHP web crawler with a form for supplying a starting URL. |
