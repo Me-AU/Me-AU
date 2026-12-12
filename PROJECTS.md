@@ -29,7 +29,7 @@
 
 ## Engineering case studies
 
-The [engineering collection](https://github.com/Me-AU/engineering-case-studies) documents eleven projects with architecture diagrams, sample inputs and outputs, and verification notes.
+The [engineering collection](https://github.com/Me-AU/engineering-case-studies) documents nineteen projects with architecture diagrams, sample inputs and outputs, and verification notes.
 
 | Work | Cases |
 |---|---|
@@ -37,6 +37,9 @@ The [engineering collection](https://github.com/Me-AU/engineering-case-studies) 
 | Collection and recovery | [Restartable batches](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/batch-recovery.md) · [Scheduled collection](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/scheduled-collection.md) · [Transaction histories](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/marketplace-histories.md) |
 | Data preparation and delivery | [Telemetry](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/industrial-telemetry.md) · [Parcel changes](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/parcel-change.md) · [Event normalization](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/event-normalization.md) · [Historical extracts](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/early-data-preparation.md) |
 | Geometric learning tools | [Mesh fit diagnostics](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/mesh-diagnostics.md) |
+| Visual and workflow review | [Image regions](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/image-region-extraction.md) · [Pixel masks](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/segmentation-labels.md) · [Draft history](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/visual-review-workspace.md) |
+| Time series and simulation | [Market screen](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/market-research-dashboard.md) · [Signal modeling](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/industrial-signal-modeling.md) · [Parking flow](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/parking-flow-simulation.md) |
+| Provenance and inventory | [Candidate checks](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/candidate-provenance.md) · [Size-level stock](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/size-level-inventory.md) |
 
 ## Reproducible data demos
 

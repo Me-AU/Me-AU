@@ -28,7 +28,9 @@ I adapted SpiralNet++ for reconstruction experiments and worked on a PyTorch imp
 - **Recover an interrupted collection.** Partition a long-running batch and resume from committed results. [Restartable data collection](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/batch-recovery.md)
 - **Take an intake request through to a report.** Follow a submission through the app, API, persisted state, and result retrieval. [Intake to report](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/prototype-to-report.md)
 
-[Browse all 11 engineering case studies](https://github.com/Me-AU/engineering-case-studies) · [Research and team project write-ups](CASE-STUDIES.md)
+[Browse all 19 engineering case studies](https://github.com/Me-AU/engineering-case-studies) · [Research and team project write-ups](CASE-STUDIES.md)
+
+Two illustrated examples show how the results can be inspected directly. [Market screening chart](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/market-research-dashboard.md) · [Pixel-level annotation masks](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/segmentation-labels.md)
 
 ## Try the work
 
