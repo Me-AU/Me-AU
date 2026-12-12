@@ -26,6 +26,13 @@
 | [Pricegram](https://github.com/Me-AU/pricegram) | Team product for price comparison. I contributed crawler and data-pipeline work. [Crawler source](https://github.com/Me-AU/pricegram-crawler) |
 | [CloudSnap](https://github.com/Me-AU/CloudSnap) | Team photo-gallery project. I built the Node.js usage-monitoring component, which records usage and exposes a separate email alert endpoint. [Service source](https://github.com/Me-AU/usage-monitoring-microservice) |
 
+## Reproducible data demos
+
+| Project | Work |
+|---|---|
+| [Batch Recovery](https://github.com/Me-AU/batch-recovery-demo) | Python and SQLite example that resumes an interrupted batch from a saved checkpoint. Includes synthetic records and an interactive walkthrough. |
+| [Parcel Snapshot Diff](https://github.com/Me-AU/parcel-snapshot-diff) | Python example that compares two synthetic parcel exports and reports which records and fields changed. |
+
 ## University projects and exercises
 
 | Project | Work |
