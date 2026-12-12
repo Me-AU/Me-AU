@@ -23,7 +23,7 @@ python -B geometry-smoke-check.py PATH_TO_SPIRALNET_CLONE PATH_TO_3D_CGAN_CLONE 
 
 ![A reference mesh, a perturbed fit, and an error map highlighting the perturbed region](assets/mesh-fit-preview.png)
 
-This example starts with an invented triangulated surface, applies a known local deformation, and calculates the Euclidean displacement at each corresponding vertex. The map identifies where the fit changed. Summary error metrics give context about magnitude, and the distribution keeps a concentrated defect visible.
+This example starts with an invented triangulated surface, applies a known local deformation, and calculates the Euclidean displacement at each corresponding vertex. The map identifies where the fit changed. Summary error metrics give context about magnitude, and the distribution keeps a concentrated defect visible. The [Mesh Fit Diagnostics repository](https://github.com/Me-AU/mesh-fit-diagnostics) includes a CLI, sample OBJ files, and tests for known offsets and topology mismatch.
 
 Run the [example generator](mesh-fit-preview.py) with Python, NumPy, and Matplotlib to reproduce the figure:
 

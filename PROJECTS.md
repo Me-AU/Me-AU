@@ -11,6 +11,7 @@
 | [GeMorph final-year project](https://vision.seecs.edu.pk/projects/gemorph-generating-3d-facial-models-genomic) | Three-person NUST team prototype exploring genomic data and 3D facial modeling. I participated as a student team member. [Repository](https://github.com/Me-AU/GeMorph) |
 | [SpiralNet++ adaptation](https://github.com/Me-AU/spiralnet_plus) | Changes to reconstruction, data-loading, and supporting utilities in an existing mesh learning implementation. [Upstream](https://github.com/sw-gong/spiralnet_plus) |
 | [3D-CGAN adaptation](https://github.com/Me-AU/3D-CGAN) | Experimental changes to a PyTorch generator/discriminator implementation and its notebook and utilities. [Upstream](https://github.com/cihanongun/3D-CGAN) |
+| [Mesh Fit Diagnostics](https://github.com/Me-AU/mesh-fit-diagnostics) | Standalone Python tool that compares corresponding mesh vertices, reports where a fit differs, and includes synthetic fixtures and a reproducible visualization. |
 
 ## Applied vision projects
 
