@@ -1,6 +1,6 @@
 # Selected project case studies
 
-[Project index](PROJECTS.md) · [GitHub profile](https://github.com/Me-AU)
+[Project index](PROJECTS.md) · [GitHub profile](https://github.com/Me-AU) · [Engineering case studies](https://github.com/Me-AU/engineering-case-studies)
 
 ## GeMorph final-year research prototype
 

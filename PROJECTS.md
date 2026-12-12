@@ -27,6 +27,17 @@
 | [Pricegram](https://github.com/Me-AU/pricegram) | Team product for price comparison. I contributed crawler and data-pipeline work. [Crawler source](https://github.com/Me-AU/pricegram-crawler) |
 | [CloudSnap](https://github.com/Me-AU/CloudSnap) | Team photo-gallery project. I built the Node.js usage-monitoring component, which records usage and exposes a separate email alert endpoint. [Service source](https://github.com/Me-AU/usage-monitoring-microservice) |
 
+## Engineering case studies
+
+The [engineering collection](https://github.com/Me-AU/engineering-case-studies) documents eleven projects with architecture diagrams, sample inputs and outputs, and verification notes.
+
+| Work | Cases |
+|---|---|
+| Evidence and product workflows | [Evidence retrieval and review](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/evidence-review.md) · [Intake to report](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/prototype-to-report.md) · [Inbox triage](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/inbox-workflow.md) |
+| Collection and recovery | [Restartable batches](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/batch-recovery.md) · [Scheduled collection](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/scheduled-collection.md) · [Transaction histories](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/marketplace-histories.md) |
+| Data preparation and delivery | [Telemetry](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/industrial-telemetry.md) · [Parcel changes](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/parcel-change.md) · [Event normalization](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/event-normalization.md) · [Historical extracts](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/early-data-preparation.md) |
+| Geometric learning tools | [Mesh fit diagnostics](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/mesh-diagnostics.md) |
+
 ## Reproducible data demos
 
 | Project | Work |

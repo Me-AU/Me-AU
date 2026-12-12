@@ -6,7 +6,7 @@ I build systems that turn messy inputs into things people can use, from research
 
 I graduated in Software Engineering from NUST SEECS in 2025.
 
-[Project index](PROJECTS.md) · [Case studies](CASE-STUDIES.md) · [Reproducible examples](WORK-SAMPLES.md) · [LinkedIn](https://www.linkedin.com/in/ahsan-ullah-tanweer/)
+[Project index](PROJECTS.md) · [Engineering case studies](https://github.com/Me-AU/engineering-case-studies) · [Reproducible examples](WORK-SAMPLES.md) · [LinkedIn](https://www.linkedin.com/in/ahsan-ullah-tanweer/)
 
 ## Selected work
 
@@ -21,6 +21,14 @@ I worked on the crawlers and data pipeline in a team product for comparing price
 ### Geometric learning · Making model behavior easier to check
 
 I adapted SpiralNet++ for reconstruction experiments and worked on a PyTorch implementation of paired 3D generation. The public work shows changes to mesh reconstruction, data loading, and model code. The accompanying CPU checks use known inputs to verify evaluation behavior and model interfaces. [Forks and results](CASE-STUDIES.md#spiralnet-and-3d-cgan-adaptations) · [Reproduce the checks](WORK-SAMPLES.md#geometry-adaptation-checks)
+
+## From the engineering case studies
+
+- **Ground an answer in its sources.** Review which record supports a finding and see how the answer changes when a cause remains unknown. [Evidence retrieval and review](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/evidence-review.md)
+- **Recover an interrupted collection.** Partition a long-running batch and resume from committed results. [Restartable data collection](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/batch-recovery.md)
+- **Take an intake request through to a report.** Follow a submission through the app, API, persisted state, and result retrieval. [Intake to report](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/prototype-to-report.md)
+
+[Browse all 11 engineering case studies](https://github.com/Me-AU/engineering-case-studies) · [Research and team project write-ups](CASE-STUDIES.md)
 
 ## Try the work
 
