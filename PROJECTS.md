@@ -58,7 +58,7 @@ The [engineering collection](https://github.com/Me-AU/engineering-case-studies) 
 | Project | Work |
 |---|---|
 | [OpenHouseManagement](https://github.com/Me-AU/OpenHouseManagement) | Laravel and Blade application covering parts of the NUST SEECS evaluation workflow. |
-| [SemesterScribe](https://github.com/Me-AU/SemesterScribe) | E-book catalog prototype using React, Express, and Mongoose. |
-| [Data engineering exercises](https://github.com/Me-AU/data-eng-tasks) | SQL, MongoDB, and feature engineering exercises. |
-| [Sorting algorithm comparison](https://github.com/Me-AU/DAA-compare-sorting-algos) | Python implementations of nine sorting algorithms with a comparison report. |
+| [SemesterScribe](CASE-STUDIES.md#semesterscribe) | E-book catalog prototype using React, Express, and Mongoose. |
+| Data engineering exercises | SQL, MongoDB, and feature engineering exercises. |
+| Sorting algorithm comparison | Python implementations of nine sorting algorithms with a comparison report. |
 | [PHP web spider](https://github.com/Me-AU/web-crawler) | A small PHP web crawler with a form for supplying a starting URL. |

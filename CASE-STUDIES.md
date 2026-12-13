@@ -42,4 +42,4 @@ The application models parts of the NUST SEECS evaluation workflow. The routes c
 
 **E-book catalog · React, Express and MongoDB · University project**
 
-SemesterScribe is a full-stack e-book catalog prototype. The React interface browses book records, and the Express API uses Mongoose to store and update metadata such as title, author, and publication year. [Project repository](https://github.com/Me-AU/SemesterScribe)
+SemesterScribe is a full-stack e-book catalog prototype. The React interface browses book records, and the Express API uses Mongoose to store and update metadata such as title, author, and publication year.
