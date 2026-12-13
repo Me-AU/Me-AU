@@ -8,7 +8,7 @@
 
 GeMorph was a three-person final-year project exploring the relationship between genomic data and 3D facial modeling. I worked on the prototype as a student team member. The project brought together work on data preparation, facial geometry and model experiments. The NUST Vision and Image Processing Lab page records the project and credits the team. [NUST lab project](https://vision.seecs.edu.pk/projects/gemorph-generating-3d-facial-models-genomic) · [Project repository](https://github.com/Me-AU/GeMorph)
 
-A geometry-only work sample walks through how I generated a reference shape from aligned meshes. A standalone script runs with invented triangles. [Reference mesh case and demo](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/mesh-reference-geometry.md)
+My geometry work included building a reference shape from aligned meshes and preparing materials for mesh surfaces. In related product work, I contributed to a Flutter app and FastAPI backend that exposed intake, progress, and report retrieval. The public project page shows how these workstreams fit together. The geometry demo runs with invented triangles. [Project workflow](https://github.com/Me-AU/GeMorph#how-the-work-fits-together) · [Reference mesh demo](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/mesh-reference-geometry.md) · [Intake-to-report case](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/prototype-to-report.md)
 
 ## Pricegram
 

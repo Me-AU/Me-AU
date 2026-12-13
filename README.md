@@ -12,7 +12,7 @@ I graduated in Software Engineering from NUST SEECS in 2025.
 
 ### GeMorph · From a research question to a prototype
 
-Our three-person NUST team explored how genomic data relates to 3D facial modeling. The work brought together data preparation, mesh representations, and model experiments. I worked on the prototype as part of the student team and now serve as a technical co-founder at GeMorph. [NUST lab record](https://vision.seecs.edu.pk/projects/gemorph-generating-3d-facial-models-genomic) · [Case study](CASE-STUDIES.md#gemorph-final-year-research-prototype)
+Our three-person NUST team explored how genomic data relates to 3D facial modeling. I contributed to the research prototype and now serve as a technical co-founder. The project overview traces the work from data and geometry preparation to prototype evaluation, with a runnable example that builds a reference mesh from invented shapes. [GeMorph project overview](https://github.com/Me-AU/GeMorph) · [My contribution](CASE-STUDIES.md#gemorph-final-year-research-prototype)
 
 ### Pricegram · The data behind a comparison product
 
