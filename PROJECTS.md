@@ -1,64 +1,64 @@
 # Project index
 
-[Back to profile](https://github.com/Me-AU)
+[Profile](https://github.com/Me-AU) · [Team projects](CASE-STUDIES.md) · [Run the examples](WORK-SAMPLES.md) · [Case library](https://github.com/Me-AU/engineering-case-studies)
 
-[Read selected case studies](CASE-STUDIES.md) · [Run the work samples](WORK-SAMPLES.md)
+**Start with a question.** [Where did a 3D fit move?](#research-and-geometric-learning) · [Which claims still have evidence?](#evidence-and-review) · [What survives a crash?](#reproducible-data-demos)
 
 ## Research and geometric learning
 
-| Project | Work |
-|---|---|
-| [GeMorph final-year project](https://vision.seecs.edu.pk/projects/gemorph-generating-3d-facial-models-genomic) | Three-person NUST team prototype exploring genomic data and 3D facial modeling. I participated as a student team member. [Repository](https://github.com/Me-AU/GeMorph) |
-| [SpiralNet++ adaptation](https://github.com/Me-AU/spiralnet_plus) | Changes to reconstruction, data-loading, and supporting utilities in an existing mesh learning implementation. [Upstream](https://github.com/sw-gong/spiralnet_plus) |
-| [3D-CGAN adaptation](https://github.com/Me-AU/3D-CGAN) | Experimental changes to a PyTorch generator/discriminator implementation and its notebook and utilities. [Upstream](https://github.com/cihanongun/3D-CGAN) |
-| [Mesh Fit Diagnostics](https://github.com/Me-AU/mesh-fit-diagnostics) | Standalone Python tool that compares corresponding mesh vertices, reports where a fit differs, and includes synthetic fixtures and a reproducible visualization. |
+- [GeMorph](https://github.com/Me-AU/GeMorph) · Our [NUST team](https://vision.seecs.edu.pk/projects/gemorph-generating-3d-facial-models-genomic) studied 3D facial modeling. Explore the [research workstreams](https://github.com/Me-AU/GeMorph/blob/main/RESEARCH.md), [reference shapes](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/mesh-reference-geometry.md) and [UV materials](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/geometry-surface-preparation.md). Follow [one request from receipt to report](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/prototype-to-report.md) in a recreated app.
+- [Mesh Fit Diagnostics](https://github.com/Me-AU/mesh-fit-diagnostics) · [Locate a concentrated error](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/mesh-diagnostics.md) that almost disappears in the average across a surface.
+- [SpiralNet++](https://github.com/Me-AU/spiralnet_plus) and [3D-CGAN](https://github.com/Me-AU/3D-CGAN) · My adaptations cover reconstruction evaluation and model interfaces. [Run the CPU checks](WORK-SAMPLES.md#geometry-adaptation-checks) or compare the original [SpiralNet++](https://github.com/sw-gong/spiralnet_plus) and [3D-CGAN](https://github.com/cihanongun/3D-CGAN) implementations.
+- [Renderer compatibility](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/renderer-python3.md) · What a Python 3 loop test establishes before loading a native library.
 
-## Applied vision projects
+## Evidence and review
 
-| Project | Work |
-|---|---|
-| [VisionRD AI Hackathon 2024](https://github.com/Me-AU/VRD-AI-Hackathon24) | Contributions to a hackathon computer-vision repository with a model backbone and data loaders. [Upstream](https://github.com/visionrd-ai/AI-Hackathon24) |
-| [Bridge-Prompt adaptation](https://github.com/Me-AU/Bridge-Prompt) | A contribution to an existing approach to recognizing the order of actions in instructional videos. [Upstream](https://github.com/ttlmh/Bridge-Prompt) |
-
-## Products and systems
-
-| Project | Work |
-|---|---|
-| [Pricegram](https://github.com/Me-AU/pricegram) | Team product for price comparison. I contributed crawler and data-pipeline work. [Crawler source](https://github.com/Me-AU/pricegram-crawler) |
-| [CloudSnap](https://github.com/Me-AU/CloudSnap) | Team photo-gallery project. I built the Node.js usage-monitoring component, which records usage and exposes a separate email alert endpoint. [Service source](https://github.com/Me-AU/usage-monitoring-microservice) |
-
-## Engineering case studies
-
-The [engineering collection](https://github.com/Me-AU/engineering-case-studies) documents thirty-seven projects with architecture diagrams, sample inputs and outputs, and verification notes.
-
-| Work | Cases |
-|---|---|
-| Evidence and product workflows | [Evidence retrieval and review](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/evidence-review.md) · [Intake to report](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/prototype-to-report.md) · [Inbox triage](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/inbox-workflow.md) |
-| Collection and recovery | [Restartable batches](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/batch-recovery.md) · [Scheduled collection](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/scheduled-collection.md) · [Transaction histories](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/marketplace-histories.md) |
-| Data preparation and delivery | [Telemetry](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/industrial-telemetry.md) · [Parcel changes](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/parcel-change.md) · [Event normalization](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/event-normalization.md) · [Historical extracts](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/early-data-preparation.md) |
-| Geometric learning tools | [Mesh fit diagnostics](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/mesh-diagnostics.md) |
-| Visual and workflow review | [Image regions](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/image-region-extraction.md) · [Pixel masks](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/segmentation-labels.md) · [Draft history](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/visual-review-workspace.md) |
-| Time series and simulation | [Market screen](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/market-research-dashboard.md) · [Signal modeling](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/industrial-signal-modeling.md) · [Parking flow](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/parking-flow-simulation.md) |
-| Provenance and inventory | [Candidate checks](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/candidate-provenance.md) · [Size-level stock](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/size-level-inventory.md) |
-| Vision integration | [Action-segmentation batching](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/action-segmentation-batching.md) · [Python 3 renderer compatibility](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/renderer-python3.md) · [Geometry surface preparation](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/geometry-surface-preparation.md) · [Reference mesh demo](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/mesh-reference-geometry.md) |
-| Document and data review | [Coursework retrieval](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/coursework-document-retrieval.md) · [Publication-date audit](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/publication-date-audit.md) · [Incremental exports](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/recurring-record-exports.md) |
-| Product and annotation data | [Electronics comparison](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/comparison-records.md) · [Aerial annotation overlap](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/aerial-annotation-overlap.md) |
-| Freelance product and delivery | [Sports feed MVP](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/sports-feed-mvp.md) · [Python training](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/teaching-automation.md) · [Website capture](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/capture-run-accounting.md) · [Regional reports](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/regional-listing-reports.md) · [Model specifications](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/model-specification-tables.md) |
-| Freelance research operations | [Directory identity](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/directory-identity.md) · [Opportunity research](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/opportunity-research-joins.md) · [Contextual review](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/contextual-record-review.md) · [Response ledger](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/campaign-response-ledger.md) |
+- [Claim Evidence Tracer](https://github.com/Me-AU/claim-evidence-tracer) · [Remove a source or introduce a conflict](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/evidence-review.md). The example keeps the timing of a delay separate from its disputed cause.
+- [Coursework retrieval](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/coursework-document-retrieval.md) · Trace a mocked search result back to the passage supplied to an assistant.
+- [Inbox and calendar](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/inbox-workflow.md) · See how a meeting option expires in a minute. The walkthrough exposes a scheduling bug.
+- [Visual drafts](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/visual-review-workspace.md) · Inspect two alternatives and the selected revision in a recreated review session.
 
 ## Reproducible data demos
 
-| Project | Work |
-|---|---|
-| [Batch Recovery](https://github.com/Me-AU/batch-recovery-demo) | Python and SQLite example that resumes an interrupted batch from a saved checkpoint. Includes synthetic records and an interactive walkthrough. |
-| [Parcel Snapshot Diff](https://github.com/Me-AU/parcel-snapshot-diff) | Python example that compares two synthetic parcel exports and reports which records and fields changed. |
+- [Batch Recovery](https://github.com/Me-AU/batch-recovery-demo) · [Find the restart point](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/batch-recovery.md) after a writer exits in the middle of a transaction.
+- [Persistent Job Scheduler](https://github.com/Me-AU/persistent-job-scheduler) · [Replay two missed time slots](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/scheduled-collection.md) while skipping items already saved.
+- [Parcel Snapshot Diff](https://github.com/Me-AU/parcel-snapshot-diff) · [Compare equal-length exports](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/parcel-change.md) with additions, removals and two field changes. In a separate [interactive export](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/recurring-record-exports.md), take a source offline.
+- [Telemetry Baselines](https://github.com/Me-AU/telemetry-baselines) · [Keep gaps visible](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/industrial-telemetry.md) and [compare estimates at the same observation time](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/industrial-signal-modeling.md) on a simulated day.
+
+## Applied vision projects
+
+- [VisionRD AI Hackathon](https://github.com/Me-AU/VRD-AI-Hackathon24) · My training notebook exercises the team loader. [See which frames count toward the loss](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/action-segmentation-batching.md). [Original project](https://github.com/visionrd-ai/AI-Hackathon24)
+- [Bridge-Prompt](https://github.com/Me-AU/Bridge-Prompt) · My loader experiment orders frame numbers and repeats the final frame of a short clip. [Original project](https://github.com/ttlmh/Bridge-Prompt)
+- [Room masks](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/segmentation-labels.md) · Check pixel IDs against a legend. Compare [overlapping boxes in one image](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/image-region-extraction.md) with [annotations across neighboring aerial tiles](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/aerial-annotation-overlap.md).
+
+## Products and systems
+
+- [Pricegram](https://github.com/Me-AU/pricegram) · I worked on collection for a team comparison product. [Try the crawler example](https://github.com/Me-AU/pricegram-crawler) and see how [shipping, condition and warranty](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/comparison-records.md) affect the comparison.
+- [CloudSnap](https://github.com/Me-AU/CloudSnap) · I built the [usage service](https://github.com/Me-AU/usage-monitoring-microservice). Its offline test shows why an HTTP success response cannot prove an alert arrived.
+- [Market dashboard](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/market-research-dashboard.md) · Step through six fictional observations to see when a filter changes.
+- [Sports feed planning](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/sports-feed-mvp.md) · Trace two input formats into a small prototype specification.
+- [Parking simulation](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/parking-flow-simulation.md) · Work out one driver's wait by hand.
+
+## Engineering case studies
+
+The [full collection](https://github.com/Me-AU/engineering-case-studies) groups 37 cases by what you can run, inspect or read. These shorter examples use invented records to explain decisions from project work.
+
+### Reconciling records
+
+- **Identity** · [Normalize a directory key](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/directory-identity.md), [preserve competing matches](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/candidate-provenance.md) and [merge extracts without losing a conflict](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/early-data-preparation.md).
+- **Time** · [Handle an ambiguous event date](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/event-normalization.md), [reconcile a fallback date lookup](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/publication-date-audit.md) and [separate transactions from retry attempts](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/marketplace-histories.md).
+- **Coverage** · [Account for failed captures](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/capture-run-accounting.md), [count listings across regions](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/regional-listing-reports.md), [compare size-level stock](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/size-level-inventory.md) and [preserve gaps in model specifications](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/model-specification-tables.md).
+
+### Research and communication
+
+- **Evidence** · [Enrich postings in their original order](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/opportunity-research-joins.md) and [keep each comment with its parent](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/contextual-record-review.md).
+- **Outreach** · [Associate a response with the right invitation](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/campaign-response-ledger.md).
+- **Teaching** · [Decode a fictional message in Python](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/teaching-automation.md) and handle a missing header.
 
 ## University projects and exercises
 
-| Project | Work |
-|---|---|
-| [OpenHouseManagement](https://github.com/Me-AU/OpenHouseManagement) | Laravel and Blade application covering parts of the NUST SEECS evaluation workflow. |
-| [SemesterScribe](CASE-STUDIES.md#semesterscribe) | E-book catalog prototype using React, Express, and Mongoose. |
-| Data engineering exercises | SQL, MongoDB, and feature engineering exercises. |
-| Sorting algorithm comparison | Python implementations of nine sorting algorithms with a comparison report. |
-| [PHP web spider](https://github.com/Me-AU/web-crawler) | A small PHP web crawler with a form for supplying a starting URL. |
+- [OpenHouseManagement](https://github.com/Me-AU/OpenHouseManagement) · Laravel and Blade views for evaluator preferences and assigned projects at NUST SEECS.
+- [SemesterScribe](CASE-STUDIES.md#semesterscribe) · A React catalog with an Express API and Mongoose book records.
+- **Data engineering** · SQL query plans, MongoDB schema validation and feature encoding.
+- **Sorting algorithms** · Nine Python implementations and a comparison report.
+- [PHP web spider](https://github.com/Me-AU/web-crawler) · A form accepts a starting URL for a small crawler.

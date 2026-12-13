@@ -1,45 +1,44 @@
 # Selected project case studies
 
-[Project index](PROJECTS.md) · [GitHub profile](https://github.com/Me-AU) · [Engineering case studies](https://github.com/Me-AU/engineering-case-studies)
+[Profile](README.md) · [All projects](PROJECTS.md) · [Run the examples](WORK-SAMPLES.md) · [Engineering notes](https://github.com/Me-AU/engineering-case-studies)
 
 ## GeMorph final-year research prototype
 
-**3D facial modeling · NUST SEECS · Team research**
+**Which part of a 3D reconstruction changed?** With a single average, a small area can move substantially and still look acceptable. I worked on ways to inspect the surface point by point.
 
-GeMorph was a three-person final-year project exploring the relationship between genomic data and 3D facial modeling. I worked on the prototype as a student team member. The project brought together work on data preparation, facial geometry and model experiments. The NUST Vision and Image Processing Lab page records the project and credits the team. [NUST lab project](https://vision.seecs.edu.pk/projects/gemorph-generating-3d-facial-models-genomic) · [Project repository](https://github.com/Me-AU/GeMorph)
+Our three-person [NUST SEECS team](https://vision.seecs.edu.pk/projects/gemorph-generating-3d-facial-models-genomic) explored the relationship between genomic information and 3D facial shape. My geometry work included [building a reference shape](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/mesh-reference-geometry.md), [assigning surface materials](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/geometry-surface-preparation.md) and evaluating mesh differences. On the [synthetic error map](https://github.com/Me-AU/mesh-fit-diagnostics) a peak of 0.22 sits behind a mean of 0.013. These are controlled offsets on an invented surface.
 
-My geometry work included building a reference shape from aligned meshes and preparing materials for mesh surfaces. In related product work, I contributed to a Flutter app and FastAPI backend that exposed intake, progress, and report retrieval. The public project page shows how these workstreams fit together. The geometry demo runs with invented triangles. [Project workflow](https://github.com/Me-AU/GeMorph#how-the-work-fits-together) · [Research workstreams](https://github.com/Me-AU/GeMorph/blob/main/RESEARCH.md) · [Reference mesh demo](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/mesh-reference-geometry.md) · [Intake-to-report case](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/prototype-to-report.md)
+I also worked on the Flutter client, FastAPI backend and submission and report tests. A user can check the original request until the result is ready. The [recreated screens](https://github.com/Me-AU/GeMorph#from-research-to-a-product-workflow) follow the same request from receipt to a simulated report.
+
+[Team and research workstreams](https://github.com/Me-AU/GeMorph/blob/main/RESEARCH.md) · [Application contract](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/prototype-to-report.md)
 
 ## Pricegram
 
-**Product comparison · Python, Selenium, Beautiful Soup · Team product**
+**The cheapest listing can become the more expensive order.** In the [two-store example](https://github.com/Me-AU/pricegram-crawler#reproduce-the-comparison), a PKR 300 delivery charge reverses a PKR 150 advantage. The other shop leaves its warranty unspecified. A buyer can compare totals and still see which term is missing.
 
-Pricegram set out to make products easier to compare across online stores. I worked on the crawlers and data pipeline behind the comparison. The team reached the finals of NUST’s FICS 2023 program. [NUST SEECS graduate booklet](https://seecs.nust.edu.pk/wp-content/uploads/2025/05/BESE-2025-Graduate-Booklet.pdf#page=33)
+I was the data engineer on [Pricegram’s founding team](https://github.com/Me-AU/pricegram). We reached the [NUST FICS 2023 finals](https://seecs.nust.edu.pk/wp-content/uploads/2025/05/BESE-2025-Graduate-Booklet.pdf#page=33). I separated product discovery from retailer-specific extraction, worked on failure handling and updated driver setup. The original scripts use Selenium and Beautiful Soup. The independent example reads fictional HTML locally.
 
-Store-specific scripts discovered product links and extracted details in separate steps. The Czone and TechGlobe scripts wrote category-specific JSON. I contributed crawler refactors, error handling and browser-driver setup changes in the shared repository. The project index connects the crawler with the backend, frontend and search components. [Crawler source at the reviewed revision](https://github.com/Me-AU/pricegram-crawler/tree/336c3b94840153df291466886bf07aa9b632d265/Scraping) · [Team project](https://github.com/Me-AU/pricegram)
+[Team crawler changes](https://github.com/Me-AU/pricegram-crawler#the-team-project) · [How missing terms affect comparisons](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/comparison-records.md)
 
 ## SpiralNet++ and 3D-CGAN adaptations
 
-**Mesh reconstruction and conditional generation · PyTorch · Upstream adaptations**
+I adapted two existing PyTorch projects. Small CPU checks helped me isolate two questions that a training loss alone would leave open.
 
-I adapted two existing geometric-learning implementations. My SpiralNet++ changes covered reconstruction, data loading and supporting utilities. My 3D-CGAN changes touched model, notebook and utility code for conditional generation experiments. These repositories show how I worked within established implementations and make the original code available for comparison. [SpiralNet++ adaptation](https://github.com/Me-AU/spiralnet_plus) · [SpiralNet++ upstream](https://github.com/sw-gong/spiralnet_plus) · [3D-CGAN adaptation](https://github.com/Me-AU/3D-CGAN) · [3D-CGAN upstream](https://github.com/cihanongun/3D-CGAN)
+- **Did normalization change the unit of error?** I adapted [SpiralNet++](https://github.com/Me-AU/spiralnet_plus) for reconstruction, including dataset statistics, loading and evaluation. With fixed predictions, the evaluator returned 0 for an exact fit and 2 for the prescribed offset after restoring scale. [Original implementation](https://github.com/sw-gong/spiralnet_plus)
+- **What happens to the last batch?** I worked on the model and mesh handling in [3D-CGAN](https://github.com/Me-AU/3D-CGAN). A batch of two produced two discriminator scores, while one item produced a scalar. A caller that always expects a vector needs to handle that case. [Original implementation](https://github.com/cihanongun/3D-CGAN)
 
-In CPU smoke checks with synthetic inputs, the SpiralNet++ evaluator reported the expected error for a known offset, and the 3D-CGAN models completed forward passes for batches of one and two. [Reviewed SpiralNet++ revision](https://github.com/Me-AU/spiralnet_plus/commit/14e95960e15e7e7a0d271f4704b33038551d1a4a) · [Reviewed 3D-CGAN revision](https://github.com/Me-AU/3D-CGAN/commit/5bdaa5d52b55501e6feb1765b6a146cc6e533b30)
+[Run both checks at the reviewed revisions](WORK-SAMPLES.md#geometry-adaptation-checks). They test interfaces and arithmetic with synthetic inputs and untrained components.
 
 ## CloudSnap usage monitoring
 
-**Photo-gallery service · Express, MongoDB, Nodemailer · Team product**
+I built the [usage service](https://github.com/Me-AU/usage-monitoring-microservice) for our [CloudSnap gallery](https://github.com/Me-AU/CloudSnap). The Express service stores bandwidth in MongoDB. An update on a new day resets the daily counter. A separate endpoint asks Nodemailer to send an alert.
 
-I built the usage-monitoring service for CloudSnap, a team photo-gallery project. It stores per-user usage in MongoDB and resets the daily total on the next update after a calendar-day change. A separate endpoint attempts to email an alert when a caller requests one. This separates usage accounting from the caller’s alert policy. [Team project](https://github.com/Me-AU/CloudSnap) · [Service source](https://github.com/Me-AU/usage-monitoring-microservice)
+A caller sees HTTP 200 even when the mail transport rejects the message. [Run the seven offline checks](WORK-SAMPLES.md#cloudsnap-usage-monitoring) to compare the success and failure paths without sending email.
 
 ## OpenHouseManagement
 
-**Project evaluation workflow · Laravel and Blade · University project**
-
-The application models parts of the NUST SEECS evaluation workflow. The routes cover different tasks for evaluators, students, project groups and administrators. The repository contains the application routes and a Blade dashboard for inspecting how the workflow was implemented. [Project repository](https://github.com/Me-AU/OpenHouseManagement)
+For a university evaluation workflow I worked on a Laravel and Blade project with distinct tasks for students, project groups, evaluators and administrators. [Explore the routes and dashboard](https://github.com/Me-AU/OpenHouseManagement).
 
 ## SemesterScribe
 
-**E-book catalog · React, Express and MongoDB · University project**
-
-SemesterScribe is a full-stack e-book catalog prototype. The React interface browses book records, and the Express API uses Mongoose to store and update metadata such as title, author, and publication year.
+I worked on an e-book catalog prototype for university coursework. A React storefront presents the books. The Express API uses Mongoose to manage title, author and year. [More university work](PROJECTS.md#university-projects-and-exercises)
