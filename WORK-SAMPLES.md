@@ -4,7 +4,7 @@
 
 ## Start here
 
-**[Open the interactive collection](https://me-au.github.io/engineering-case-studies/)** to try the examples without installing anything. The commands below let you reproduce the results from source.
+**[Try the examples in a browser](https://me-au.github.io/engineering-case-studies/)** or use the commands below to check the results locally. For a quick test of data integrity, [run Batch Recovery](https://github.com/Me-AU/batch-recovery-demo#run-the-example) through an interruption, a restart and a replay on the same database. Once all six records are saved, a replay adds zero.
 
 - [Change a 3D surface](https://me-au.github.io/engineering-case-studies/geometry.html) and watch the mean and peak shift together. [Follow a GeMorph report](https://me-au.github.io/engineering-case-studies/app.html) through the recreated interface.
 - [Review an AI answer](https://me-au.github.io/engineering-case-studies/evidence.html). Choose Conflict, then remove one of the linked explanations.
@@ -13,7 +13,7 @@
 
 ### Automated tests
 
-The following repositories run their offline Python suites in GitHub Actions. Each badge opens the actual run history.
+These six projects run 40 offline Python tests in GitHub Actions. Each badge opens the test history for that project.
 
 [claim-evidence-tracer](https://github.com/Me-AU/claim-evidence-tracer) &nbsp; [![Tests for claim-evidence-tracer](https://github.com/Me-AU/claim-evidence-tracer/actions/workflows/tests.yml/badge.svg)](https://github.com/Me-AU/claim-evidence-tracer/actions/workflows/tests.yml)
 

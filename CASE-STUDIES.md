@@ -4,14 +4,14 @@
 
 ## From research to a product
 
-At GeMorph, choosing how to measure a reconstruction error also meant deciding what to show in a report. A single average could hide a poor fit around one feature. That’s why I built tools to compare surfaces point by point.
+On each of these teams I worked on both the product decision and the software behind it. Here are the choices I made with my teammates and where you can inspect the results.
 
-| Project | Decision I worked on | Evidence |
+| Project | What I built with the team | Evidence |
 |---|---|---|
-| GeMorph | How to show a local reconstruction error and let someone return to a pending result | [Research design](https://github.com/Me-AU/GeMorph/blob/main/RESEARCH.md) and [recreated app](https://me-au.github.io/engineering-case-studies/app.html) |
-| Investigative AI | How to keep verified findings when another part of an answer lacks support | [Review logic and tests](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/evidence-review.md) |
-| Pricegram | Which fields two stores must supply before a comparison is useful | [Retailer scripts](https://github.com/Me-AU/pricegram-crawler#the-team-project) and [checkout demo](https://me-au.github.io/engineering-case-studies/price.html) |
-| CloudSnap | Which service should count bandwidth and what the caller can infer about email delivery | [Seven service checks](https://github.com/Me-AU/usage-monitoring-microservice) |
+| GeMorph | A mesh comparison tool and an app that can reopen a pending report | [Research design](https://github.com/Me-AU/GeMorph/blob/main/RESEARCH.md) and [recreated app](https://me-au.github.io/engineering-case-studies/app.html) |
+| Investigative AI | A search planner and a reviewer that can retain the supported part of an answer | [Review logic and tests](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/evidence-review.md) |
+| Pricegram | Retailer crawlers and a common format for product offers | [Retailer scripts](https://github.com/Me-AU/pricegram-crawler#the-team-project) and [checkout demo](https://me-au.github.io/engineering-case-studies/price.html) |
+| CloudSnap | Daily bandwidth accounting and email alerts for a photo gallery | [Seven service checks](https://github.com/Me-AU/usage-monitoring-microservice) |
 
 ## GeMorph final-year research prototype
 
@@ -22,6 +22,12 @@ As part of our three-person [NUST SEECS team](https://vision.seecs.edu.pk/projec
 I carried the research into our application. I implemented status checks and report retrieval in Flutter, changed the FastAPI processing flow and wrote tests for submission and retrieval. A user can check the original request until the result is ready. The [recreated screens](https://github.com/Me-AU/GeMorph#from-research-to-a-product-workflow) follow the same request from receipt to a simulated report.
 
 [Team and research workstreams](https://github.com/Me-AU/GeMorph/blob/main/RESEARCH.md) · [Application contract](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/prototype-to-report.md)
+
+## Investigative AI
+
+An early version of our reviewer could introduce a new claim while trying to correct an existing one. I limited its judgments to statements already in the draft and changed how we handled missing citations. That let us keep a supported finding even when we had to withhold its explanation.
+
+I worked with my team on the full path from choosing where to search to composing the answer. I connected database queries, graph traversal and text retrieval, then built the trace back to the supporting passages. [Inspect the review example](https://me-au.github.io/engineering-case-studies/evidence.html) or [read about the platform tests](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/evidence-review.md#what-i-tested).
 
 ## Pricegram
 
@@ -42,13 +48,13 @@ I adapted two existing PyTorch projects. Small CPU checks helped me isolate two 
 
 ## CloudSnap usage monitoring
 
-I co-designed the five-service gallery with the team and built the [usage service](https://github.com/Me-AU/usage-monitoring-microservice) for our [CloudSnap gallery](https://github.com/Me-AU/CloudSnap). The Express service stores bandwidth in MongoDB. An update on a new day resets the daily counter. A separate endpoint asks Nodemailer to send an alert.
+I co-designed [CloudSnap](https://github.com/Me-AU/CloudSnap) with my team and built the [usage service](https://github.com/Me-AU/usage-monitoring-microservice), one of the gallery’s five services. The Express service stores bandwidth in MongoDB. An update on a new day resets the daily counter. A separate endpoint asks Nodemailer to send an alert.
 
 A caller sees HTTP 200 even when the mail transport rejects the message. [Run the seven offline checks](WORK-SAMPLES.md#cloudsnap-usage-monitoring) to compare the success and failure paths without sending email.
 
 ## OpenHouseManagement
 
-I worked with my team to design and build a university evaluation workflow in Laravel and Blade with distinct tasks for students, project groups, evaluators and administrators. [Explore the routes and dashboard](https://github.com/Me-AU/OpenHouseManagement).
+My team and I designed and built a university evaluation workflow in Laravel and Blade with distinct tasks for students, project groups, evaluators and administrators. [Explore the routes and dashboard](https://github.com/Me-AU/OpenHouseManagement).
 
 ## SemesterScribe
 
