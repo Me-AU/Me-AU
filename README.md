@@ -1,46 +1,62 @@
 # Syed Ahsan Ullah Tanweer
 
-**Technical co-founder at [GeMorph](https://github.com/Me-AU/GeMorph) · AI and software engineer · NUST SEECS ’25**
+**AI and software engineer · Technical co-founder at [GeMorph](https://github.com/Me-AU/GeMorph) · NUST SEECS ’25**
 
-I take [3D research](https://github.com/Me-AU/GeMorph) from experiment design to the app that displays the result. I also build [AI systems that show their sources](https://github.com/Me-AU/claim-evidence-tracer) and [data pipelines that recover mid-job](https://github.com/Me-AU/batch-recovery-demo).
+At GeMorph I work on 3D modeling, from the first experiments to the app that displays the result. I also build AI tools for investigators and data pipelines for research teams. One of those pipelines saved over four million rows.
+
+[Project index](https://github.com/Me-AU/Me-AU/blob/main/PROJECTS.md) · [Run the code](https://github.com/Me-AU/Me-AU/blob/main/WORK-SAMPLES.md) · [Engineering case studies](https://github.com/Me-AU/engineering-case-studies) · [LinkedIn](https://www.linkedin.com/in/ahsan-ullah-tanweer/)
 
 ## Selected work
 
 <a name="gemorph--from-a-research-question-to-a-prototype"></a>
 
-**[GeMorph](https://github.com/Me-AU/GeMorph) · 3D research and product engineering**  
-My two teammates and I designed a study of genomic information and 3D facial shape. I built tools to [locate reconstruction errors](https://github.com/Me-AU/mesh-fit-diagnostics) and developed the [Flutter and FastAPI workflow](https://github.com/Me-AU/GeMorph#from-research-to-a-product-workflow) from submission to report.
+### [GeMorph](https://github.com/Me-AU/GeMorph) · 3D research and product engineering
+
+My two teammates and I built a [NUST research prototype](https://vision.seecs.edu.pk/projects/gemorph-generating-3d-facial-models-genomic) to study the relationship between genomic information and 3D facial shape. I worked across the research and the product, from planning experiments and preparing meshes to evaluating reconstructions and building the Flutter and FastAPI reporting workflow.
+
+[![Reference mesh, perturbed fit and a map of the local displacement](https://raw.githubusercontent.com/Me-AU/Me-AU/main/assets/mesh-fit-preview.png)](https://github.com/Me-AU/mesh-fit-diagnostics)
+
+*On this synthetic surface the mean error is 0.013 units, but one patch moves by 0.22. I built the comparison tool to show where that difference occurs.*
+
+[Research approach](https://github.com/Me-AU/GeMorph/blob/main/RESEARCH.md) · [Walk through the app](https://github.com/Me-AU/GeMorph#from-research-to-a-product-workflow) · [Reproduce the figure](https://github.com/Me-AU/Me-AU/blob/main/WORK-SAMPLES.md#locating-error-in-a-mesh-fit)
 
 <a name="which-claims-can-an-answer-keep"></a>
 
-**[Claim Evidence Tracer](https://github.com/Me-AU/claim-evidence-tracer) · Applied AI**  
-I designed and built a system with my team that plans searches, follows links between records and checks individual claims. In my offline example, two reports disagree on the cause of a delay. [Remove both reports](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/evidence-review.md#try-the-evidence-trace) and the 14-minute delay still has a source.
+### [AI for investigating case records](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/evidence-review.md)
+
+My team and I built a platform that lets investigators ask questions across case records. I worked on search planning, structured queries, graph traversal and text retrieval. I built the traces that connect each claim to its sources and refined how the system reviews an answer. If one citation fails, the reader can still see what the remaining records support.
+
+[Follow a question through the system](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/evidence-review.md#from-question-to-checked-answer) · [Try the offline citation viewer](https://github.com/Me-AU/claim-evidence-tracer)
 
 <a name="restarting-a-million-row-job"></a>
 
-**[Batch Recovery](https://github.com/Me-AU/batch-recovery-demo) · Data engineering**  
-I designed collection pipelines to resume from saved records. In a separate SQLite experiment, I interrupted a writer mid-batch. My recovery logic reused 495,000 rows and restored the other 505,000. [All one million synthetic rows matched](https://github.com/Me-AU/batch-recovery-demo/blob/main/results/million.json) and replay added zero.
+### [Data collection at scale](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/batch-recovery.md)
 
-[![Reference surface, perturbed fit and a map of the local displacement](https://raw.githubusercontent.com/Me-AU/Me-AU/main/assets/mesh-fit-preview.png)](https://github.com/Me-AU/mesh-fit-diagnostics)
+I built a pipeline that saved **4,210,184 rows** across two cohorts for a client. I partitioned the inputs by state, ran requests concurrently and resumed from saved records. In a separate sales study I screened **111,415 distinct product links** and reconciled retries before counting products with recent sales.
 
-*One small region moved 0.22 units on this synthetic surface. The average across 1,089 vertices was only 0.013.* [Reproduce the figure](https://github.com/Me-AU/Me-AU/blob/main/WORK-SAMPLES.md#locating-error-in-a-mesh-fit)
+[How I counted the rows](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/batch-recovery.md) · [Sales research](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/marketplace-histories.md) · [Reproduce a one-million-row SQLite crash test](https://github.com/Me-AU/batch-recovery-demo)
+
+<a name="pricegram--the-data-behind-a-comparison-product"></a>
+
+### [Pricegram](https://github.com/Me-AU/pricegram) · NUST FICS 2023 finalist
+
+I was the data engineer on Pricegram’s founding team. I helped design how shoppers would compare offers across Pakistani stores and built the crawlers behind those comparisons. I separated catalog discovery from extraction so a change to one store’s layout could be handled in its own parser. The [original scripts](https://github.com/Me-AU/pricegram-crawler#the-team-project) cover five retailers. The [offline comparison](https://github.com/Me-AU/pricegram-crawler) shows how delivery charges can reverse the cheapest offer.
 
 <a name="from-the-engineering-case-studies"></a>
 
 ## More projects
 
-<a name="pricegram--the-data-behind-a-comparison-product"></a>
+<a name="industrial-analytics--when-was-the-estimate-made"></a>
 
-**[Pricegram](https://github.com/Me-AU/pricegram)** · As the founding team’s data engineer, I co-designed the comparison product and built the retailer crawlers. We reached the NUST FICS 2023 finals. [See delivery reverse the ranking](https://github.com/Me-AU/pricegram-crawler) in a fictional two-store comparison.
+- **[Solar plant analytics](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/industrial-signal-modeling.md)** · I cleaned sensor data and compared models for expected plant output. [Reproduce the difference between an operating baseline and a forecast](https://github.com/Me-AU/telemetry-baselines).
+- **[Gmail and Calendar assistant](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/inbox-workflow.md)** · I built a workflow that reads messages and attachments, sorts mail, drafts replies and suggests meeting times for review.
+- **[Market research dashboard](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/market-research-dashboard.md)** · I built a Python dashboard to compare symbols across timeframes. The interactive example shows where two signals disagree.
+- **[CloudSnap](https://github.com/Me-AU/CloudSnap)** · I designed a five-service photo gallery with my team and built the bandwidth and alert service in Node.js and MongoDB.
 
 <a name="geometric-learning--making-model-behavior-easier-to-check"></a>
 
-**Geometric learning** · I adapted [SpiralNet++](https://github.com/Me-AU/spiralnet_plus) and [3D-CGAN](https://github.com/Me-AU/3D-CGAN) for 3D experiments. [Run my CPU checks](https://github.com/Me-AU/Me-AU/blob/main/WORK-SAMPLES.md#geometry-adaptation-checks) for reconstruction error and single-item batches.
-
-<a name="industrial-analytics--when-was-the-estimate-made"></a>
-
-**[Industrial analytics](https://github.com/Me-AU/telemetry-baselines)** · I studied how equipment behaves under load and how to predict its next power reading. My simulation compares a same-time baseline and a 15-minute forecast against the same 87 readings.
+I also adapted [SpiralNet++](https://github.com/Me-AU/spiralnet_plus) and [3D-CGAN](https://github.com/Me-AU/3D-CGAN) for 3D experiments. [Run the PyTorch checks](https://github.com/Me-AU/Me-AU/blob/main/WORK-SAMPLES.md#geometry-adaptation-checks).
 
 ## Try the work
 
-[Run the examples](https://github.com/Me-AU/Me-AU/blob/main/WORK-SAMPLES.md) · [All projects](https://github.com/Me-AU/Me-AU/blob/main/PROJECTS.md) · [Research and team projects](https://github.com/Me-AU/Me-AU/blob/main/CASE-STUDIES.md) · [37 engineering cases](https://github.com/Me-AU/engineering-case-studies) · [LinkedIn](https://www.linkedin.com/in/ahsan-ullah-tanweer/)
+[Runnable examples](https://github.com/Me-AU/Me-AU/blob/main/WORK-SAMPLES.md) · [All projects](https://github.com/Me-AU/Me-AU/blob/main/PROJECTS.md) · [Team projects](https://github.com/Me-AU/Me-AU/blob/main/CASE-STUDIES.md) · [37 engineering cases](https://github.com/Me-AU/engineering-case-studies)

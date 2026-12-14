@@ -4,6 +4,8 @@
 
 ## Start here
 
+These are the public examples I built to make specific parts of the work reproducible. The [project index](PROJECTS.md) explains where they fit in the original systems.
+
 - **Where did the mesh move?** [Follow a GeMorph request](https://github.com/Me-AU/GeMorph/blob/main/walkthrough.html) from receipt to report R-104. The recreated app simulates processing. [Check vertex 5 yourself](#locating-error-in-a-mesh-fit).
 - **Which part of an answer survives?** [Open the evidence viewer](https://github.com/Me-AU/engineering-case-studies/blob/main/demos/evidence-trace.html). Switch from **Supported** to **Withdrawn**. The train is still 14 minutes late. The cause loses its citation.
 - **What survives a crash?** [Try the batch walkthrough](https://github.com/Me-AU/batch-recovery-demo/blob/main/index.html). Save the first batch, interrupt and resume. The walkthrough illustrates three saved and three new rows. [Run the SQLite version](#data-engineering) to interrupt a real writer.
@@ -177,6 +179,7 @@ Download each HTML file and open it locally. The controls replay fictional data.
 
 - [Incremental exports](https://github.com/Me-AU/engineering-case-studies/blob/main/demos/recurring-records.html) · Step through three days and download the CSVs. They contain 3, 2 and 1 change rows. Alder’s saved state survives its outage.
 - [Inbox and calendar](https://github.com/Me-AU/engineering-case-studies/blob/main/demos/inbox.html) · Advance to 09:31. The 09:30 slot has elapsed. This illustrates the intended rule for an unresolved scheduling bug.
+- [Market screen](https://github.com/Me-AU/engineering-case-studies/blob/main/demos/market-screen.html) · Select BIRCH at the sixth observation. Its last move is −1 and its four-interval change is +3. Step back once to see both changes turn positive.
 - [Window replay](https://github.com/Me-AU/engineering-case-studies/blob/main/demos/window-replay.html) · Select bars 4, 5 and 6. The filter turns on at 5. The last two means are 13 and 11.25.
 - [Overlapping boxes](https://github.com/Me-AU/engineering-case-studies/blob/main/demos/regions.html) · Compare intersection and union. The illustrative 0.60 rule retains A because 8,000 divided by 12,000 is about 0.67.
 - [Draft history](https://github.com/Me-AU/engineering-case-studies/blob/main/demos/draft-history.html) · Follow B-1 to B-2. The report selects B-2 from fixed layouts.

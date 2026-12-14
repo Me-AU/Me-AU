@@ -2,9 +2,11 @@
 
 [Profile](README.md) · [All projects](PROJECTS.md) · [Run the examples](WORK-SAMPLES.md) · [Engineering notes](https://github.com/Me-AU/engineering-case-studies)
 
+I’ve worked on teams building research prototypes, a comparison product and cloud services. Below I’ve linked the original code where it’s public and the examples I built for anyone to run. For the [evidence platform](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/evidence-review.md), [solar modeling](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/industrial-signal-modeling.md) and [client data pipelines](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/batch-recovery.md), I’ve written up the design decisions using examples you can inspect without access to the original data.
+
 ## GeMorph final-year research prototype
 
-**Which part of a 3D reconstruction changed?** With a single average, a small area can move substantially and still look acceptable. I built tools to inspect the surface point by point.
+A mean reconstruction error gave our team a number for the whole surface. I wanted to see whether a single region accounted for most of it.
 
 As part of our three-person [NUST SEECS team](https://vision.seecs.edu.pk/projects/gemorph-generating-3d-facial-models-genomic), I co-designed the study of genomic information and 3D facial shape, planned experiments and built the prototype with my teammates. My geometry work included [building a reference shape](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/mesh-reference-geometry.md), [assigning surface materials](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/geometry-surface-preparation.md) and evaluating mesh differences. On the [synthetic error map](https://github.com/Me-AU/mesh-fit-diagnostics) a peak of 0.22 sits behind a mean of 0.013. These are controlled offsets on an invented surface.
 
@@ -37,8 +39,8 @@ A caller sees HTTP 200 even when the mail transport rejects the message. [Run th
 
 ## OpenHouseManagement
 
-I co-designed a university evaluation workflow in Laravel and Blade with distinct tasks for students, project groups, evaluators and administrators. [Explore the routes and dashboard](https://github.com/Me-AU/OpenHouseManagement).
+I worked with my team to design and build a university evaluation workflow in Laravel and Blade with distinct tasks for students, project groups, evaluators and administrators. [Explore the routes and dashboard](https://github.com/Me-AU/OpenHouseManagement).
 
 ## SemesterScribe
 
-I co-designed an e-book catalog prototype for university coursework. A React storefront presents the books. The Express API uses Mongoose to manage title, author and year. [More university work](PROJECTS.md#university-projects-and-exercises)
+My team and I built an e-book catalog prototype for university coursework. A React storefront presents the books. The Express API uses Mongoose to manage title, author and year. [More university work](PROJECTS.md#university-projects-and-exercises)
