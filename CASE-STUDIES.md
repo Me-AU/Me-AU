@@ -2,7 +2,16 @@
 
 [Profile](README.md) · [All projects](PROJECTS.md) · [Run the examples](WORK-SAMPLES.md) · [Engineering notes](https://github.com/Me-AU/engineering-case-studies)
 
-I’ve worked on teams building research prototypes, a comparison product and cloud services. Below I’ve linked the original code where it’s public and the examples I built for anyone to run. For the [evidence platform](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/evidence-review.md), [solar modeling](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/industrial-signal-modeling.md) and [client data pipelines](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/batch-recovery.md), I’ve written up the design decisions using examples you can inspect without access to the original data.
+## From research to a product
+
+At GeMorph, choosing how to measure a reconstruction error also meant deciding what to show in a report. A single average could hide a poor fit around one feature. That’s why I built tools to compare surfaces point by point.
+
+| Project | Decision I worked on | Evidence |
+|---|---|---|
+| GeMorph | How to show a local reconstruction error and let someone return to a pending result | [Research design](https://github.com/Me-AU/GeMorph/blob/main/RESEARCH.md) and [recreated app](https://me-au.github.io/engineering-case-studies/app.html) |
+| Investigative AI | How to keep verified findings when another part of an answer lacks support | [Review logic and tests](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/evidence-review.md) |
+| Pricegram | Which fields two stores must supply before a comparison is useful | [Retailer scripts](https://github.com/Me-AU/pricegram-crawler#the-team-project) and [checkout demo](https://me-au.github.io/engineering-case-studies/price.html) |
+| CloudSnap | Which service should count bandwidth and what the caller can infer about email delivery | [Seven service checks](https://github.com/Me-AU/usage-monitoring-microservice) |
 
 ## GeMorph final-year research prototype
 

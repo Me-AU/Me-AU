@@ -1,62 +1,51 @@
 # Syed Ahsan Ullah Tanweer
 
-**AI and software engineer · Technical co-founder at [GeMorph](https://github.com/Me-AU/GeMorph) · NUST SEECS ’25**
+**AI engineer and technical co-founder at [GeMorph](https://github.com/Me-AU/GeMorph) · NUST SEECS ’25**
 
-At GeMorph I work on 3D modeling, from the first experiments to the app that displays the result. I also build AI tools for investigators and data pipelines for research teams. One of those pipelines saved over four million rows.
+At GeMorph, I work on computational genomics and 3D computer vision, from modeling facial shape to building the software we use to evaluate reconstructions. I also build AI systems that help investigators trace answers back to evidence.
 
-[Project index](https://github.com/Me-AU/Me-AU/blob/main/PROJECTS.md) · [Run the code](https://github.com/Me-AU/Me-AU/blob/main/WORK-SAMPLES.md) · [Engineering case studies](https://github.com/Me-AU/engineering-case-studies) · [LinkedIn](https://www.linkedin.com/in/ahsan-ullah-tanweer/)
+My client work spans large-scale data collection and market analysis. One pipeline I built saved **4.2 million rows** across two research cohorts. In a separate study, I screened **111,415 distinct product links** to measure demand for music equipment.
+
+**[Try the interactive demos](https://me-au.github.io/engineering-case-studies/)** · [Browse six areas of work](https://github.com/Me-AU/Me-AU/blob/main/PROJECTS.md) · [Connect on LinkedIn](https://www.linkedin.com/in/ahsan-ullah-tanweer/)
 
 ## Selected work
 
-<a name="gemorph--from-a-research-question-to-a-prototype"></a>
+<a name="gemorph--from-a-research-question-to-a-prototype"></a><a name="gemorph--3d-research-and-product-engineering"></a>
 
-### [GeMorph](https://github.com/Me-AU/GeMorph) · 3D research and product engineering
+### [GeMorph · 3D facial modeling from genomic data](https://github.com/Me-AU/GeMorph)
 
-My two teammates and I built a [NUST research prototype](https://vision.seecs.edu.pk/projects/gemorph-generating-3d-facial-models-genomic) to study the relationship between genomic information and 3D facial shape. I worked across the research and the product, from planning experiments and preparing meshes to evaluating reconstructions and building the Flutter and FastAPI reporting workflow.
+Our three-person [NUST research team](https://vision.seecs.edu.pk/projects/gemorph-generating-3d-facial-models-genomic) studied how genomic information relates to facial shape and appearance. I co-designed the experiments, developed tools for comparing 3D surfaces and built the reporting workflow across Flutter and FastAPI.
 
-[![Reference mesh, perturbed fit and a map of the local displacement](https://raw.githubusercontent.com/Me-AU/Me-AU/main/assets/mesh-fit-preview.png)](https://github.com/Me-AU/mesh-fit-diagnostics)
+[![Synthetic reference mesh, perturbed fit and the displacement at each vertex](https://raw.githubusercontent.com/Me-AU/Me-AU/main/assets/mesh-fit-preview.png)](https://me-au.github.io/engineering-case-studies/geometry.html)
 
-*On this synthetic surface the mean error is 0.013 units, but one patch moves by 0.22. I built the comparison tool to show where that difference occurs.*
+*On this synthetic mesh, the largest vertex displacement is nearly 17 times the mean. [Adjust the synthetic surface](https://me-au.github.io/engineering-case-studies/geometry.html) or [walk through the reporting app](https://me-au.github.io/engineering-case-studies/app.html).*
 
-[Research approach](https://github.com/Me-AU/GeMorph/blob/main/RESEARCH.md) · [Walk through the app](https://github.com/Me-AU/GeMorph#from-research-to-a-product-workflow) · [Reproduce the figure](https://github.com/Me-AU/Me-AU/blob/main/WORK-SAMPLES.md#locating-error-in-a-mesh-fit)
+<a name="which-claims-can-an-answer-keep"></a><a name="ai-for-investigating-case-records"></a>
 
-<a name="which-claims-can-an-answer-keep"></a>
+### [Investigative AI · tracing an answer to its sources](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/evidence-review.md)
 
-### [AI for investigating case records](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/evidence-review.md)
-
-My team and I built a platform that lets investigators ask questions across case records. I worked on search planning, structured queries, graph traversal and text retrieval. I built the traces that connect each claim to its sources and refined how the system reviews an answer. If one citation fails, the reader can still see what the remaining records support.
-
-[Follow a question through the system](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/evidence-review.md#from-question-to-checked-answer) · [Try the offline citation viewer](https://github.com/Me-AU/claim-evidence-tracer)
-
-<a name="restarting-a-million-row-job"></a>
-
-### [Data collection at scale](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/batch-recovery.md)
-
-I built a pipeline that saved **4,210,184 rows** across two cohorts for a client. I partitioned the inputs by state, ran requests concurrently and resumed from saved records. In a separate sales study I screened **111,415 distinct product links** and reconciled retries before counting products with recent sales.
-
-[How I counted the rows](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/batch-recovery.md) · [Sales research](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/marketplace-histories.md) · [Reproduce a one-million-row SQLite crash test](https://github.com/Me-AU/batch-recovery-demo)
-
-<a name="pricegram--the-data-behind-a-comparison-product"></a>
-
-### [Pricegram](https://github.com/Me-AU/pricegram) · NUST FICS 2023 finalist
-
-I was the data engineer on Pricegram’s founding team. I helped design how shoppers would compare offers across Pakistani stores and built the crawlers behind those comparisons. I separated catalog discovery from extraction so a change to one store’s layout could be handled in its own parser. The [original scripts](https://github.com/Me-AU/pricegram-crawler#the-team-project) cover five retailers. The [offline comparison](https://github.com/Me-AU/pricegram-crawler) shows how delivery charges can reverse the cheapest offer.
-
-<a name="from-the-engineering-case-studies"></a>
-
-## More projects
+When two records agree on the time of an event but disagree on the cause, an investigator needs both findings. I worked with my team on search planning across databases, graphs and text, then built the traces and review logic that let us cite the verified time and flag the disputed cause. [Try removing a source](https://me-au.github.io/engineering-case-studies/evidence.html).
 
 <a name="industrial-analytics--when-was-the-estimate-made"></a>
 
-- **[Solar plant analytics](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/industrial-signal-modeling.md)** · I cleaned sensor data and compared models for expected plant output. [Reproduce the difference between an operating baseline and a forecast](https://github.com/Me-AU/telemetry-baselines).
-- **[Gmail and Calendar assistant](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/inbox-workflow.md)** · I built a workflow that reads messages and attachments, sorts mail, drafts replies and suggests meeting times for review.
-- **[Market research dashboard](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/market-research-dashboard.md)** · I built a Python dashboard to compare symbols across timeframes. The interactive example shows where two signals disagree.
-- **[CloudSnap](https://github.com/Me-AU/CloudSnap)** · I designed a five-service photo gallery with my team and built the bandwidth and alert service in Node.js and MongoDB.
+### [Industrial machine learning · a behavioral digital twin for solar plants](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/industrial-signal-modeling.md)
 
-<a name="geometric-learning--making-model-behavior-easier-to-check"></a>
+To judge whether a solar plant is underperforming, you need to know what it should produce in the current weather. I built that baseline from SCADA telemetry, selected healthy operating periods and compared regression and tree-based models. [Explore a simulated day of readings](https://me-au.github.io/engineering-case-studies/solar.html).
 
-I also adapted [SpiralNet++](https://github.com/Me-AU/spiralnet_plus) and [3D-CGAN](https://github.com/Me-AU/3D-CGAN) for 3D experiments. [Run the PyTorch checks](https://github.com/Me-AU/Me-AU/blob/main/WORK-SAMPLES.md#geometry-adaptation-checks).
+<a name="restarting-a-million-row-job"></a><a name="data-collection-at-scale"></a>
+
+### [Data engineering · multi-million-row acquisition](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/batch-recovery.md)
+
+For a client research project, I split collection by state, ran requests concurrently and resumed each job from saved records. In a separate [music equipment study](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/marketplace-histories.md), I reconciled transaction histories for 6,718 distinct product links. Of those, 3,225 showed a sale in the 30-day window.
+
+<a name="pricegram--the-data-behind-a-comparison-product"></a><a name="pricegram--nust-fics-2023-finalist"></a>
+
+### [Pricegram · NUST FICS 2023 finalist](https://github.com/Me-AU/pricegram)
+
+As the founding team’s data engineer, I designed how shoppers could compare offers across Pakistani stores and built crawlers for five retailers. [See why a lower advertised price can cost more at checkout](https://me-au.github.io/engineering-case-studies/price.html).
+
+<a name="from-the-engineering-case-studies"></a><a name="geometric-learning--making-model-behavior-easier-to-check"></a><a name="more-projects"></a>
 
 ## Try the work
 
-[Runnable examples](https://github.com/Me-AU/Me-AU/blob/main/WORK-SAMPLES.md) · [All projects](https://github.com/Me-AU/Me-AU/blob/main/PROJECTS.md) · [Team projects](https://github.com/Me-AU/Me-AU/blob/main/CASE-STUDIES.md) · [37 engineering cases](https://github.com/Me-AU/engineering-case-studies)
+[Python tests and reproducible examples](https://github.com/Me-AU/Me-AU/blob/main/WORK-SAMPLES.md) · [37 project stories](https://github.com/Me-AU/engineering-case-studies) · [Product decisions and team roles](https://github.com/Me-AU/Me-AU/blob/main/CASE-STUDIES.md)

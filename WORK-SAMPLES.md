@@ -4,11 +4,28 @@
 
 ## Start here
 
-These are the public examples I built to make specific parts of the work reproducible. The [project index](PROJECTS.md) explains where they fit in the original systems.
+**[Open the interactive collection](https://me-au.github.io/engineering-case-studies/)** to try the examples without installing anything. The commands below let you reproduce the results from source.
 
-- **Where did the mesh move?** [Follow a GeMorph request](https://github.com/Me-AU/GeMorph/blob/main/walkthrough.html) from receipt to report R-104. The recreated app simulates processing. [Check vertex 5 yourself](#locating-error-in-a-mesh-fit).
-- **Which part of an answer survives?** [Open the evidence viewer](https://github.com/Me-AU/engineering-case-studies/blob/main/demos/evidence-trace.html). Switch from **Supported** to **Withdrawn**. The train is still 14 minutes late. The cause loses its citation.
-- **What survives a crash?** [Try the batch walkthrough](https://github.com/Me-AU/batch-recovery-demo/blob/main/index.html). Save the first batch, interrupt and resume. The walkthrough illustrates three saved and three new rows. [Run the SQLite version](#data-engineering) to interrupt a real writer.
+- [Change a 3D surface](https://me-au.github.io/engineering-case-studies/geometry.html) and watch the mean and peak shift together. [Follow a GeMorph report](https://me-au.github.io/engineering-case-studies/app.html) through the recreated interface.
+- [Review an AI answer](https://me-au.github.io/engineering-case-studies/evidence.html). Choose Conflict, then remove one of the linked explanations.
+- [Explore power readings](https://me-au.github.io/engineering-case-studies/solar.html) to see which readings a forecast could use when it was issued.
+- [Interrupt a batch](https://me-au.github.io/engineering-case-studies/batch.html) or [compare delivered prices](https://me-au.github.io/engineering-case-studies/price.html) before running the Python checks.
+
+### Automated tests
+
+The following repositories run their offline Python suites in GitHub Actions. Each badge opens the actual run history.
+
+[claim-evidence-tracer](https://github.com/Me-AU/claim-evidence-tracer) &nbsp; [![Tests for claim-evidence-tracer](https://github.com/Me-AU/claim-evidence-tracer/actions/workflows/tests.yml/badge.svg)](https://github.com/Me-AU/claim-evidence-tracer/actions/workflows/tests.yml)
+
+[batch-recovery-demo](https://github.com/Me-AU/batch-recovery-demo) &nbsp; [![Tests for batch-recovery-demo](https://github.com/Me-AU/batch-recovery-demo/actions/workflows/tests.yml/badge.svg)](https://github.com/Me-AU/batch-recovery-demo/actions/workflows/tests.yml)
+
+[mesh-fit-diagnostics](https://github.com/Me-AU/mesh-fit-diagnostics) &nbsp; [![Tests for mesh-fit-diagnostics](https://github.com/Me-AU/mesh-fit-diagnostics/actions/workflows/tests.yml/badge.svg)](https://github.com/Me-AU/mesh-fit-diagnostics/actions/workflows/tests.yml)
+
+[persistent-job-scheduler](https://github.com/Me-AU/persistent-job-scheduler) &nbsp; [![Tests for persistent-job-scheduler](https://github.com/Me-AU/persistent-job-scheduler/actions/workflows/tests.yml/badge.svg)](https://github.com/Me-AU/persistent-job-scheduler/actions/workflows/tests.yml)
+
+[telemetry-baselines](https://github.com/Me-AU/telemetry-baselines) &nbsp; [![Tests for telemetry-baselines](https://github.com/Me-AU/telemetry-baselines/actions/workflows/tests.yml/badge.svg)](https://github.com/Me-AU/telemetry-baselines/actions/workflows/tests.yml)
+
+[pricegram-crawler](https://github.com/Me-AU/pricegram-crawler) &nbsp; [![Tests for pricegram-crawler](https://github.com/Me-AU/pricegram-crawler/actions/workflows/tests.yml/badge.svg)](https://github.com/Me-AU/pricegram-crawler/actions/workflows/tests.yml)
 
 **For HTML**, use GitHub’s **Download raw file** button and open the saved file in a recent browser. Each walkthrough runs offline with invented inputs.
 
@@ -175,7 +192,7 @@ The seven checks include a daily reset and a rejected email that still returns H
 
 ## More offline walkthroughs
 
-Download each HTML file and open it locally. The controls replay fictional data.
+[Launch all twelve examples in the browser](https://me-au.github.io/engineering-case-studies/) or download the individual HTML files below for offline use. They use fictional data.
 
 - [Incremental exports](https://github.com/Me-AU/engineering-case-studies/blob/main/demos/recurring-records.html) · Step through three days and download the CSVs. They contain 3, 2 and 1 change rows. Alder’s saved state survives its outage.
 - [Inbox and calendar](https://github.com/Me-AU/engineering-case-studies/blob/main/demos/inbox.html) · Advance to 09:31. The 09:30 slot has elapsed. This illustrates the intended rule for an unresolved scheduling bug.
