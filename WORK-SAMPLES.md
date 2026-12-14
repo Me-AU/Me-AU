@@ -1,10 +1,12 @@
 # Reproducible work samples
 
-[Profile](README.md) · [Project index](PROJECTS.md) · [Team projects](CASE-STUDIES.md) · [Case library](https://github.com/Me-AU/engineering-case-studies)
+[Profile](README.md) · [Project index](PROJECTS.md) · [Research and products](CASE-STUDIES.md) · [Case library](https://github.com/Me-AU/engineering-case-studies)
 
 ## Start here
 
-**[Try the examples in a browser](https://me-au.github.io/engineering-case-studies/)** or use the commands below to check the results locally. For a quick test of data integrity, [run Batch Recovery](https://github.com/Me-AU/batch-recovery-demo#run-the-example) through an interruption, a restart and a replay on the same database. Once all six records are saved, a replay adds zero.
+**[Open the interactive examples](https://me-au.github.io/engineering-case-studies/#demos)** or follow the commands below. For a quick check of data integrity, [run Batch Recovery](https://github.com/Me-AU/batch-recovery-demo#run-the-example) through an interruption, a restart and a replay. Once all six records are saved, the third run adds zero.
+
+For the full projects behind these tests, start with [GeMorph](https://me-au.github.io/engineering-case-studies/story-geomorph.html), [investigative AI](https://me-au.github.io/engineering-case-studies/story-investigation.html), [solar power](https://me-au.github.io/engineering-case-studies/story-solar.html), [commercial data systems](https://me-au.github.io/engineering-case-studies/story-data.html) or [Pricegram](https://me-au.github.io/engineering-case-studies/story-pricegram.html).
 
 - [Change a 3D surface](https://me-au.github.io/engineering-case-studies/geometry.html) and watch the mean and peak shift together. [Follow a GeMorph report](https://me-au.github.io/engineering-case-studies/app.html) through the recreated interface.
 - [Review an AI answer](https://me-au.github.io/engineering-case-studies/evidence.html). Choose Conflict, then remove one of the linked explanations.

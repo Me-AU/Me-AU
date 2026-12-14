@@ -1,14 +1,22 @@
-# Selected project case studies
+<a name="selected-project-case-studies"></a>
+
+# Research, products and entrepreneurship
 
 [Profile](README.md) · [All projects](PROJECTS.md) · [Run the examples](WORK-SAMPLES.md) · [Engineering notes](https://github.com/Me-AU/engineering-case-studies)
 
 ## From research to a product
 
-On each of these teams I worked on both the product decision and the software behind it. Here are the choices I made with my teammates and where you can inspect the results.
+Two ventures shaped the way I build software. At [Pricegram](https://me-au.github.io/engineering-case-studies/story-pricegram.html), we had to make offers from different shops comparable. At [GeMorph](https://me-au.github.io/engineering-case-studies/story-geomorph.html), we had to decide what information a researcher or investigator would need to check a result.
+
+**2023 · Pricegram** — I joined the founding team as its data engineer. We reached the NUST FICS finals with a shopping comparison product for Pakistan.
+
+**2025 · GeMorph at NUST** — Our three-person team combined computational genomics and 3D vision in a research prototype. It won [first place in the industry category at SEECS Open House](https://www.gemorph.com/).
+
+**2026 · Building GeMorph** — As technical co-founder, I work on the research and on software that helps investigators search and review case records. [GeMorph](https://www.gemorph.com/) was selected for the Punjab Information Technology Board’s Accelerate Punjab incubation programme.
 
 | Project | What I built with the team | Evidence |
 |---|---|---|
-| GeMorph | A mesh comparison tool and an app that can reopen a pending report | [Research design](https://github.com/Me-AU/GeMorph/blob/main/RESEARCH.md) and [recreated app](https://me-au.github.io/engineering-case-studies/app.html) |
+| GeMorph | A research prototype spanning 3D modeling, surface evaluation and a reporting application | [Research design](https://github.com/Me-AU/GeMorph/blob/main/RESEARCH.md) and [recreated app](https://me-au.github.io/engineering-case-studies/app.html) |
 | Investigative AI | A search planner and a reviewer that can retain the supported part of an answer | [Review logic and tests](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/evidence-review.md) |
 | Pricegram | Retailer crawlers and a common format for product offers | [Retailer scripts](https://github.com/Me-AU/pricegram-crawler#the-team-project) and [checkout demo](https://me-au.github.io/engineering-case-studies/price.html) |
 | CloudSnap | Daily bandwidth accounting and email alerts for a photo gallery | [Seven service checks](https://github.com/Me-AU/usage-monitoring-microservice) |
@@ -27,13 +35,13 @@ I carried the research into our application. I implemented status checks and rep
 
 An early version of our reviewer could introduce a new claim while trying to correct an existing one. I limited its judgments to statements already in the draft and changed how we handled missing citations. That let us keep a supported finding even when we had to withhold its explanation.
 
-I worked with my team on the full path from choosing where to search to composing the answer. I connected database queries, graph traversal and text retrieval, then built the trace back to the supporting passages. [Inspect the review example](https://me-au.github.io/engineering-case-studies/evidence.html) or [read about the platform tests](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/evidence-review.md#what-i-tested).
+In [our investigation workflow](https://me-au.github.io/engineering-case-studies/story-investigation.html), the search strategy depends on the question. A database can establish a timestamp, a graph can connect records, and the text can explain why the accounts differ. I co-designed the planner, connected those retrieval paths and built the trace back to the supporting passages. [Inspect the review example](https://me-au.github.io/engineering-case-studies/evidence.html) or [read about the platform tests](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/evidence-review.md#what-i-tested).
 
 ## Pricegram
 
 **The cheapest listing can become the more expensive order.** In the [two-store example](https://github.com/Me-AU/pricegram-crawler#reproduce-the-comparison), a PKR 300 delivery charge reverses a PKR 150 advantage. The other shop leaves its warranty unspecified. A buyer can compare totals and still see which term is missing.
 
-I co-designed the comparison product as the data engineer on [Pricegram’s founding team](https://github.com/Me-AU/pricegram). We reached the [NUST FICS 2023 finals](https://seecs.nust.edu.pk/wp-content/uploads/2025/05/BESE-2025-Graduate-Booklet.pdf#page=33). I separated product discovery from retailer-specific extraction, worked on failure handling and updated driver setup. The original scripts use Selenium and Beautiful Soup. The independent example reads fictional HTML locally.
+I co-designed the comparison product as the data engineer on [Pricegram’s founding team](https://github.com/Me-AU/pricegram). We reached the [NUST FICS 2023 finals](https://seecs.nust.edu.pk/wp-content/uploads/2025/05/BESE-2025-Graduate-Booklet.pdf#page=33). I separated product discovery from retailer-specific extraction, worked on failure handling and updated driver setup. The original scripts use Selenium and Beautiful Soup. Our team’s [search component](https://github.com/Me-AU/pricegram#components) could use the specifications behind a shopper’s query to order the results. I built the separate fictional example to make the comparison rules inspectable without a live store.
 
 [Team crawler changes](https://github.com/Me-AU/pricegram-crawler#the-team-project) · [How missing terms affect comparisons](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/comparison-records.md)
 
