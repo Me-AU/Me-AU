@@ -4,7 +4,14 @@
 
 ## Start here
 
-**[Open the interactive examples](https://me-au.github.io/engineering-case-studies/#demos)** or follow the commands below. For a quick check of data integrity, [run Batch Recovery](https://github.com/Me-AU/batch-recovery-demo#run-the-example) through an interruption, a restart and a replay. Once all six records are saved, the third run adds zero.
+| Start with a question | Inspect the implementation |
+|---|---|
+| What detail does a learned 3D representation lose? | [Reconstruction experiment](https://github.com/Me-AU/mesh-fit-diagnostics/tree/main/experiment) · Training and held-out generated surfaces, a baseline and a local failure. |
+| Which claims survive a missing or conflicting source? | [Evidence evaluation](https://github.com/Me-AU/claim-evidence-tracer/tree/main/evaluation) · Expected and observed behavior on invented records. |
+| How do overdue searches recover without duplicating results? | [Scheduler transaction](https://github.com/Me-AU/persistent-job-scheduler) · Recover both the schedule and saved item history. |
+| Does a restarted collector produce the same output? | [Batch recovery](https://github.com/Me-AU/batch-recovery-demo) · Compare a million synthetic rows by key and value. |
+
+[Browse the browser demos](https://me-au.github.io/engineering-case-studies/#demos) · [Review the original project decisions](https://github.com/Me-AU/Me-AU/blob/main/CASE-STUDIES.md)
 
 For the full projects behind these tests, start with [GeMorph](https://me-au.github.io/engineering-case-studies/story-geomorph.html), [investigative AI](https://me-au.github.io/engineering-case-studies/story-investigation.html), [solar power](https://me-au.github.io/engineering-case-studies/story-solar.html), [commercial data systems](https://me-au.github.io/engineering-case-studies/story-data.html) or [Pricegram](https://me-au.github.io/engineering-case-studies/story-pricegram.html).
 

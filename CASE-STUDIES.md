@@ -6,7 +6,7 @@
 
 ## From research to a product
 
-Two ventures shaped the way I build software. At [Pricegram](https://me-au.github.io/engineering-case-studies/story-pricegram.html), we had to make offers from different shops comparable. At [GeMorph](https://me-au.github.io/engineering-case-studies/story-geomorph.html), we had to decide what information a researcher or investigator would need to check a result.
+On [Pricegram’s founding team](https://me-au.github.io/engineering-case-studies/story-pricegram.html), I designed how five retailers’ catalogs would feed one search engine. At [GeMorph](https://me-au.github.io/engineering-case-studies/story-geomorph.html), I helped turn our university research into a working prototype and co-founded the company. Today I work across 3D modeling and the design of our investigative AI platform.
 
 **2023 · Pricegram** — I joined the founding team as its data engineer. We reached the NUST FICS finals with a shopping comparison product for Pakistan.
 
@@ -18,12 +18,12 @@ Two ventures shaped the way I build software. At [Pricegram](https://me-au.githu
 |---|---|---|
 | GeMorph | A research prototype spanning 3D modeling, surface evaluation and a reporting application | [Research design](https://github.com/Me-AU/GeMorph/blob/main/RESEARCH.md) and [recreated app](https://me-au.github.io/engineering-case-studies/app.html) |
 | Investigative AI | A search planner and a reviewer that can retain the supported part of an answer | [Review logic and tests](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/evidence-review.md) |
-| Pricegram | Retailer crawlers and a common format for product offers | [Retailer scripts](https://github.com/Me-AU/pricegram-crawler#the-team-project) and [checkout demo](https://me-au.github.io/engineering-case-studies/price.html) |
+| Pricegram | A product search spanning five retailers, from extraction to ranked offers | [Retailer scripts](https://github.com/Me-AU/pricegram-crawler#the-team-project) and [checkout demo](https://me-au.github.io/engineering-case-studies/price.html) |
 | CloudSnap | Daily bandwidth accounting and email alerts for a photo gallery | [Seven service checks](https://github.com/Me-AU/usage-monitoring-microservice) |
 
 ## GeMorph final-year research prototype
 
-A mean reconstruction error gave our team a number for the whole surface. I wanted to see whether a single region accounted for most of it.
+Our research asks how much facial shape and appearance we can infer from genomic information. One question we needed to answer along the way was how much detail a model loses even when it starts with a known surface. My [public reconstruction experiment](https://github.com/Me-AU/mesh-fit-diagnostics/tree/main/experiment) isolates that second question on generated shapes.
 
 As part of our three-person [NUST SEECS team](https://vision.seecs.edu.pk/projects/gemorph-generating-3d-facial-models-genomic), I co-designed the study of genomic information and 3D facial shape, planned experiments and built the prototype with my teammates. My geometry work included [building a reference shape](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/mesh-reference-geometry.md), [assigning surface materials](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/geometry-surface-preparation.md) and evaluating mesh differences. On the [synthetic error map](https://github.com/Me-AU/mesh-fit-diagnostics) a peak of 0.22 sits behind a mean of 0.013. These are controlled offsets on an invented surface.
 
@@ -39,9 +39,11 @@ In [our investigation workflow](https://me-au.github.io/engineering-case-studies
 
 ## Pricegram
 
-**The cheapest listing can become the more expensive order.** In the [two-store example](https://github.com/Me-AU/pricegram-crawler#reproduce-the-comparison), a PKR 300 delivery charge reverses a PKR 150 advantage. The other shop leaves its warranty unspecified. A buyer can compare totals and still see which term is missing.
+I co-designed [Pricegram](https://github.com/Me-AU/pricegram) with four teammates. We reached the [NUST FICS 2023 finals](https://seecs.nust.edu.pk/wp-content/uploads/2025/05/BESE-2025-Graduate-Booklet.pdf#page=33). I designed the collection workflow across five retailers, separated product discovery from page parsing and built the integrations with Selenium and Beautiful Soup.
 
-I co-designed the comparison product as the data engineer on [Pricegram’s founding team](https://github.com/Me-AU/pricegram). We reached the [NUST FICS 2023 finals](https://seecs.nust.edu.pk/wp-content/uploads/2025/05/BESE-2025-Graduate-Booklet.pdf#page=33). I separated product discovery from retailer-specific extraction, worked on failure handling and updated driver setup. The original scripts use Selenium and Beautiful Soup. Our team’s [search component](https://github.com/Me-AU/pricegram#components) could use the specifications behind a shopper’s query to order the results. I built the separate fictional example to make the comparison rules inspectable without a live store.
+A shopper looking for a laptop gave our [search service](https://github.com/Me-AU/pricegram#how-a-shopper-finds-a-product) three requirements. Our team ranked candidates against the seven possible combinations, then checked individual fields. What my parsers captured from each store affected which machines reached the shortlist.
+
+The [fictional checkout example](https://github.com/Me-AU/pricegram-crawler#reproduce-the-comparison) illustrates a second decision. A PKR 300 delivery charge reverses a PKR 150 advantage. The other shop leaves its warranty unspecified, so the buyer still needs to check the terms.
 
 [Team crawler changes](https://github.com/Me-AU/pricegram-crawler#the-team-project) · [How missing terms affect comparisons](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/comparison-records.md)
 
