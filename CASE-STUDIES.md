@@ -4,6 +4,28 @@
 
 [Profile](README.md) · [All projects](PROJECTS.md) · [Run the examples](WORK-SAMPLES.md) · [Engineering notes](https://github.com/Me-AU/engineering-case-studies)
 
+## Selected publications
+
+### [A Cross-Modal Playbook: Mapping Non-Traditional Inputs to Complex Outputs](https://www.preprints.org/manuscript/202612.0984)
+
+**Review preprint · Preprints.org · 9 December 2026 · Version 1, not peer-reviewed**  
+Syed Ahsan Ullah Tanweer and Navaira Rehman contributed equally and share first authorship.
+
+How can we tell whether an image reconstructed from brain activity reflects what someone saw? A powerful generator can produce convincing detail even when the measurements contain little information about it.
+
+We compared 25 core studies spanning brain imaging, WiFi sensing and molecular data. We looked at what researchers could learn from limited paired examples, how they connected measurements to outputs, and which evaluations could distinguish a response to the input from a plausible guess.
+
+That distinction also shapes my [3D evaluation work](https://github.com/Me-AU/GeMorph/blob/main/RESEARCH.md). Reconstructing a known surface and predicting its shape from an independent signal are different tests.
+
+### [Genomic Data, AI and Governance](https://www.gemorph.com/publications/genomic-data-ai-and-governance)
+
+**GeMorph white paper**  
+Arooj Azad, Ahsan Ullah Tanweer, Navaira Rehman and Syeda Fatima Roshan Haneef
+
+Genomic information can reveal something about a donor’s relatives as well as the donor. What happens when a research dataset is later considered for AI training?
+
+We compare approaches in the United States, the European Union and China. We examine how institutions can define permitted uses, decide who gets access and review a proposed change of purpose. [Read the PDF](https://www.gemorph.com/publications/genomic-data-ai-and-governance.pdf).
+
 ## From research to a product
 
 I joined [Pricegram](https://me-au.github.io/engineering-case-studies/story-pricegram.html) as the founding data engineer. Today I’m technical co-founder of [GeMorph](https://me-au.github.io/engineering-case-studies/story-geomorph.html). In both products, a design decision about data determined what someone could trust on screen.

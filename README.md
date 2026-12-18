@@ -4,6 +4,14 @@ What can genomic data tell us about facial shape? When case records disagree, wh
 
 **[Research](https://me-au.github.io/engineering-case-studies/story-geomorph.html)** · **[Code & tests](https://github.com/Me-AU/Me-AU/blob/main/WORK-SAMPLES.md)** · **[Client work](https://github.com/Me-AU/Me-AU/blob/main/PROJECTS.md#client-work)** · [Contact](https://www.linkedin.com/in/ahsan-ullah-tanweer/)
 
+## Selected publications
+
+**[A Cross-Modal Playbook](https://www.preprints.org/manuscript/202612.0984)** · Review preprint · Co-first author with Navaira Rehman  
+When AI reconstructs an image from brain activity, how much comes from the signal and how much does the model fill in? We reviewed 25 core studies, from brain imaging to human pose estimation using WiFi.
+
+**[Genomic Data, AI and Governance](https://www.gemorph.com/publications/genomic-data-ai-and-governance)** · GeMorph white paper · Co-author  
+Who should decide whether genomic data collected for one purpose can be reused to train AI? We examine consent, privacy risks for relatives and institutional oversight.
+
 ## Selected work
 
 <a name="gemorph--from-a-research-question-to-a-prototype"></a><a name="gemorph--3d-research-and-product-engineering"></a><a name="gemorph--3d-facial-modeling-from-genomic-data"></a><a name="gemorph--from-university-research-to-a-startup"></a>
