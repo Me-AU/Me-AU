@@ -6,10 +6,10 @@
 
 | Start with a question | Inspect the implementation |
 |---|---|
-| What detail does a learned 3D representation lose? | [Reconstruction experiment](https://github.com/Me-AU/mesh-fit-diagnostics/tree/main/experiment) · Training and held-out generated surfaces, a baseline and a local failure. |
-| Which claims survive a missing or conflicting source? | [Evidence evaluation](https://github.com/Me-AU/claim-evidence-tracer/tree/main/evaluation) · Expected and observed behavior on invented records. |
-| How do overdue searches recover without duplicating results? | [Scheduler transaction](https://github.com/Me-AU/persistent-job-scheduler) · Recover both the schedule and saved item history. |
-| Does a restarted collector produce the same output? | [Batch recovery](https://github.com/Me-AU/batch-recovery-demo) · Compare a million synthetic rows by key and value. |
+| What detail does a learned 3D representation lose? | [Reconstruction experiment](https://github.com/Me-AU/mesh-fit-diagnostics#a-reconstruction-experiment) · On 17 of 32 synthetic surfaces, a lower average error came with a larger peak error when moving from six to ten components. |
+| Which claims survive a missing or conflicting source? | [Evidence evaluation](https://github.com/Me-AU/claim-evidence-tracer/tree/main/evaluation) · Following explicit links improved exact matches from 12/16 to 16/16 record subsets. Both rules matched only 3/8 harder cases. All records are fictional. |
+| How do overdue searches recover without duplicating results? | [Scheduler transaction](https://github.com/Me-AU/persistent-job-scheduler) · Interrupt a write and see why a search stays due until its results and next run time commit together. |
+| Does a restarted collector produce the same output? | [Batch recovery](https://github.com/Me-AU/batch-recovery-demo) · Every one of a million synthetic rows matched the uninterrupted run after recovery. A replay added zero rows. |
 
 [Browse the browser demos](https://me-au.github.io/engineering-case-studies/#demos) · [Review the original project decisions](https://github.com/Me-AU/Me-AU/blob/main/CASE-STUDIES.md)
 

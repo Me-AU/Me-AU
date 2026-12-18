@@ -6,13 +6,13 @@
 
 ## From research to a product
 
-On [Pricegram’s founding team](https://me-au.github.io/engineering-case-studies/story-pricegram.html), I designed how five retailers’ catalogs would feed one search engine. At [GeMorph](https://me-au.github.io/engineering-case-studies/story-geomorph.html), I helped turn our university research into a working prototype and co-founded the company. Today I work across 3D modeling and the design of our investigative AI platform.
+I joined [Pricegram](https://me-au.github.io/engineering-case-studies/story-pricegram.html) as the founding data engineer. Today I’m technical co-founder of [GeMorph](https://me-au.github.io/engineering-case-studies/story-geomorph.html). In both products, a design decision about data determined what someone could trust on screen.
 
-**2023 · Pricegram** — I joined the founding team as its data engineer. We reached the NUST FICS finals with a shopping comparison product for Pakistan.
+**2023 · Pricegram** — I designed the retailer integrations behind a comparison shopping product for Pakistan. A missing model number could make two different laptops look interchangeable. Our team reached the NUST FICS finals.
 
-**2025 · GeMorph at NUST** — Our three-person team combined computational genomics and 3D vision in a research prototype. It won [first place in the industry category at SEECS Open House](https://www.gemorph.com/).
+**2025 · GeMorph at NUST** — Our three-person team studied facial shape and appearance using computational genomics and 3D vision. I built tools that showed where a reconstruction lost detail and a reporting app that let users return to a pending request. Our prototype won [first place in the industry category at SEECS Open House](https://www.linkedin.com/posts/ahsan-ullah-tanweer_were-proud-to-announce-that-gemorph-won-activity-7331298245375143937-69jc).
 
-**2026 · Building GeMorph** — As technical co-founder, I work on the research and on software that helps investigators search and review case records. [GeMorph](https://www.gemorph.com/) was selected for the Punjab Information Technology Board’s Accelerate Punjab incubation programme.
+**2026 · GeMorph** — I co-designed how our investigative AI searches a case and built the checks that link claims to the underlying records. The Punjab Information Technology Board selected [GeMorph](https://www.gemorph.com/) for its Accelerate Punjab incubation programme.
 
 | Project | What I built with the team | Evidence |
 |---|---|---|
