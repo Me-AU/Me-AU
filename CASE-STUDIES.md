@@ -11,20 +11,20 @@
 **Review preprint · Preprints.org · 9 December 2026 · Version 1, not peer-reviewed**  
 Syed Ahsan Ullah Tanweer and Navaira Rehman contributed equally and share first authorship.
 
-How can we tell whether an image reconstructed from brain activity reflects what someone saw? A powerful generator can produce convincing detail even when the measurements contain little information about it.
+A model trained to generate images already knows a great deal about what a scene might look like. When it reconstructs an image from brain activity, which details can we attribute to the recording?
 
-We compared 25 core studies spanning brain imaging, WiFi sensing and molecular data. We looked at what researchers could learn from limited paired examples, how they connected measurements to outputs, and which evaluations could distinguish a response to the input from a plausible guess.
+We compared 25 core studies across brain imaging, WiFi sensing and molecular data. Many teams used pretrained models to make the most of scarce paired examples. That choice also made evaluation harder. An image can look realistic even if the generator largely ignores the input.
 
-That distinction also shapes my [3D evaluation work](https://github.com/Me-AU/GeMorph/blob/main/RESEARCH.md). Reconstructing a known surface and predicting its shape from an independent signal are different tests.
+The same distinction matters in my [3D evaluation work](https://github.com/Me-AU/GeMorph/blob/main/RESEARCH.md). A model that reconstructs a known face accurately still needs a separate test to establish what it can infer from genomic data.
 
 ### [Genomic Data, AI and Governance](https://www.gemorph.com/publications/genomic-data-ai-and-governance)
 
 **GeMorph white paper**  
 Arooj Azad, Ahsan Ullah Tanweer, Navaira Rehman and Syeda Fatima Roshan Haneef
 
-Genomic information can reveal something about a donor’s relatives as well as the donor. What happens when a research dataset is later considered for AI training?
+A donor agrees to one research study. Years later, another team wants to use the dataset to train an AI model. The decision can affect relatives who never took part in the original study.
 
-We compare approaches in the United States, the European Union and China. We examine how institutions can define permitted uses, decide who gets access and review a proposed change of purpose. [Read the PDF](https://www.gemorph.com/publications/genomic-data-ai-and-governance.pdf).
+We compare governance frameworks in the United States, the European Union and China. We focus on how institutions assess the scope of consent, control access and review new uses of genomic data. [Read the PDF](https://www.gemorph.com/publications/genomic-data-ai-and-governance.pdf).
 
 ## From research to a product
 

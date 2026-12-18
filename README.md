@@ -1,28 +1,22 @@
-<a name="syed-ahsan-ullah-tanweer"></a>**As technical co-founder of [GeMorph](https://www.gemorph.com/), I build AI for forensic research and investigations.**
+<a name="syed-ahsan-ullah-tanweer"></a>**I build AI tools for investigators as technical co-founder of [GeMorph](https://www.gemorph.com/).**
 
-What can genomic data tell us about facial shape? When case records disagree, which parts of an AI answer can an investigator verify? Those questions shape my work in 3D vision and evidence retrieval.
+My research explores how genomic variation relates to 3D facial shape. I also design software that lets investigators trace an AI answer back to the case file and see where the records disagree.
 
-**[Research](https://me-au.github.io/engineering-case-studies/story-geomorph.html)** · **[Code & tests](https://github.com/Me-AU/Me-AU/blob/main/WORK-SAMPLES.md)** · **[Client work](https://github.com/Me-AU/Me-AU/blob/main/PROJECTS.md#client-work)** · [Contact](https://www.linkedin.com/in/ahsan-ullah-tanweer/)
-
-## Selected publications
-
-**[A Cross-Modal Playbook](https://www.preprints.org/manuscript/202612.0984)** · Review preprint · Co-first author with Navaira Rehman  
-When AI reconstructs an image from brain activity, how much comes from the signal and how much does the model fill in? We reviewed 25 core studies, from brain imaging to human pose estimation using WiFi.
-
-**[Genomic Data, AI and Governance](https://www.gemorph.com/publications/genomic-data-ai-and-governance)** · GeMorph white paper · Co-author  
-Who should decide whether genomic data collected for one purpose can be reused to train AI? We examine consent, privacy risks for relatives and institutional oversight.
+**[Research](https://me-au.github.io/engineering-case-studies/story-geomorph.html)** · **[Publications](#selected-publications)** · **[Code & tests](https://github.com/Me-AU/Me-AU/blob/main/WORK-SAMPLES.md)** · **[Client work](https://github.com/Me-AU/Me-AU/blob/main/PROJECTS.md#client-work)** · [Contact](https://www.linkedin.com/in/ahsan-ullah-tanweer/)
 
 ## Selected work
 
 <a name="gemorph--from-a-research-question-to-a-prototype"></a><a name="gemorph--3d-research-and-product-engineering"></a><a name="gemorph--3d-facial-modeling-from-genomic-data"></a><a name="gemorph--from-university-research-to-a-startup"></a>
 
-### [GeMorph · From computational genomics to a 3D research prototype](https://github.com/Me-AU/GeMorph)
+<a name="gemorph--from-computational-genomics-to-a-3d-research-prototype"></a>
 
-At [NUST](https://vision.seecs.edu.pk/projects/gemorph-generating-3d-facial-models-genomic), our three-person team studied how genomic variation relates to facial shape and appearance. I co-designed the experiments, built tools to map 3D reconstruction errors and developed the Flutter and FastAPI reporting app. A user could close the app and return to the same request when the report was ready.
+### [GeMorph · Modeling facial shape from genomic data](https://github.com/Me-AU/GeMorph)
 
-Our prototype won [first place in the industry category at SEECS Open House 2025](https://www.linkedin.com/posts/ahsan-ullah-tanweer_were-proud-to-announce-that-gemorph-won-activity-7331298245375143937-69jc). That research grew into GeMorph.
+Our three-person team at [NUST](https://vision.seecs.edu.pk/projects/gemorph-generating-3d-facial-models-genomic) developed the research prototype that became GeMorph. It won [first place in the industry category at SEECS Open House 2025](https://www.linkedin.com/posts/ahsan-ullah-tanweer_were-proud-to-announce-that-gemorph-won-activity-7331298245375143937-69jc).
 
-**What can a lower average error hide?** In a separate experiment on 32 synthetic surfaces, increasing a PCA model from six to ten components reduced mean error on every surface. On **17 of 32**, the worst local error grew.
+I co-designed the experiments, mapped reconstruction errors across 3D surfaces and built the reporting app in Flutter and FastAPI. Users could close the app while a request was processing and return later to retrieve the report.
+
+**A better average can hide a worse local error.** In a separate experiment on 32 synthetic surfaces, increasing a PCA model from six to ten components reduced the mean error on every surface. On **17 of 32**, the largest error at any one point increased.
 
 [![A cross-section shows a sharp peak missing from the reconstructed surface. The error map locates the loss.](https://raw.githubusercontent.com/Me-AU/mesh-fit-diagnostics/main/experiment/results.svg)](https://github.com/Me-AU/mesh-fit-diagnostics#a-reconstruction-experiment)
 
@@ -48,13 +42,21 @@ A plant that underperforms for weeks can teach a model to expect too little powe
 
 A lender needed to compare markets state by state. I built a pipeline that organized property and mortgage information into filterable files totaling **4.2 million rows** across two cohorts. Each state could resume independently after an interruption.
 
-Which effects pedals actually sold? For a separate music equipment study, I screened 111,415 marketplace links and found sales on **3,225 of 6,718** product pages over 30 days. The client could rank products by units sold or by dollar volume.
+A second client wanted to rank effects pedals by units sold and by revenue. I screened 111,415 marketplace links and found that **3,225 of 6,718** product pages showed at least one sale in 30 days.
 
 <a name="pricegram--the-data-behind-a-comparison-product"></a><a name="pricegram--nust-fics-2023-finalist"></a><a name="pricegram--one-search-across-five-pakistani-retailers"></a>
 
 ### [Pricegram · One search across five Pakistani retailers](https://me-au.github.io/engineering-case-studies/story-pricegram.html)
 
 A laptop’s model number might appear in a title at one store and in a specification table at another. As Pricegram’s founding data engineer, I built the five retailer integrations behind our product search and co-designed the shopping experience. Our team reached the NUST FICS 2023 finals.
+
+## Selected publications
+
+**[A Cross-Modal Playbook](https://www.preprints.org/manuscript/202612.0984)** · Review preprint · Co-first author with Navaira Rehman  
+We reviewed 25 core studies, including image reconstruction from brain activity and pose estimation from WiFi signals. We examined how researchers tell which details came from the measurements and which the model filled in.
+
+**[Genomic Data, AI and Governance](https://www.gemorph.com/publications/genomic-data-ai-and-governance)** · GeMorph white paper · Co-author  
+Genomic data can reveal information about a donor’s relatives. We compare how the US, the EU and China address consent and oversight when researchers reuse that data to train AI.
 
 <a name="from-the-engineering-case-studies"></a><a name="geometric-learning--making-model-behavior-easier-to-check"></a><a name="more-projects"></a>
 
