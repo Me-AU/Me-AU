@@ -4,7 +4,19 @@
 
 ## Start here
 
-**What stays true when evidence disappears, a process crashes or a model loses detail?** Each of these independent examples lets you change one condition and inspect the result. The original projects and team contributions are documented separately.
+### Code I contributed to team projects
+
+- **Retail search** · [Read my Czone parser](https://github.com/Me-AU/pricegram-crawler/blob/main/Scraping/Czone/product_scraper.py) alongside the [team search design](https://github.com/Me-AU/pricegram#how-a-shopper-finds-a-product). A missing delivery fee and a free delivery offer have different meanings.
+- **Backend services** · [Inspect my CloudSnap handlers](https://github.com/Me-AU/usage-monitoring-microservice/blob/main/app.js) and [run the seven offline checks](#cloudsnap-usage-monitoring). See why an accepted alert request can still fail to send.
+- **Computer vision** · [Open my VisionRD training notebook](https://github.com/Me-AU/VRD-AI-Hackathon24/blob/main/dataloader/test.ipynb) to see how variable-length clips enter the training loop. [Check the padding](#video-loaders) on a CPU.
+
+**Research adaptations** · In [SpiralNet++ and 3D-CGAN](#geometry-adaptation-checks), I tested scale restoration and the shape of a discriminator’s output on a final batch of one. Both sections credit the original implementations.
+
+**Private systems** · The engineering notes describe [38 response composition tests with simulated reviews](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/evidence-review.md#what-i-tested) and [Flutter and FastAPI report handling](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/prototype-to-report.md). These describe tests on the original projects. The experiments below are independent public implementations.
+
+### Experiments you can reproduce
+
+Change one condition, inspect the result and compare it with the saved output.
 
 | Start with a question | Inspect the implementation |
 |---|---|
@@ -13,9 +25,7 @@
 | How do overdue searches recover without duplicating results? | [Scheduler transaction](https://github.com/Me-AU/persistent-job-scheduler) · Interrupt a write and see why a search stays due until its results and next run time commit together. |
 | Does a restarted collector produce the same output? | [Batch recovery](https://github.com/Me-AU/batch-recovery-demo) · Every one of a million synthetic rows matched the uninterrupted run after recovery. A replay added zero rows. |
 
-**Team software.** [Pricegram’s search](https://github.com/Me-AU/pricegram#how-a-shopper-finds-a-product) uses the retailer data I integrated. For [CloudSnap](#cloudsnap-usage-monitoring), I built the bandwidth service and tested what happens when the email handoff fails.
-
-**Adaptations of research code.** In [SpiralNet++ and 3D-CGAN](#geometry-adaptation-checks), check how normalization affects distance measurements and why the discriminator’s output shape changes on the final batch. Both sections credit the original implementations.
+The [original project decisions](https://github.com/Me-AU/Me-AU/blob/main/CASE-STUDIES.md) explain which part of each system these experiments isolate.
 
 [Open the interactive demos](https://me-au.github.io/engineering-case-studies/#demos) · [Review the original project decisions](https://github.com/Me-AU/Me-AU/blob/main/CASE-STUDIES.md)
 
