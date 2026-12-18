@@ -2,7 +2,7 @@
 
 My research explores how genomic variation relates to 3D facial shape. I also design software that lets investigators trace an AI answer back to the case file and see where the records disagree.
 
-**[Research](https://me-au.github.io/engineering-case-studies/story-geomorph.html)** · **[Publications](#selected-publications)** · **[Code & tests](https://github.com/Me-AU/Me-AU/blob/main/WORK-SAMPLES.md)** · **[Client work](https://github.com/Me-AU/Me-AU/blob/main/PROJECTS.md#client-work)** · [Contact](https://www.linkedin.com/in/ahsan-ullah-tanweer/)
+**[Research](https://me-au.github.io/engineering-case-studies/story-geomorph.html)** · **[Publications](#user-content-selected-publications)** · **[Code & tests](https://github.com/Me-AU/Me-AU/blob/main/WORK-SAMPLES.md)** · **[Client work](https://github.com/Me-AU/Me-AU/blob/main/PROJECTS.md#client-work)** · [Contact](https://www.linkedin.com/in/ahsan-ullah-tanweer/)
 
 ## Selected work
 
