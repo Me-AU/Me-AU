@@ -4,14 +4,20 @@
 
 ## Start here
 
+**What stays true when evidence disappears, a process crashes or a model loses detail?** Each of these independent examples lets you change one condition and inspect the result. The original projects and team contributions are documented separately.
+
 | Start with a question | Inspect the implementation |
 |---|---|
-| What detail does a learned 3D representation lose? | [Reconstruction experiment](https://github.com/Me-AU/mesh-fit-diagnostics#a-reconstruction-experiment) · On 17 of 32 synthetic surfaces, a lower average error came with a larger peak error when moving from six to ten components. |
 | Which claims survive a missing or conflicting source? | [Evidence evaluation](https://github.com/Me-AU/claim-evidence-tracer/tree/main/evaluation) · Following explicit links improved exact matches from 12/16 to 16/16 record subsets. Both rules matched only 3/8 harder cases. All records are fictional. |
+| What detail does a learned 3D representation lose? | [Reconstruction experiment](https://github.com/Me-AU/mesh-fit-diagnostics#a-reconstruction-experiment) · On 17 of 32 synthetic surfaces, a lower average error came with a larger peak error when moving from six to ten components. |
 | How do overdue searches recover without duplicating results? | [Scheduler transaction](https://github.com/Me-AU/persistent-job-scheduler) · Interrupt a write and see why a search stays due until its results and next run time commit together. |
 | Does a restarted collector produce the same output? | [Batch recovery](https://github.com/Me-AU/batch-recovery-demo) · Every one of a million synthetic rows matched the uninterrupted run after recovery. A replay added zero rows. |
 
-[Browse the browser demos](https://me-au.github.io/engineering-case-studies/#demos) · [Review the original project decisions](https://github.com/Me-AU/Me-AU/blob/main/CASE-STUDIES.md)
+**Team software.** [Pricegram’s search](https://github.com/Me-AU/pricegram#how-a-shopper-finds-a-product) uses the retailer data I integrated. For [CloudSnap](#cloudsnap-usage-monitoring), I built the bandwidth service and tested what happens when the email handoff fails.
+
+**Adaptations of research code.** In [SpiralNet++ and 3D-CGAN](#geometry-adaptation-checks), check how normalization affects distance measurements and why the discriminator’s output shape changes on the final batch. Both sections credit the original implementations.
+
+[Open the interactive demos](https://me-au.github.io/engineering-case-studies/#demos) · [Review the original project decisions](https://github.com/Me-AU/Me-AU/blob/main/CASE-STUDIES.md)
 
 For the full projects behind these tests, start with [GeMorph](https://me-au.github.io/engineering-case-studies/story-geomorph.html), [investigative AI](https://me-au.github.io/engineering-case-studies/story-investigation.html), [solar power](https://me-au.github.io/engineering-case-studies/story-solar.html), [commercial data systems](https://me-au.github.io/engineering-case-studies/story-data.html) or [Pricegram](https://me-au.github.io/engineering-case-studies/story-pricegram.html).
 

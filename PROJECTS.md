@@ -6,17 +6,19 @@
 
 ## Client work
 
+I build data systems for market research and automation tools that keep decisions with the client. A lending team can filter records by market before opening individual profiles. An executive can delegate inbox triage while keeping the final say over replies.
+
 | Client question | What I delivered | Explore |
 |---|---|---|
-| How can a lender research property investors market by market? | State files with filterable property and mortgage records. The pipeline saved **4,210,184 rows** across two cohorts and could resume a single state. | [Collection and recovery](https://me-au.github.io/engineering-case-studies/story-data.html) |
+| How can a lender research property investors market by market? | State files with filterable property and mortgage records. The pipeline saved **4,210,184 rows** across two cohorts and could resume a single state. | [Filter a fictional state file](https://me-au.github.io/engineering-case-studies/story-data.html#state-file) |
 | Which effects pedals sold, and which accounted for the most sales revenue? | A 30-day sales analysis by units and dollar volume. **3,225 of 6,718** distinct product links showed a sale. | [How I measured demand](https://me-au.github.io/engineering-case-studies/story-data.html#marketplace) |
-| Which messages can an executive delegate without giving up approval? | A Gmail and Calendar assistant that filed routine mail, prepared threaded drafts and suggested meeting times. Feedback changed reply length, formatting and handling of self-replies. | [Design and scheduling limits](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/inbox-workflow.md) |
+| Which messages can an executive delegate without giving up approval? | A Gmail and Calendar assistant that filed routine mail, prepared threaded drafts and suggested meeting times. | [Design and scheduling limits](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/inbox-workflow.md) |
 
 The state files can contain overlapping records. The music study counts distinct links. Interactive examples use fictional data.
 
 ### Automation and analytics
 
-**Email automation.** Project notes record a manual review of 100 messages. The [interactive inbox](https://me-au.github.io/engineering-case-studies/inbox.html) illustrates the intended scheduling behavior. The [original helper](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/inbox-workflow.md) can suggest a time that has already passed.
+**Executive automation.** After feedback on draft length and formatting, I revised how the assistant composed replies and handled messages the executive had sent herself. The project notes record a manual review of 100 messages. The [interactive inbox](https://me-au.github.io/engineering-case-studies/inbox.html) illustrates the intended scheduling behavior. The [original helper](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/inbox-workflow.md) can suggest a time that has already passed.
 
 **Financial analytics.** My [futures research dashboard](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/market-research-dashboard.md) maps futures contracts to exchanges, calculates indicators across timeframes and exports a filtered watchlist. The archive holds 7,177 observations across nine symbols. A separate computer vision prototype explored chart patterns and notifications. [Try a watchlist with fictional instruments](https://me-au.github.io/engineering-case-studies/market.html).
 
@@ -44,7 +46,7 @@ On our investigation platform, my team and I combined structured records, graph 
 
 **[From research to GeMorph](https://me-au.github.io/engineering-case-studies/story-geomorph.html)** · [GeMorph](https://github.com/Me-AU/GeMorph) · [NUST project record](https://vision.seecs.edu.pk/projects/gemorph-generating-3d-facial-models-genomic) · [Research design](https://github.com/Me-AU/GeMorph/blob/main/RESEARCH.md) · [Explore the 3D surface](https://me-au.github.io/engineering-case-studies/geometry.html)
 
-Our [NUST prototype](https://www.gemorph.com/) won first place in the industry category at SEECS Open House 2025. I co-designed the study, worked on modeling and built [tools for evaluating reconstructions](https://github.com/Me-AU/mesh-fit-diagnostics). In related geometric deep learning work, I tested the scale of reconstruction error in [SpiralNet++](https://github.com/Me-AU/spiralnet_plus) and model interfaces in [3D-CGAN](https://github.com/Me-AU/3D-CGAN).
+Our [NUST prototype](https://vision.seecs.edu.pk/projects/gemorph-generating-3d-facial-models-genomic) won first place in the industry category at SEECS Open House 2025. I co-designed the study, worked on modeling and built [tools for evaluating reconstructions](https://github.com/Me-AU/mesh-fit-diagnostics). In related geometric deep learning work, I checked whether the evaluator could recover a known displacement after restoring the original coordinate scale in [SpiralNet++](https://github.com/Me-AU/spiralnet_plus) and model interfaces in [3D-CGAN](https://github.com/Me-AU/3D-CGAN).
 
 - [GeMorph’s research application](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/prototype-to-report.md) · Flutter submission, FastAPI processing, status checks and report retrieval.
 - [3D reconstruction error analysis](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/mesh-diagnostics.md) · An OBJ comparison tool and a map of displacement at each vertex.
@@ -58,7 +60,7 @@ Our [NUST prototype](https://www.gemorph.com/) won first place in the industry c
 
 **[How the solar model works](https://me-au.github.io/engineering-case-studies/story-solar.html)** · [Telemetry Baselines](https://github.com/Me-AU/telemetry-baselines) · [Inspect one day of generated readings](https://me-au.github.io/engineering-case-studies/solar.html)
 
-For solar power, I used weather and inverter telemetry to model healthy operation and identify unexplained shortfalls. My [thermal imagery work](https://me-au.github.io/engineering-case-studies/regions.html) focused on segmentation and selecting regions for inspection. For temporal action segmentation and instructional video, I wrote a [VisionRD training notebook](https://github.com/Me-AU/VRD-AI-Hackathon24) and adapted the [Bridge-Prompt loader](https://github.com/Me-AU/Bridge-Prompt).
+For solar power, I used weather and inverter telemetry to model healthy operation and identify unexplained shortfalls. In [thermal inspection](https://me-au.github.io/engineering-case-studies/regions.html), I ran segmentation experiments to identify regions for review. Two overlapping detections can be separate components. Removing one too early can hide it from the inspector. For temporal action segmentation and instructional video, I wrote a [VisionRD training notebook](https://github.com/Me-AU/VRD-AI-Hackathon24) and adapted the [Bridge-Prompt loader](https://github.com/Me-AU/Bridge-Prompt).
 
 - [Solar PV behavioral digital twin](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/industrial-signal-modeling.md) · A weather-adjusted operating model built from solar plant telemetry.
 - [SCADA time-series engineering](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/industrial-telemetry.md) · Timestamp checks and feature windows for solar forecasting.

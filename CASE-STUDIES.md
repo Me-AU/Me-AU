@@ -6,6 +6,8 @@
 
 ## Selected publications
 
+**How much can a model infer from the data it receives?** That question connects my work on 3D facial shape with our review of how researchers evaluate models across different fields. In our governance work, we ask who gets to decide how sensitive data can be reused.
+
 ### [A Cross-Modal Playbook: Mapping Non-Traditional Inputs to Complex Outputs](https://www.preprints.org/manuscript/202612.0984)
 
 **Review preprint · Preprints.org · 9 December 2026 · Version 1, not peer-reviewed**  
@@ -28,9 +30,9 @@ We compare governance frameworks in the United States, the European Union and Ch
 
 ## From research to a product
 
-I joined [Pricegram](https://me-au.github.io/engineering-case-studies/story-pricegram.html) as the founding data engineer. Today I’m technical co-founder of [GeMorph](https://me-au.github.io/engineering-case-studies/story-geomorph.html). In both products, a design decision about data determined what someone could trust on screen.
+At [Pricegram](https://me-au.github.io/engineering-case-studies/story-pricegram.html), I built the data integrations behind a shopper’s shortlist. As technical co-founder of [GeMorph](https://me-au.github.io/engineering-case-studies/story-geomorph.html), I now build tools that let investigators check an AI answer. Both products depend on keeping a result connected to the original source, down to a seller’s model number or a sentence in a case file.
 
-**2023 · Pricegram** — I designed the retailer integrations behind a comparison shopping product for Pakistan. A missing model number could make two different laptops look interchangeable. Our team reached the NUST FICS finals.
+**2023 · Pricegram** — As founding data engineer, I integrated five Pakistani retailers into our comparison search. A missing model number could make two different laptops look interchangeable. Our team reached the NUST FICS finals.
 
 **2025 · GeMorph at NUST** — Our three-person team studied facial shape and appearance using computational genomics and 3D vision. I built tools that showed where a reconstruction lost detail and a reporting app that let users return to a pending request. Our prototype won [first place in the industry category at SEECS Open House](https://www.linkedin.com/posts/ahsan-ullah-tanweer_were-proud-to-announce-that-gemorph-won-activity-7331298245375143937-69jc).
 
