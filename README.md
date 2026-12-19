@@ -2,9 +2,9 @@
 
 I also helped build an investigative AI platform. I co-designed the search system that lets investigators reconstruct events, compare conflicting accounts and trace claims to the case file.
 
-- **Research** · [GeMorph and 3D vision](#geomorph) · [Publications](#selected-publications)
-- **Applied AI** · [Investigative AI](#investigations) · [Solar power](#solar)
-- **Data and products** · [Client work](#data) · [Pricegram](#pricegram) · [Automation and markets](#automation)
+- **Research** · [GeMorph and 3D vision](#user-content-geomorph) · [Publications](#user-content-selected-publications)
+- **Applied AI** · [Investigative AI](#user-content-investigations) · [Solar power](#user-content-solar)
+- **Data and products** · [Client work](#user-content-data) · [Pricegram](#user-content-pricegram) · [Automation and markets](#user-content-automation)
 
 <a name="syed-ahsan-ullah-tanweer"></a><a name="selected-work"></a><a name="gemorph--from-a-research-question-to-a-prototype"></a><a name="gemorph--3d-research-and-product-engineering"></a><a name="gemorph--3d-facial-modeling-from-genomic-data"></a><a name="gemorph--from-university-research-to-a-startup"></a><a name="gemorph--from-computational-genomics-to-a-3d-research-prototype"></a><a name="gemorph--modeling-facial-shape-from-genomic-data"></a><a name="gemorph--what-can-dna-tell-us-about-facial-shape"></a>
 
