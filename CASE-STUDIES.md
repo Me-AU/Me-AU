@@ -6,7 +6,7 @@
 
 ## Selected publications
 
-**How much of a convincing reconstruction comes from the measurement?** In our 3D work, a model could produce a plausible face simply by approximating the average. The same problem appears wherever a model has already learned what its output should look like.
+**How much of a reconstruction comes from the input?** A model might produce a plausible face by returning something close to the average. In our 3D work that makes the reference face a serious competitor. In our review, we looked at how other researchers isolate the contribution of the measurement itself.
 
 ### [A Cross-Modal Playbook: Mapping Non-Traditional Inputs to Complex Outputs](https://www.preprints.org/manuscript/202612.0984)
 
@@ -30,15 +30,23 @@ We compare governance frameworks in the United States, the European Union and Ch
 
 ## From research to a product
 
-Our three-person NUST team won [first place in the industry category at SEECS Open House 2025](https://www.linkedin.com/posts/ahsan-ullah-tanweer_were-proud-to-announce-that-gemorph-won-activity-7331298245375143937-69jc) with a research prototype in computational genomics and 3D vision. It grew into [GeMorph](https://www.gemorph.com/), where I’m technical co-founder. In 2026, the Punjab Information Technology Board selected us for Accelerate Punjab.
+As technical co-founder of [GeMorph](https://me-au.github.io/engineering-case-studies/story-geomorph.html), I work on investigative software that connects AI answers to source records. I came to that problem through computational genomics and 3D vision. In both settings, an output can look convincing while leaving the most important question unanswered. What evidence supports this particular detail?
+
+**2023 · [Pricegram](https://me-au.github.io/engineering-case-studies/story-pricegram.html)** — As founding data engineer, I integrated five Pakistani retailers into our comparison search. A missing model number could make two different laptops look interchangeable. Our team reached the NUST FICS finals.
+
+**2025 · GeMorph at NUST** — Our three-person team studied facial shape and appearance using computational genomics and 3D vision. I built tools that showed where a reconstruction lost detail and a reporting app that let users return to a pending request. Our prototype won [first place in the industry category at SEECS Open House](https://www.linkedin.com/posts/ahsan-ullah-tanweer_were-proud-to-announce-that-gemorph-won-activity-7331298245375143937-69jc).
+
+**2026 · GeMorph** — I co-designed how our investigative AI searches a case and built the checks that link claims to the underlying records. The Punjab Information Technology Board selected [GeMorph](https://www.gemorph.com/) for its Accelerate Punjab incubation programme.
 
 ### My engineering and team responsibilities
 
-**Research software.** I needed to separate a model’s ability to reconstruct a known shape from its ability to infer one from DNA. I built the tools for inspecting geometric error and the [workflow for retrieving a completed report](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/prototype-to-report.md).
-
-**Technical direction.** A reviewer with permission to rewrite an answer could introduce a new explanation after the search had ended. I narrowed its role to judging existing claims. The [investigation example](https://me-au.github.io/engineering-case-studies/story-investigation.html) shows what the user can still see when a citation fails.
-
-**Planning and handoff.** For a separate sports news project, I planned the backend, coordinated two contributors and handed off the collection workflow. I proposed retaining each publisher and source link so fans could check a headline against the team’s original announcement. [Read the project handoff](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/sports-feed-mvp.md).
+| Project | My contribution | Inspect the work |
+|---|---|---|
+| GeMorph research | Co-designed experiments, built a reference mesh, mapped reconstruction errors and implemented the reporting workflow | [Research design](https://github.com/Me-AU/GeMorph/blob/main/RESEARCH.md) · [Recreated app](https://me-au.github.io/engineering-case-studies/app.html) |
+| Investigative AI | Co-designed the search planner, connected three retrieval methods and restricted the reviewer to claims in the draft | [Search decisions and reviewer tests](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/evidence-review.md) |
+| Pricegram | Co-designed the product and built the five store integrations that supplied the search team with comparable specifications | [Retailer scripts](https://github.com/Me-AU/pricegram-crawler#the-team-project) · [Checkout example](https://me-au.github.io/engineering-case-studies/price.html) |
+| CloudSnap | Co-designed the five-service architecture and implemented bandwidth accounting and alert requests | [Seven offline service checks](https://github.com/Me-AU/usage-monitoring-microservice) |
+| Sports news project | Planned a client’s backend, coordinated two contributors and handed off the collection workflow | [Project handoff and proposed feed format](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/sports-feed-mvp.md) |
 
 ## GeMorph final-year research prototype
 

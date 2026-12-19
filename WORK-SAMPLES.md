@@ -1,26 +1,8 @@
 # Reproducible work samples
 
+[Profile](README.md) · [Project index](PROJECTS.md) · [Research and products](CASE-STUDIES.md) · [Case library](https://github.com/Me-AU/engineering-case-studies)
+
 ## Start here
-
-**[Investigative AI](https://github.com/Me-AU/claim-evidence-tracer/tree/main/evaluation)** · Inspect an answer when the search finds a plausible explanation for the wrong event.
-
-**[3D reconstruction](https://github.com/Me-AU/mesh-fit-diagnostics#a-reconstruction-experiment)** · Compare the average error with the worst local fit.
-
-**[Original software](#code-i-contributed-to-team-projects)** · Read a retailer integration, a service handler or a training notebook.
-
-### Experiments you can reproduce
-
-**Investigative search.** In an independent Python evaluation on fictional records, following explicit links improved exact matches from 12/16 to 16/16 subsets. Both rules matched only 3/8 harder cases. [Try removing a source](#claim-evidence-tracer).
-
-For the original GeMorph platform, I ran [38 response composition tests](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/evidence-review.md#what-i-tested) with simulated reviews. These test how the application handles a decision. Live answer quality requires separate evaluation.
-
-**3D model evaluation.** Increasing a reconstruction model from six to ten principal components reduced average error on all 32 synthetic surfaces. The worst local error grew on 17. [Reproduce the paired experiment](https://github.com/Me-AU/mesh-fit-diagnostics/tree/main/experiment).
-
-![A synthetic surface, the same surface with a local bump and a displacement map](assets/mesh-fit-preview.png)
-
-*An independent check of the error map. A peak of 0.22 grid units is easy to miss behind a mean of 0.013. [Recreate this figure](#locating-error-in-a-mesh-fit).*
-
-**Recovery after a crash.** [Restart an interrupted batch](#resume-a-batch) and compare the output with a clean run. In a separate [scheduler replay](#recover-missed-time-slots), two overdue jobs return the same listing.
 
 ### Code I contributed to team projects
 
@@ -30,7 +12,29 @@ For the original GeMorph platform, I ran [38 response composition tests](https:/
 
 **Research adaptations** · In [SpiralNet++ and 3D-CGAN](#geometry-adaptation-checks), I tested scale restoration and the shape of a discriminator’s output on a final batch of one. Both sections credit the original implementations.
 
-[GeMorph reporting workflow](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/prototype-to-report.md) · [Interactive examples](https://me-au.github.io/engineering-case-studies/#demos) · [Team roles and publications](CASE-STUDIES.md)
+**Private systems** · The engineering notes describe [38 response composition tests with simulated reviews](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/evidence-review.md#what-i-tested) and [Flutter and FastAPI report handling](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/prototype-to-report.md). These describe tests on the original projects. The experiments below are independent public implementations.
+
+### Experiments you can reproduce
+
+Change one condition, inspect the result and compare it with the saved output.
+
+| Start with a question | Inspect the implementation |
+|---|---|
+| Which claims survive a missing or conflicting source? | [Evidence evaluation](https://github.com/Me-AU/claim-evidence-tracer/tree/main/evaluation) · Following explicit links improved exact matches from 12/16 to 16/16 record subsets. Both rules matched only 3/8 harder cases. All records are fictional. |
+| What detail does a learned 3D representation lose? | [Reconstruction experiment](https://github.com/Me-AU/mesh-fit-diagnostics#a-reconstruction-experiment) · On 17 of 32 synthetic surfaces, a lower average error came with a larger peak error when moving from six to ten components. |
+| How do overdue searches recover without duplicating results? | [Scheduler transaction](https://github.com/Me-AU/persistent-job-scheduler) · Interrupt a write and see why a search stays due until its results and next run time commit together. |
+| Does a restarted collector produce the same output? | [Batch recovery](https://github.com/Me-AU/batch-recovery-demo) · Every one of a million synthetic rows matched the uninterrupted run after recovery. A replay added zero rows. |
+
+The [original project decisions](https://github.com/Me-AU/Me-AU/blob/main/CASE-STUDIES.md) explain which part of each system these experiments isolate.
+
+[Open the interactive demos](https://me-au.github.io/engineering-case-studies/#demos) · [Review the original project decisions](https://github.com/Me-AU/Me-AU/blob/main/CASE-STUDIES.md)
+
+For the full projects behind these tests, start with [GeMorph](https://me-au.github.io/engineering-case-studies/story-geomorph.html), [investigative AI](https://me-au.github.io/engineering-case-studies/story-investigation.html), [solar power](https://me-au.github.io/engineering-case-studies/story-solar.html), [commercial data systems](https://me-au.github.io/engineering-case-studies/story-data.html) or [Pricegram](https://me-au.github.io/engineering-case-studies/story-pricegram.html).
+
+- [Change a 3D surface](https://me-au.github.io/engineering-case-studies/geometry.html) and watch the mean and peak shift together. [Follow a GeMorph report](https://me-au.github.io/engineering-case-studies/app.html) through the recreated interface.
+- [Review an AI answer](https://me-au.github.io/engineering-case-studies/evidence.html). Choose Conflict, then remove one of the linked explanations.
+- [Explore power readings](https://me-au.github.io/engineering-case-studies/solar.html) to see which readings a forecast could use when it was issued.
+- [Interrupt a batch](https://me-au.github.io/engineering-case-studies/batch.html) or [compare delivered prices](https://me-au.github.io/engineering-case-studies/price.html) before running the Python checks.
 
 ### Automated tests
 
@@ -148,7 +152,11 @@ python -m unittest discover -s tests
 
 Find vertex 5 in `errors.csv`. Its displacement is 0.20 units. Vertex 6 moved 0.10, so the mean over nine vertices is about 0.0333. The meshes need aligned coordinate frames and matching vertex order.
 
-To redraw the 1,089-vertex error map shown above, use NumPy and Matplotlib in [this profile repository](https://github.com/Me-AU/Me-AU). The [generator](mesh-fit-preview.py) checks the displacement before writing `assets/mesh-fit-preview.png`.
+![Two synthetic surfaces with a displacement map showing a localized peak](assets/mesh-fit-preview.png)
+
+*This larger example has 1,089 vertices. The peak is 0.22 units and the mean is only 0.013.*
+
+To redraw it, use NumPy and Matplotlib in [this profile repository](https://github.com/Me-AU/Me-AU). The [generator](mesh-fit-preview.py) checks the displacement before writing `assets/mesh-fit-preview.png`.
 
 ```sh
 python mesh-fit-preview.py

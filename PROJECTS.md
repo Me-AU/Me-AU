@@ -1,32 +1,38 @@
 # Project index
 
-[AI agents](#ai-agents-and-intelligent-systems) · [3D research](#machine-learning-research-and-3d-vision) · [Industrial AI](#industrial-ai-and-computer-vision) · [Data engineering](#data-engineering-and-intelligence) · [Software](#product-and-software-engineering) · [Markets and automation](#financial-analytics-and-automation)
+[Profile](https://github.com/Me-AU/) · [Five project stories](https://me-au.github.io/engineering-case-studies/) · [Try 12 demos](https://me-au.github.io/engineering-case-studies/#demos) · [Run the code](WORK-SAMPLES.md) · [Research and entrepreneurship](CASE-STUDIES.md)
+
+[AI agents](#ai-agents-and-intelligent-systems) · [3D research](#machine-learning-research-and-3d-vision) · [Industrial AI](#industrial-ai-and-computer-vision) · [Data engineering](#data-engineering-and-intelligence) · [Products](#product-and-software-engineering) · [Market analytics](#financial-analytics-and-automation)
 
 ## Client work
 
-### Property and mortgage research
+For a lender, the deliverable was a set of property files that could be filtered by market. For a trader, it was a [futures dashboard](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/market-research-dashboard.md) that put conflicting signals on the same screen. For an executive, it was an assistant that could prepare a reply and leave the decision to her.
 
-A lender needed to compare property investors across markets. I delivered **24 files organized by state**. The team could filter by property and mortgage details before reviewing individual profiles. Each file also recorded where to resume after an interruption. The pipeline saved **4,210,184 rows** across two groups that may overlap. [Filter a fictional sample](https://me-au.github.io/engineering-case-studies/story-data.html#state-file).
+[Explore automation and analytics](https://me-au.github.io/engineering-case-studies/#automation) · [See how I recover interrupted searches](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/scheduled-collection.md) · [Review a project handoff](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/sports-feed-mvp.md)
 
-### Marketplace sales and revenue
+| Client question | What I delivered | Explore |
+|---|---|---|
+| How can a lender research property investors market by market? | State files with filterable property and mortgage records. The pipeline saved **4,210,184 rows** across two cohorts and could resume a single state. | [Filter a fictional state file](https://me-au.github.io/engineering-case-studies/story-data.html#state-file) |
+| Which effects pedals sold, and which accounted for the most sales revenue? | A 30-day analysis built from product histories so sales still counted after listings disappeared. **3,225 of 6,718** distinct product links showed a sale. | [How I measured demand](https://me-au.github.io/engineering-case-studies/story-data.html#marketplace) |
+| Which messages can an executive delegate without giving up approval? | A Gmail and Calendar assistant that filed routine mail, prepared threaded drafts and suggested meeting times. | [Design and scheduling limits](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/inbox-workflow.md) |
 
-Which effects pedals sold the most units, and which generated the most revenue? Active listings can miss products that sold and disappeared. I started with the product directory and collected transaction histories. The client could rank pedals both ways. **3,225 of 6,718** distinct product links showed a sale over 30 days. [See how I counted sales](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/marketplace-histories.md).
+The two cohorts in the property files can overlap. The music study counts distinct links. Interactive examples use fictional data.
 
 ### Automation and analytics
 
-**Executive email** · An executive delegated inbox triage while retaining approval of replies. I built a Python assistant for Gmail and Google Calendar. Her feedback led me to revise draft length, formatting and how the assistant handled messages she had sent herself. The project notes cover 100 manually reviewed emails and give no acceptance rate. The [inbox demo](https://me-au.github.io/engineering-case-studies/inbox.html) illustrates a proposed fix. The [original scheduling helper](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/inbox-workflow.md) can still suggest a time that has passed.
+**Executive automation.** A draft addressed to the executive herself exposed a problem in how the assistant interpreted a thread. I revised that behavior along with reply length and formatting after her feedback. The project notes describe a manual review of 100 emails, with no acceptance rate recorded. The [interactive inbox](https://me-au.github.io/engineering-case-studies/inbox.html) shows the intended scheduling behavior. The [original helper](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/inbox-workflow.md) can still suggest a time that has passed.
 
-**Futures screening** · A contract can climb in the last hour and still close below yesterday’s price. I built a Python dashboard using Interactive Brokers data so an independent trader could compare those moves across a watchlist, inspect the indicators and export a shortlist. [Screen a fictional watchlist](https://me-au.github.io/engineering-case-studies/market.html).
+**Financial analytics.** A futures contract can rise in the last hour while closing below yesterday’s price. I mapped Interactive Brokers contracts to exchanges, calculated indicators over multiple timeframes and added a CSV export so a trader could investigate those reversals. The archive contains **7,177 observations across nine symbols**. [Try a fictional watchlist](https://me-au.github.io/engineering-case-studies/market.html) or read about the [separate chart detection prototype](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/market-research-dashboard.md).
 
-**Project handoff** · For a sports news client, I planned the backend, coordinated two contributors and handed off a workflow for collecting reports from official team channels. [Read the proposed feed design](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/sports-feed-mvp.md).
-
-[Explore recurring searches and recovery](#financial-analytics-and-automation) · [Inspect code and tests](WORK-SAMPLES.md) · [Contact me](https://www.linkedin.com/in/ahsan-ullah-tanweer/)
+**Recurring searches.** My [opportunity monitor](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/scheduled-collection.md) kept separate histories of searches due and listings seen. When the same listing turns up in two overdue searches, both searches need to finish and the listing only needs to be saved once. [Replay the SQLite transaction](https://github.com/Me-AU/persistent-job-scheduler).
 
 <a name="evidence-and-review"></a>
 
 ## AI agents and intelligent systems
 
-My [investigative search planner work](https://me-au.github.io/engineering-case-studies/story-investigation.html#search) connects events to the passages that explain them. [Claim Evidence Tracer](https://github.com/Me-AU/claim-evidence-tracer) isolates one part of that problem with fictional records and explicit citation rules.
+**[See an investigation unfold](https://me-au.github.io/engineering-case-studies/story-investigation.html)** · [Claim Evidence Tracer](https://github.com/Me-AU/claim-evidence-tracer) · [Review the sources](https://me-au.github.io/engineering-case-studies/evidence.html)
+
+On our investigation platform, my team and I combined structured records, graph traversal and text retrieval. I built the review logic that ties a statement back to its source. [Inspect the independent evidence evaluation](https://github.com/Me-AU/claim-evidence-tracer/tree/main/evaluation).
 
 - [Investigative AI and evidence review](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/evidence-review.md) · Search planning across SQL, graphs and text, with citations tied to individual claims.
 - [Executive inbox automation](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/inbox-workflow.md) · A Python workflow for Gmail attachments, labels, draft replies and Calendar availability.
@@ -38,7 +44,11 @@ My [investigative search planner work](https://me-au.github.io/engineering-case-
 
 ## Machine learning research and 3D vision
 
-Our [NUST project](https://github.com/Me-AU/GeMorph) explored what genomic information could reveal about facial shape. I co-designed experiments, built a reference surface and mapped reconstruction errors. My [SpiralNet++ adaptation](https://github.com/Me-AU/spiralnet_plus) checks the scale of those measurements, while my [3D-CGAN work](https://github.com/Me-AU/3D-CGAN) tests how the model handles paired inputs.
+[Reproduce the held-out surface experiment](https://github.com/Me-AU/mesh-fit-diagnostics/tree/main/experiment) · [Check triangle ordering](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/mesh-reference-geometry.md)
+
+**[From research to GeMorph](https://me-au.github.io/engineering-case-studies/story-geomorph.html)** · [GeMorph](https://github.com/Me-AU/GeMorph) · [NUST project record](https://vision.seecs.edu.pk/projects/gemorph-generating-3d-facial-models-genomic) · [Research design](https://github.com/Me-AU/GeMorph/blob/main/RESEARCH.md) · [Explore the 3D surface](https://me-au.github.io/engineering-case-studies/geometry.html)
+
+Our [NUST prototype](https://vision.seecs.edu.pk/projects/gemorph-generating-3d-facial-models-genomic) won first place in the industry category at SEECS Open House 2025. I co-designed the study, worked on modeling and built [tools for evaluating reconstructions](https://github.com/Me-AU/mesh-fit-diagnostics). In related geometric deep learning work, I checked whether the evaluator could recover a known displacement after restoring the original coordinate scale in [SpiralNet++](https://github.com/Me-AU/spiralnet_plus) and model interfaces in [3D-CGAN](https://github.com/Me-AU/3D-CGAN).
 
 - [GeMorph’s research application](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/prototype-to-report.md) · Flutter submission, FastAPI processing, status checks and report retrieval.
 - [3D reconstruction error analysis](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/mesh-diagnostics.md) · An OBJ comparison tool and a map of displacement at each vertex.
@@ -50,11 +60,9 @@ Our [NUST project](https://github.com/Me-AU/GeMorph) explored what genomic infor
 
 ## Industrial AI and computer vision
 
-**Thermal inspection** · Two neighboring components can look like duplicate detections. I ran segmentation and inference experiments to select regions for review. [Change the overlap cutoff](https://me-au.github.io/engineering-case-studies/regions.html) on an illustrative frame and see which region disappears.
+**[How the solar model works](https://me-au.github.io/engineering-case-studies/story-solar.html)** · [Telemetry Baselines](https://github.com/Me-AU/telemetry-baselines) · [Inspect one day of generated readings](https://me-au.github.io/engineering-case-studies/solar.html)
 
-**Solar performance** · I modeled expected output from healthy periods in plant telemetry. The [solar study](https://me-au.github.io/engineering-case-studies/story-solar.html) explains why a weather-adjusted reference and a forecast need different inputs.
-
-**Video understanding** · I wrote a [VisionRD training notebook](https://github.com/Me-AU/VRD-AI-Hackathon24) and adapted a [Bridge-Prompt loader](https://github.com/Me-AU/Bridge-Prompt) to preserve frame order in instructional clips.
+For solar power, I used weather and inverter telemetry to model healthy operation and identify unexplained shortfalls. In [thermal inspection](https://me-au.github.io/engineering-case-studies/regions.html), I ran segmentation experiments to identify regions for review. Two overlapping detections can be separate components. Removing one too early can hide it from the inspector. For temporal action segmentation and instructional video, I wrote a [VisionRD training notebook](https://github.com/Me-AU/VRD-AI-Hackathon24) and adapted the [Bridge-Prompt loader](https://github.com/Me-AU/Bridge-Prompt).
 
 - [Solar PV behavioral digital twin](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/industrial-signal-modeling.md) · Use healthy operating periods to identify shortfalls that weather alone might not explain.
 - [SCADA time-series engineering](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/industrial-telemetry.md) · Timestamp checks and feature windows for solar forecasting.
@@ -67,7 +75,9 @@ Our [NUST project](https://github.com/Me-AU/GeMorph) explored what genomic infor
 
 ## Data engineering and intelligence
 
-For a collector that restarts after a crash, I want to know whether the recovered file matches a clean run. In a [separate SQLite experiment](https://github.com/Me-AU/batch-recovery-demo), all one million synthetic rows matched. The original property project resumed from URLs in the state files.
+**[Two client engagements](https://me-au.github.io/engineering-case-studies/story-data.html)** · [Batch Recovery](https://github.com/Me-AU/batch-recovery-demo) · [Interrupt a job](https://me-au.github.io/engineering-case-studies/batch.html) · [Parcel Snapshot Diff](https://github.com/Me-AU/parcel-snapshot-diff)
+
+For the collection system I split work by state and resumed from URLs saved to disk. In a [separate SQLite experiment](https://github.com/Me-AU/batch-recovery-demo), I interrupted a batch and compared every recovered row with an uninterrupted run.
 
 <a name="engineering-case-studies"></a><a name="reconciling-records"></a><a name="research-and-communication"></a>
 
@@ -109,18 +119,24 @@ For a collector that restarts after a crash, I want to know whether the recovere
 
 ## Product and software engineering
 
-As Pricegram’s founding data engineer I built [five store integrations](https://github.com/Me-AU/pricegram-crawler) for our [comparison search](https://github.com/Me-AU/pricegram). Our team reached the NUST FICS 2023 finals. For [CloudSnap](https://github.com/Me-AU/CloudSnap), I co-designed a five-service gallery and built its [bandwidth and alert service](https://github.com/Me-AU/usage-monitoring-microservice).
+**[Inside Pricegram](https://me-au.github.io/engineering-case-studies/story-pricegram.html)** · [Pricegram](https://github.com/Me-AU/pricegram) · [Retailer code](https://github.com/Me-AU/pricegram-crawler) · [Compare two offers](https://me-au.github.io/engineering-case-studies/price.html)
+
+I co-designed Pricegram on the founding team and built its retail data pipeline. We reached the NUST FICS 2023 finals. For [CloudSnap](https://github.com/Me-AU/CloudSnap), I co-designed the gallery architecture and built its [bandwidth and email service](https://github.com/Me-AU/usage-monitoring-microservice).
 
 - [E-commerce price intelligence](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/comparison-records.md) · Pricegram’s offer model and a separate study of retailer terms.
 - [Sports news aggregation](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/sports-feed-mvp.md) · I planned the backend, coordinated two contributors and handed off a workflow for collecting news from team channels.
 - [Discrete-event simulation](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/parking-flow-simulation.md) · An AnyLogic model of arrivals, parking and departures.
 
+
+
 ## Financial analytics and automation
 
-I mapped futures contracts to exchanges and kept each timeframe visible. The saved histories let me trace an exported indicator back to the prices behind it.
+**[Explore the market screen](https://me-au.github.io/engineering-case-studies/market.html)** · [Persistent Job Scheduler](https://github.com/Me-AU/persistent-job-scheduler)
 
-- [Futures research and chart analysis](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/market-research-dashboard.md) · The archive contains 7,177 dated observations across nine symbols. The chart detector was a separate prototype.
-- [Recurring opportunity searches](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/scheduled-collection.md) · Two overdue searches can find the same listing. Both searches need to finish, but the listing should appear once. [Replay the transaction in SQLite](https://github.com/Me-AU/persistent-job-scheduler).
+My market dashboard connected exchange and contract mapping with price histories, indicator calculations and exports. A researcher could [inspect a reversal](https://me-au.github.io/engineering-case-studies/market.html) across time windows. My opportunity monitor handled a different problem, filtering new listings and preparing notifications even after searches were interrupted.
+
+- [Futures analytics and chart research](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/market-research-dashboard.md) · The archive held 7,177 observations across nine symbols. Try a fictional watchlist and read about the separate chart detector.
+- [Persistent monitoring and alerts](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/scheduled-collection.md) · A recurring opportunity monitor with replayable scheduling and deduplication.
 
 ## University projects and exercises
 
