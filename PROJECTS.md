@@ -2,7 +2,46 @@
 
 [Profile](https://github.com/Me-AU/) · [Five project stories](https://me-au.github.io/engineering-case-studies/) · [Try 12 demos](https://me-au.github.io/engineering-case-studies/#demos) · [Run the code](WORK-SAMPLES.md) · [Research and entrepreneurship](CASE-STUDIES.md)
 
-[AI agents](#ai-agents-and-intelligent-systems) · [3D research](#machine-learning-research-and-3d-vision) · [Industrial AI](#industrial-ai-and-computer-vision) · [Data engineering](#data-engineering-and-intelligence) · [Products](#product-and-software-engineering) · [Market analytics](#financial-analytics-and-automation)
+| Area | What I built or studied |
+|---|---|
+| [GeMorph](#machine-learning-research-and-3d-vision) | Co-designed a NUST study of DNA and 3D facial shape. Built the reference face, error maps and reporting app. |
+| [Investigative AI](#ai-agents-and-intelligent-systems) | Connected search across SQL, graphs and text so investigators can trace disputed claims to the case file. |
+| [Industrial AI](#industrial-ai-and-computer-vision) | Modeled healthy solar output to flag unexplained shortfalls and studied overlapping detections in thermal images. |
+| [Client work](#client-work) | Delivered 4.2 million property and mortgage rows across two potentially overlapping groups. Tracked sales after marketplace listings disappeared. |
+| [Data engineering](#data-engineering-and-intelligence) | Built collection workflows that resume interrupted jobs and preserve changes between snapshots. |
+| [Products](#product-and-software-engineering) | Integrated five retailers for Pricegram and built CloudSnap’s bandwidth and alert service. |
+| [Automation and markets](#financial-analytics-and-automation) | Built a futures dashboard and a recurring search monitor. My [email assistant](#automation-and-analytics) left approval with the executive. |
+| [Publications](CASE-STUDIES.md#selected-publications) | Shared first authorship on a review preprint covering 25 studies and co-authored a white paper on genomic data governance. |
+
+<a name="research-and-geometric-learning"></a>
+
+## Machine learning research and 3D vision
+
+**[From research to GeMorph](https://me-au.github.io/engineering-case-studies/story-geomorph.html)** · [GeMorph](https://github.com/Me-AU/GeMorph) · [NUST project record](https://vision.seecs.edu.pk/projects/gemorph-generating-3d-facial-models-genomic) · [Research design](https://github.com/Me-AU/GeMorph/blob/main/RESEARCH.md) · [Explore the 3D surface](https://me-au.github.io/engineering-case-studies/geometry.html)
+
+Our [NUST prototype](https://vision.seecs.edu.pk/projects/gemorph-generating-3d-facial-models-genomic) won first place in the industry category at SEECS Open House 2025. I co-designed the study, worked on modeling and built [tools for evaluating reconstructions](https://github.com/Me-AU/mesh-fit-diagnostics). In related geometric deep learning work, I checked whether the evaluator could recover a known displacement after restoring the original coordinate scale in [SpiralNet++](https://github.com/Me-AU/spiralnet_plus) and model interfaces in [3D-CGAN](https://github.com/Me-AU/3D-CGAN).
+
+[Reproduce the held-out surface experiment](https://github.com/Me-AU/mesh-fit-diagnostics/tree/main/experiment) · [Check triangle ordering](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/mesh-reference-geometry.md)
+
+- [GeMorph’s research application](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/prototype-to-report.md) · Flutter submission, FastAPI processing, status checks and report retrieval.
+- [3D reconstruction error analysis](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/mesh-diagnostics.md) · An OBJ comparison tool and a map of displacement at each vertex.
+- [Geometric correspondence](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/mesh-reference-geometry.md) · A workflow for building a reference mesh from aligned surfaces.
+- [3D appearance and texture mapping](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/geometry-surface-preparation.md) · Two approaches to surface appearance using indexed regions and Blender UV maps.
+- [3D rendering compatibility](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/renderer-python3.md) · An isolated batch-loop check for a legacy face renderer.
+
+<a name="evidence-and-review"></a>
+
+## AI agents and intelligent systems
+
+**[See an investigation unfold](https://me-au.github.io/engineering-case-studies/story-investigation.html)** · [Claim Evidence Tracer](https://github.com/Me-AU/claim-evidence-tracer) · [Review the sources](https://me-au.github.io/engineering-case-studies/evidence.html)
+
+On our investigation platform, my team and I combined structured records, graph traversal and text retrieval. I built the review logic that ties a statement back to its source. [Inspect the independent evidence evaluation](https://github.com/Me-AU/claim-evidence-tracer/tree/main/evaluation).
+
+- [Investigative AI and evidence review](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/evidence-review.md) · Search planning across SQL, graphs and text, with citations tied to individual claims.
+- [Executive inbox automation](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/inbox-workflow.md) · A Python workflow for Gmail attachments, labels, draft replies and Calendar availability.
+- [Creative AI and design review](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/visual-review-workspace.md) · A React review workspace with history for every design revision.
+- [Document retrieval for banking support](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/coursework-document-retrieval.md) · A university project connecting document upload, vector retrieval and answer generation.
+- [Teaching Python with email APIs](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/teaching-automation.md) · An email decoding lesson that runs without a live mailbox.
 
 ## Client work
 
@@ -25,36 +64,6 @@ The two cohorts in the property files can overlap. The music study counts distin
 **Financial analytics.** A futures contract can rise in the last hour while closing below yesterday’s price. I mapped Interactive Brokers contracts to exchanges, calculated indicators over multiple timeframes and added a CSV export so a trader could investigate those reversals. The archive contains **7,177 observations across nine symbols**. [Try a fictional watchlist](https://me-au.github.io/engineering-case-studies/market.html) or read about the [separate chart detection prototype](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/market-research-dashboard.md).
 
 **Recurring searches.** My [opportunity monitor](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/scheduled-collection.md) kept separate histories of searches due and listings seen. When the same listing turns up in two overdue searches, both searches need to finish and the listing only needs to be saved once. [Replay the SQLite transaction](https://github.com/Me-AU/persistent-job-scheduler).
-
-<a name="evidence-and-review"></a>
-
-## AI agents and intelligent systems
-
-**[See an investigation unfold](https://me-au.github.io/engineering-case-studies/story-investigation.html)** · [Claim Evidence Tracer](https://github.com/Me-AU/claim-evidence-tracer) · [Review the sources](https://me-au.github.io/engineering-case-studies/evidence.html)
-
-On our investigation platform, my team and I combined structured records, graph traversal and text retrieval. I built the review logic that ties a statement back to its source. [Inspect the independent evidence evaluation](https://github.com/Me-AU/claim-evidence-tracer/tree/main/evaluation).
-
-- [Investigative AI and evidence review](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/evidence-review.md) · Search planning across SQL, graphs and text, with citations tied to individual claims.
-- [Executive inbox automation](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/inbox-workflow.md) · A Python workflow for Gmail attachments, labels, draft replies and Calendar availability.
-- [Creative AI and design review](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/visual-review-workspace.md) · A React review workspace with history for every design revision.
-- [Document retrieval for banking support](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/coursework-document-retrieval.md) · A university project connecting document upload, vector retrieval and answer generation.
-- [Teaching Python with email APIs](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/teaching-automation.md) · An email decoding lesson that runs without a live mailbox.
-
-<a name="research-and-geometric-learning"></a>
-
-## Machine learning research and 3D vision
-
-[Reproduce the held-out surface experiment](https://github.com/Me-AU/mesh-fit-diagnostics/tree/main/experiment) · [Check triangle ordering](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/mesh-reference-geometry.md)
-
-**[From research to GeMorph](https://me-au.github.io/engineering-case-studies/story-geomorph.html)** · [GeMorph](https://github.com/Me-AU/GeMorph) · [NUST project record](https://vision.seecs.edu.pk/projects/gemorph-generating-3d-facial-models-genomic) · [Research design](https://github.com/Me-AU/GeMorph/blob/main/RESEARCH.md) · [Explore the 3D surface](https://me-au.github.io/engineering-case-studies/geometry.html)
-
-Our [NUST prototype](https://vision.seecs.edu.pk/projects/gemorph-generating-3d-facial-models-genomic) won first place in the industry category at SEECS Open House 2025. I co-designed the study, worked on modeling and built [tools for evaluating reconstructions](https://github.com/Me-AU/mesh-fit-diagnostics). In related geometric deep learning work, I checked whether the evaluator could recover a known displacement after restoring the original coordinate scale in [SpiralNet++](https://github.com/Me-AU/spiralnet_plus) and model interfaces in [3D-CGAN](https://github.com/Me-AU/3D-CGAN).
-
-- [GeMorph’s research application](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/prototype-to-report.md) · Flutter submission, FastAPI processing, status checks and report retrieval.
-- [3D reconstruction error analysis](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/mesh-diagnostics.md) · An OBJ comparison tool and a map of displacement at each vertex.
-- [Geometric correspondence](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/mesh-reference-geometry.md) · A workflow for building a reference mesh from aligned surfaces.
-- [3D appearance and texture mapping](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/geometry-surface-preparation.md) · Two approaches to surface appearance using indexed regions and Blender UV maps.
-- [3D rendering compatibility](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/renderer-python3.md) · An isolated batch-loop check for a legacy face renderer.
 
 <a name="applied-vision-projects"></a>
 

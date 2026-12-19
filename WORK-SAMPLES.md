@@ -4,6 +4,19 @@
 
 ## Start here
 
+### Experiments you can reproduce
+
+Change one condition, inspect the result and compare it with the saved output. The first experiment tests reconstruction on synthetic surfaces. Predicting a face from DNA is a separate research question.
+
+| Start with a question | Inspect the implementation |
+|---|---|
+| What detail does a learned 3D representation lose? | [Reconstruction experiment](https://github.com/Me-AU/mesh-fit-diagnostics#a-reconstruction-experiment) · On 17 of 32 synthetic surfaces, a lower average error came with a larger peak error when moving from six to ten components. |
+| Which claims survive a missing or conflicting source? | [Evidence evaluation](https://github.com/Me-AU/claim-evidence-tracer/tree/main/evaluation) · Following explicit links improved exact matches from 12/16 to 16/16 record subsets. Both rules matched only 3/8 harder cases. All records are fictional. |
+| How do overdue searches recover without duplicating results? | [Scheduler transaction](https://github.com/Me-AU/persistent-job-scheduler) · Interrupt a write and see why a search stays due until its results and next run time commit together. |
+| Does a restarted collector produce the same output? | [Batch recovery](https://github.com/Me-AU/batch-recovery-demo) · Every one of a million synthetic rows matched the uninterrupted run after recovery. A replay added zero rows. |
+
+The [original project decisions](https://github.com/Me-AU/Me-AU/blob/main/CASE-STUDIES.md) explain which part of each system these experiments isolate.
+
 ### Code I contributed to team projects
 
 - **Retail search** · [Read my Czone parser](https://github.com/Me-AU/pricegram-crawler/blob/main/Scraping/Czone/product_scraper.py) alongside the [team search design](https://github.com/Me-AU/pricegram#how-a-shopper-finds-a-product). A missing delivery fee and a free delivery offer have different meanings.
@@ -13,19 +26,6 @@
 **Research adaptations** · In [SpiralNet++ and 3D-CGAN](#geometry-adaptation-checks), I tested scale restoration and the shape of a discriminator’s output on a final batch of one. Both sections credit the original implementations.
 
 **Private systems** · The engineering notes describe [38 response composition tests with simulated reviews](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/evidence-review.md#what-i-tested) and [Flutter and FastAPI report handling](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/prototype-to-report.md). These describe tests on the original projects. The experiments below are independent public implementations.
-
-### Experiments you can reproduce
-
-Change one condition, inspect the result and compare it with the saved output.
-
-| Start with a question | Inspect the implementation |
-|---|---|
-| Which claims survive a missing or conflicting source? | [Evidence evaluation](https://github.com/Me-AU/claim-evidence-tracer/tree/main/evaluation) · Following explicit links improved exact matches from 12/16 to 16/16 record subsets. Both rules matched only 3/8 harder cases. All records are fictional. |
-| What detail does a learned 3D representation lose? | [Reconstruction experiment](https://github.com/Me-AU/mesh-fit-diagnostics#a-reconstruction-experiment) · On 17 of 32 synthetic surfaces, a lower average error came with a larger peak error when moving from six to ten components. |
-| How do overdue searches recover without duplicating results? | [Scheduler transaction](https://github.com/Me-AU/persistent-job-scheduler) · Interrupt a write and see why a search stays due until its results and next run time commit together. |
-| Does a restarted collector produce the same output? | [Batch recovery](https://github.com/Me-AU/batch-recovery-demo) · Every one of a million synthetic rows matched the uninterrupted run after recovery. A replay added zero rows. |
-
-The [original project decisions](https://github.com/Me-AU/Me-AU/blob/main/CASE-STUDIES.md) explain which part of each system these experiments isolate.
 
 [Open the interactive demos](https://me-au.github.io/engineering-case-studies/#demos) · [Review the original project decisions](https://github.com/Me-AU/Me-AU/blob/main/CASE-STUDIES.md)
 
@@ -40,11 +40,11 @@ For the full projects behind these tests, start with [GeMorph](https://me-au.git
 
 These six projects run 40 offline Python tests in GitHub Actions. Each badge opens the test history for that project.
 
+[mesh-fit-diagnostics](https://github.com/Me-AU/mesh-fit-diagnostics) &nbsp; [![Tests for mesh-fit-diagnostics](https://github.com/Me-AU/mesh-fit-diagnostics/actions/workflows/tests.yml/badge.svg)](https://github.com/Me-AU/mesh-fit-diagnostics/actions/workflows/tests.yml)
+
 [claim-evidence-tracer](https://github.com/Me-AU/claim-evidence-tracer) &nbsp; [![Tests for claim-evidence-tracer](https://github.com/Me-AU/claim-evidence-tracer/actions/workflows/tests.yml/badge.svg)](https://github.com/Me-AU/claim-evidence-tracer/actions/workflows/tests.yml)
 
 [batch-recovery-demo](https://github.com/Me-AU/batch-recovery-demo) &nbsp; [![Tests for batch-recovery-demo](https://github.com/Me-AU/batch-recovery-demo/actions/workflows/tests.yml/badge.svg)](https://github.com/Me-AU/batch-recovery-demo/actions/workflows/tests.yml)
-
-[mesh-fit-diagnostics](https://github.com/Me-AU/mesh-fit-diagnostics) &nbsp; [![Tests for mesh-fit-diagnostics](https://github.com/Me-AU/mesh-fit-diagnostics/actions/workflows/tests.yml/badge.svg)](https://github.com/Me-AU/mesh-fit-diagnostics/actions/workflows/tests.yml)
 
 [persistent-job-scheduler](https://github.com/Me-AU/persistent-job-scheduler) &nbsp; [![Tests for persistent-job-scheduler](https://github.com/Me-AU/persistent-job-scheduler/actions/workflows/tests.yml/badge.svg)](https://github.com/Me-AU/persistent-job-scheduler/actions/workflows/tests.yml)
 
@@ -56,7 +56,38 @@ These six projects run 40 offline Python tests in GitHub Actions. Each badge ope
 
 **For code**, download or clone the linked repository and run each block from its root. Use Python 3.10 or later with the standard library unless a section lists extra requirements. The CPU checks use Python 3.12. No sample needs credentials or private data.
 
-[Evidence](#claim-evidence-tracer) · [Data engineering](#data-engineering) · [Telemetry](#telemetry-baselines) · [Geometry](#locating-error-in-a-mesh-fit) · [Video](#video-loaders) · [Web services](#cloudsnap-usage-monitoring) · [Browser examples](#more-offline-walkthroughs)
+[Geometry](#locating-error-in-a-mesh-fit) · [Evidence](#claim-evidence-tracer) · [Data engineering](#data-engineering) · [Telemetry](#telemetry-baselines) · [Video](#video-loaders) · [Web services](#cloudsnap-usage-monitoring) · [Browser examples](#more-offline-walkthroughs)
+
+## Locating error in a mesh fit
+
+In [Mesh Fit Diagnostics](https://github.com/Me-AU/mesh-fit-diagnostics), compare two nine-point OBJ files.
+
+```sh
+python mesh_fit.py samples/reference.obj samples/fitted.obj --csv errors.csv
+python -m unittest discover -s tests
+```
+
+Find vertex 5 in `errors.csv`. Its displacement is 0.20 units. Vertex 6 moved 0.10, so the mean over nine vertices is about 0.0333. The meshes need aligned coordinate frames and matching vertex order.
+
+![Two synthetic surfaces with a displacement map showing a localized peak](assets/mesh-fit-preview.png)
+
+*This larger example has 1,089 vertices. The peak is 0.22 units and the mean is only 0.013.*
+
+To redraw it, use NumPy and Matplotlib in [this profile repository](https://github.com/Me-AU/Me-AU). The [generator](mesh-fit-preview.py) checks the displacement before writing `assets/mesh-fit-preview.png`.
+
+```sh
+python mesh-fit-preview.py
+```
+
+### Average two triangles
+
+From [Engineering Case Studies](https://github.com/Me-AU/engineering-case-studies), run [the reference geometry script](https://github.com/Me-AU/engineering-case-studies/blob/main/demos/mesh-reference-demo.py).
+
+```sh
+python demos/mesh-reference-demo.py
+```
+
+The second vertex becomes `[1, 0, 1]` and the face remains `[0, 1, 2]`. The script rejects a change in face order. It assumes the input shapes already correspond.
 
 ## Claim Evidence Tracer
 
@@ -140,37 +171,6 @@ python -m unittest -v
 ```
 
 Compare `my-run/metrics.json` and `my-run/holdout.svg` with the [scores](https://github.com/Me-AU/telemetry-baselines/blob/main/results/metrics.json) and [chart](https://github.com/Me-AU/telemetry-baselines/blob/main/results/holdout.svg). On 87 eligible timestamps the 15-minute forecast has a mean absolute error of 1.1347 kW. Carrying the last reading forward gives 1.6043 kW. The operating baseline uses current load. All scores describe one simulated day.
-
-## Locating error in a mesh fit
-
-In [Mesh Fit Diagnostics](https://github.com/Me-AU/mesh-fit-diagnostics), compare two nine-point OBJ files.
-
-```sh
-python mesh_fit.py samples/reference.obj samples/fitted.obj --csv errors.csv
-python -m unittest discover -s tests
-```
-
-Find vertex 5 in `errors.csv`. Its displacement is 0.20 units. Vertex 6 moved 0.10, so the mean over nine vertices is about 0.0333. The meshes need aligned coordinate frames and matching vertex order.
-
-![Two synthetic surfaces with a displacement map showing a localized peak](assets/mesh-fit-preview.png)
-
-*This larger example has 1,089 vertices. The peak is 0.22 units and the mean is only 0.013.*
-
-To redraw it, use NumPy and Matplotlib in [this profile repository](https://github.com/Me-AU/Me-AU). The [generator](mesh-fit-preview.py) checks the displacement before writing `assets/mesh-fit-preview.png`.
-
-```sh
-python mesh-fit-preview.py
-```
-
-### Average two triangles
-
-From [Engineering Case Studies](https://github.com/Me-AU/engineering-case-studies), run [the reference geometry script](https://github.com/Me-AU/engineering-case-studies/blob/main/demos/mesh-reference-demo.py).
-
-```sh
-python demos/mesh-reference-demo.py
-```
-
-The second vertex becomes `[1, 0, 1]` and the face remains `[0, 1, 2]`. The script rejects a change in face order. It assumes the input shapes already correspond.
 
 ## Geometry adaptation checks
 

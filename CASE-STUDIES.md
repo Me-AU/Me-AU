@@ -30,7 +30,7 @@ We compare governance frameworks in the United States, the European Union and Ch
 
 ## From research to a product
 
-As technical co-founder of [GeMorph](https://me-au.github.io/engineering-case-studies/story-geomorph.html), I work on investigative software that connects AI answers to source records. I came to that problem through computational genomics and 3D vision. In both settings, an output can look convincing while leaving the most important question unanswered. What evidence supports this particular detail?
+As technical co-founder of [GeMorph](https://me-au.github.io/engineering-case-studies/story-geomorph.html), I work at the intersection of computational genomics and 3D vision. Our team studied whether DNA could help predict facial shape. I later helped build a separate investigative AI product that connects answers to case records. Both projects led me to ask the same question. What evidence supports each detail of the output?
 
 **2023 · [Pricegram](https://me-au.github.io/engineering-case-studies/story-pricegram.html)** — As founding data engineer, I integrated five Pakistani retailers into our comparison search. A missing model number could make two different laptops look interchangeable. Our team reached the NUST FICS finals.
 
