@@ -1,8 +1,8 @@
-**I’m an AI engineer and technical co-founder of [GeMorph](https://www.gemorph.com/). We study what DNA can reveal about 3D facial shape and pigmentation.** Two teammates and I developed the award-winning NUST prototype that became GeMorph. We designed the study, built the models and evaluated their reconstructions.
+**At [GeMorph](https://www.gemorph.com/), we study what DNA can reveal about facial shape and pigmentation.** I co-led the computational research behind DNA-to-Face (D2F), the award-winning NUST prototype that became our company.
 
-I also developed GeMorph’s investigative AI platform with my team. I co-designed how it searches case records and built the checks that tie each claim to its sources.
+My team and I also built investigative AI. I designed checks that let investigators verify when an event happened even when reports disagree about why.
 
-[Code & tests](https://github.com/Me-AU/Me-AU/blob/main/WORK-SAMPLES.md) · [Portfolio site](https://me-au.github.io/engineering-case-studies/) · [Project index](https://github.com/Me-AU/Me-AU/blob/main/PROJECTS.md)
+[D2F study](https://github.com/Me-AU/GeMorph/blob/main/RESEARCH.md) · [Code & tests](https://github.com/Me-AU/Me-AU/blob/main/WORK-SAMPLES.md) · [Portfolio](https://me-au.github.io/engineering-case-studies/) · [Index](https://github.com/Me-AU/Me-AU/blob/main/PROJECTS.md)
 
 - **Research** · [GeMorph and 3D vision](#user-content-gemorph--modeling-3d-facial-shape-from-genomic-data) · [Publications](https://github.com/Me-AU/Me-AU/blob/main/README.md#selected-publications)
 - **Applied AI** · [Investigative AI](#user-content-investigative-ai--reconstructing-events-from-conflicting-accounts) · [Solar power](#user-content-industrial-ml--when-does-a-solar-plant-need-inspection)
@@ -18,7 +18,7 @@ I also developed GeMorph’s investigative AI platform with my team. I co-design
 
 When a DNA search finds no match, could facial traits offer investigators a lead? Our [three-person NUST team](https://vision.seecs.edu.pk/projects/gemorph-generating-3d-facial-models-genomic) explored that question through computational genomics and 3D computer vision.
 
-We needed a baseline to judge how much information DNA could add. I built an average face from aligned meshes and mapped where our reconstructions lost detail. How accurately DNA can predict an individual’s facial shape remains an open question.
+Our reconstructions were closer to the measured faces when we supplied the right group’s average face as a starting point. But we couldn’t reliably choose that group from DNA alone. I built a shared reference from aligned meshes and mapped where our reconstructions lost detail. How much DNA adds beyond an average face remains an open question.
 
 I built and tested the [Flutter and FastAPI reporting workflow](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/prototype-to-report.md). A saved request ID let users close the app during processing and return for the same report.
 
@@ -30,7 +30,7 @@ In a [separate 3D experiment](https://github.com/Me-AU/mesh-fit-diagnostics#a-re
 
 *On this synthetic surface, a lower average error masked the loss of a narrow peak.*
 
-[Research design](https://github.com/Me-AU/GeMorph/blob/main/RESEARCH.md) · [Explore the 3D study](https://me-au.github.io/engineering-case-studies/story-geomorph.html) · [How much comes from the input? Our review of 25 studies](https://github.com/Me-AU/Me-AU/blob/main/README.md#selected-publications)
+[Study results and limits](https://github.com/Me-AU/GeMorph/blob/main/RESEARCH.md) · [Explore the 3D study](https://me-au.github.io/engineering-case-studies/story-geomorph.html) · [Our 25-study review · How much comes from the input?](https://github.com/Me-AU/Me-AU/blob/main/README.md#selected-publications)
 
 <a name="which-claims-can-an-answer-keep"></a><a name="ai-for-investigating-case-records"></a><a name="investigative-ai--tracing-an-answer-to-its-sources"></a><a name="investigative-ai--searching-case-records"></a><a name="investigative-ai--tracing-claims-through-conflicting-evidence"></a><a name="investigative-ai--reconstructing-events-from-conflicting-records"></a>
 
@@ -50,7 +50,7 @@ During testing, our AI reviewer sometimes introduced new claims while correcting
 
 ### [Client data engineering · Property research across 4.2 million rows](https://me-au.github.io/engineering-case-studies/story-data.html)
 
-A lender needed to compare property investors market by market. I designed the collection pipeline and delivered 24 filterable files with **4.2 million property and mortgage rows** across two potentially overlapping groups. Each state could resume from saved URLs while the others kept running. [Filter a fictional sample](https://me-au.github.io/engineering-case-studies/story-data.html#state-file).
+A lender needed to compare property investors market by market. I designed the collection pipeline and delivered 24 filterable files with **4.2 million property and mortgage rows** across two potentially overlapping groups. The lender could filter one state at a time. If collection stalled in one state, it could resume from saved URLs while the others kept running. [Filter a fictional sample](https://me-au.github.io/engineering-case-studies/story-data.html#state-file).
 
 **[Marketplace intelligence](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/marketplace-histories.md)** · An effects pedal could sell and disappear from active listings. I started with the product directory and collected transaction histories so the client could rank pedals by units sold and revenue. **3,225 of 6,718** distinct product links showed a sale over 30 days.
 
@@ -72,7 +72,7 @@ Weeks of poor output can teach a model to expect too little power. I screened so
 
 Two laptops can match the same processor, memory and storage requirements and still be different models. As Pricegram’s founding data engineer, I developed the comparison service with four teammates. I [built five retailer integrations](https://github.com/Me-AU/pricegram-crawler#the-team-project) that kept model numbers, specifications and seller terms together.
 
-Our [search engine](https://github.com/Me-AU/pricegram#how-a-shopper-finds-a-product) ranked laptops across seven combinations of three requirements, then checked shortlisted models field by field. We reached the NUST FICS 2023 finals.
+Our [search engine](https://github.com/Me-AU/pricegram#how-a-shopper-finds-a-product) ranked laptops across seven combinations of three requirements, then checked shortlisted models field by field. We reached the NUST FICS 2023 finals. In a follow-up study, we tested the crawler’s handling of invalid inputs and asked students to find saved products and price history.
 
 <a name="automation"></a>
 
@@ -86,7 +86,7 @@ Our [search engine](https://github.com/Me-AU/pricegram#how-a-shopper-finds-a-pro
 
 [Publication records and research background](https://github.com/Me-AU/Me-AU/blob/main/CASE-STUDIES.md)
 
-**[A Cross-Modal Playbook](https://github.com/Me-AU/Me-AU/blob/main/CASE-STUDIES.md)** · Review preprint · Co-first author with Navaira Rehman · [Publisher](https://www.preprints.org/manuscript/202612.0984)
+**[A Cross-Modal Playbook](https://github.com/Me-AU/Me-AU/blob/main/CASE-STUDIES.md)** · Review preprint · Co-first author with Navaira Rehman · [Summary & citation](https://github.com/Me-AU/Me-AU/blob/main/CASE-STUDIES.md#selected-publications) · [Publisher](https://www.preprints.org/manuscript/202612.0984) · [Crossref](https://api.crossref.org/works/10.20944/preprints202612.0984.v1)
 
 If a model reconstructs an image from brain activity, which details came from the recording? We reviewed how 25 studies across brain imaging, WiFi sensing and molecular data tested the contribution of the input.
 

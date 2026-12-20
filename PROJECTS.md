@@ -4,7 +4,7 @@
 
 | Area | Selected work |
 |---|---|
-| [GeMorph](#machine-learning-research-and-3d-vision) | DNA, facial shape and a 3D reporting prototype |
+| [GeMorph](#machine-learning-research-and-3d-vision) | DNA-to-Face (D2F), pigmentation, local ancestry and 3D reporting |
 | [Investigative AI](#ai-agents-and-intelligent-systems) | Case search and claim review across conflicting records |
 | [Industrial AI](#industrial-ai-and-computer-vision) | Solar performance and thermal inspection |
 | [Client work](#client-work) | Property research and marketplace sales histories |
@@ -19,7 +19,9 @@
 
 **[From research to GeMorph](https://me-au.github.io/engineering-case-studies/story-geomorph.html)** · [GeMorph](https://github.com/Me-AU/GeMorph) · [NUST project record](https://vision.seecs.edu.pk/projects/gemorph-generating-3d-facial-models-genomic) · [Research design](https://github.com/Me-AU/GeMorph/blob/main/RESEARCH.md) · [Explore the 3D surface](https://me-au.github.io/engineering-case-studies/geometry.html)
 
-Our [NUST prototype](https://vision.seecs.edu.pk/projects/gemorph-generating-3d-facial-models-genomic) won first place in the industry category at SEECS Open House 2025. My team and I designed the study, developed the models and built the reporting prototype. I built [tools for evaluating reconstructions](https://github.com/Me-AU/mesh-fit-diagnostics). In related geometric deep learning work, I checked whether the evaluator could recover a known displacement after restoring the original coordinate scale in [SpiralNet++](https://github.com/Me-AU/spiralnet_plus) and model interfaces in [3D-CGAN](https://github.com/Me-AU/3D-CGAN).
+Our [NUST prototype](https://vision.seecs.edu.pk/projects/gemorph-generating-3d-facial-models-genomic) won first place in the industry category at SEECS Open House 2025. I co-led the computational work on DNA-to-Face, from representing facial shape to evaluating reconstructions. Our team built the reporting prototype. I built [tools for evaluating reconstructions](https://github.com/Me-AU/mesh-fit-diagnostics). In related geometric deep learning work, I checked whether the evaluator could recover a known displacement after restoring the original coordinate scale in [SpiralNet++](https://github.com/Me-AU/spiralnet_plus) and model interfaces in [3D-CGAN](https://github.com/Me-AU/3D-CGAN).
+
+**[Local ancestry inference](https://github.com/Me-AU/GeMorph/blob/main/RESEARCH.md#ancestry-research)** · In a separate study I compared variants of SALAI-Net with the original architecture. See [our team’s public fork](https://github.com/Me-AU/SALAI-Net) for the data preparation work.
 
 [Reproduce the held-out surface experiment](https://github.com/Me-AU/mesh-fit-diagnostics/tree/main/experiment) · [Check triangle ordering](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/mesh-reference-geometry.md)
 
@@ -32,6 +34,8 @@ Our [NUST prototype](https://vision.seecs.edu.pk/projects/gemorph-generating-3d-
 <a name="evidence-and-review"></a>
 
 ## AI agents and intelligent systems
+
+[Why a search can fail](https://me-au.github.io/engineering-case-studies/story-investigation.html#diagnosis) · Compare a skipped search with a useful record that never makes it into the answer.
 
 **[See an investigation unfold](https://me-au.github.io/engineering-case-studies/story-investigation.html)** · [Claim Evidence Tracer](https://github.com/Me-AU/claim-evidence-tracer) · [Review the sources](https://me-au.github.io/engineering-case-studies/evidence.html)
 
@@ -130,7 +134,7 @@ For the collection system I split work by state and resumed from URLs saved to d
 
 **[Inside Pricegram](https://me-au.github.io/engineering-case-studies/story-pricegram.html)** · [Pricegram](https://github.com/Me-AU/pricegram) · [Retailer code](https://github.com/Me-AU/pricegram-crawler) · [Compare two offers](https://me-au.github.io/engineering-case-studies/price.html)
 
-My teammates and I took Pricegram from product design to a working comparison service and reached the NUST FICS 2023 finals. I built the retail data pipeline. On another team project, I co-developed [CloudSnap](https://github.com/Me-AU/CloudSnap), a five-service photo gallery. I implemented and tested its [bandwidth and email service](https://github.com/Me-AU/usage-monitoring-microservice).
+My teammates and I took Pricegram from product design to a working comparison service and reached the NUST FICS 2023 finals. I built the retail data pipeline. We followed up with [crawler and usability tests](https://github.com/Me-AU/pricegram#testing-pricegram). On another team project, I co-developed [CloudSnap](https://github.com/Me-AU/CloudSnap), a five-service photo gallery. I implemented and tested its [bandwidth and email service](https://github.com/Me-AU/usage-monitoring-microservice).
 
 - [E-commerce price intelligence](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/comparison-records.md) · Pricegram’s offer model and a separate study of retailer terms.
 - [Sports news aggregation](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/sports-feed-mvp.md) · I planned the backend, coordinated two contributors and handed off a workflow for collecting news from team channels.

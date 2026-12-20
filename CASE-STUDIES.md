@@ -30,13 +30,15 @@ We compare governance frameworks in the United States, the European Union and Ch
 
 ## From research to a product
 
-I’m the technical co-founder of [GeMorph](https://me-au.github.io/engineering-case-studies/story-geomorph.html). Our work began with a question about DNA and facial shape. We went on to build a separate investigative AI platform. Both projects ask how much of an output we can trace back to the evidence.
+I’m the technical co-founder of [GeMorph](https://me-au.github.io/engineering-case-studies/story-geomorph.html). Our first research project, DNA-to-Face (D2F), asked how much facial shape we could predict from DNA. We went on to build a separate investigative AI platform. Both projects ask how much of an output we can trace back to the evidence.
 
 Many of my projects began with an idea I brought to the team. I stayed involved as we designed the research, built and tested the software, revised it after failures and evaluated where it could be useful.
 
 **2023 · [Pricegram](https://me-au.github.io/engineering-case-studies/story-pricegram.html)** — As founding data engineer, I developed the product with four teammates and integrated five Pakistani retailers into our comparison search. A missing model number could make two different laptops look interchangeable. Our team reached the NUST FICS finals.
 
-**2025 · GeMorph at NUST** — Our three-person team studied facial shape and appearance using computational genomics and 3D vision. I built tools that showed where a reconstruction lost detail and a reporting app that let users return to a pending request. Our prototype won [first place in the industry category at SEECS Open House](https://www.linkedin.com/posts/ahsan-ullah-tanweer_were-proud-to-announce-that-gemorph-won-activity-7331298245375143937-69jc).
+**2024 · Testing Pricegram and designing D2F** — We followed our retail search project with a study of how students used the interface. At NUST, my research teammates and I began designing the system that would become GeMorph’s first prototype.
+
+**2025 · GeMorph at NUST** — Our three-person team studied facial shape and pigmentation. Navaira Rehman and I co-led the computational investigation. Syeda Fatima Roshan Haneef led the biotechnology research. I built tools that showed where a reconstruction lost detail and a reporting app that let users return to a pending request. Our prototype won [first place in the industry category at SEECS Open House](https://www.linkedin.com/posts/ahsan-ullah-tanweer_were-proud-to-announce-that-gemorph-won-activity-7331298245375143937-69jc).
 
 **2026 · GeMorph** — I co-designed how our investigative AI searches a case and built the checks that link claims to the underlying records. The Punjab Information Technology Board selected [GeMorph](https://www.gemorph.com/) for its Accelerate Punjab incubation programme.
 
@@ -44,7 +46,7 @@ Many of my projects began with an idea I brought to the team. I stayed involved 
 
 | Project | Scope and technical decisions | Inspect the work |
 |---|---|---|
-| GeMorph research | Co-developed the NUST prototype from study design to report delivery. Built the reference mesh, mapped reconstruction errors and tested the reporting workflow. | [Research design](https://github.com/Me-AU/GeMorph/blob/main/RESEARCH.md) · [Recreated app](https://me-au.github.io/engineering-case-studies/app.html) |
+| GeMorph research | Co-led the computational work from study design to evaluation and helped turn the prototype into a reporting app. Built the reference mesh, mapped reconstruction errors and tested the reporting workflow. | [Research design](https://github.com/Me-AU/GeMorph/blob/main/RESEARCH.md) · [Recreated app](https://me-au.github.io/engineering-case-studies/app.html) |
 | Investigative AI | Developed the platform with my team. Connected three retrieval methods and stopped the reviewer from adding claims to a draft. | [Search decisions and reviewer tests](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/evidence-review.md) |
 | Pricegram | Co-developed the comparison service and built five store integrations to distinguish similar models. | [Retailer scripts](https://github.com/Me-AU/pricegram-crawler#the-team-project) · [Checkout example](https://me-au.github.io/engineering-case-studies/price.html) |
 | CloudSnap | Co-developed the five-service gallery. Implemented bandwidth accounting and tested what an alert response actually confirms. | [Seven offline service checks](https://github.com/Me-AU/usage-monitoring-microservice) |

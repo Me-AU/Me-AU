@@ -60,6 +60,14 @@ These six projects run 40 offline Python tests in GitHub Actions. Each badge ope
 
 [Geometry](#locating-error-in-a-mesh-fit) · [Evidence](#claim-evidence-tracer) · [Data engineering](#data-engineering) · [Telemetry](#telemetry-baselines) · [Video](#video-loaders) · [Web services](#cloudsnap-usage-monitoring) · [Browser examples](#more-offline-walkthroughs)
 
+## How the public examples relate to the original work
+
+| Original question | What you can inspect |
+|---|---|
+| Can DNA improve on an average face? | [D2F comparisons](https://github.com/Me-AU/GeMorph/blob/main/RESEARCH.md) explain the limits of the study. The public surface experiment below isolates reconstruction error. |
+| What did we change in a research codebase? | Compare [our changes to SALAI-Net](https://github.com/Me-AU/SALAI-Net) with the scope of the [separate ancestry study](https://github.com/Me-AU/GeMorph/blob/main/RESEARCH.md#ancestry-research). |
+| Why did a question go unanswered? | [Two fictional traces](https://me-au.github.io/engineering-case-studies/story-investigation.html#diagnosis) distinguish a skipped search from a missed passage. The Python evaluation below tests citation rules. |
+
 ## Locating error in a mesh fit
 
 In [Mesh Fit Diagnostics](https://github.com/Me-AU/mesh-fit-diagnostics), compare two nine-point OBJ files.
