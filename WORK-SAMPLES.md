@@ -4,11 +4,11 @@
 
 ## Start here
 
-[Run the 3D study](https://github.com/Me-AU/mesh-fit-diagnostics/tree/main/experiment) · [Test claim retrieval](https://github.com/Me-AU/claim-evidence-tracer/tree/main/evaluation) · [Inspect original team code](#code-i-contributed-to-team-projects)
+[Run the synthetic mesh test](https://github.com/Me-AU/mesh-fit-diagnostics/tree/main/experiment) · [Test retrieval on fictional records](https://github.com/Me-AU/claim-evidence-tracer/tree/main/evaluation) · [Inspect original team code](#code-i-contributed-to-team-projects)
 
 ### Experiments you can reproduce
 
-The GeMorph research raised a question I could test publicly. Can a better average fit hide a worse reconstruction in one region? Change the number of components and inspect the error map. The synthetic experiment tests reconstruction. Predicting a face from DNA requires separate evidence.
+The [DNA-to-Face findings](https://github.com/Me-AU/GeMorph/blob/main/RESEARCH.md#what-our-team-studied) raised a question I could test publicly. Can a better average fit hide a worse reconstruction in one region? Change the number of components and inspect the error map. The synthetic experiment tests reconstruction. Predicting a face from DNA requires separate evidence.
 
 | Start with a question | Inspect the implementation |
 |---|---|

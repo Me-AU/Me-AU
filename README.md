@@ -1,12 +1,18 @@
-**At [GeMorph](https://www.gemorph.com/), we study what DNA can reveal about facial shape and pigmentation.** I co-led the computational research behind DNA-to-Face (D2F), the award-winning NUST prototype that became our company.
+**I’m the technical co-founder of [GeMorph](https://www.gemorph.com/). We study what DNA can reveal about facial shape and pigmentation.** I co-led the computational research behind our award-winning DNA-to-Face prototype at NUST.
 
-My team and I also built investigative AI. I designed checks that let investigators verify when an event happened even when reports disagree about why.
+My team and I also built AI to reconstruct events from conflicting records. I co-designed the search system and built checks that trace each claim to its source.
 
-[D2F study](https://github.com/Me-AU/GeMorph/blob/main/RESEARCH.md) · [Code & tests](https://github.com/Me-AU/Me-AU/blob/main/WORK-SAMPLES.md) · [Portfolio](https://me-au.github.io/engineering-case-studies/) · [Index](https://github.com/Me-AU/Me-AU/blob/main/PROJECTS.md)
+[D2F findings](https://github.com/Me-AU/GeMorph/blob/main/RESEARCH.md#what-our-team-studied) · [Code](https://github.com/Me-AU/Me-AU/blob/main/WORK-SAMPLES.md) · [Demos](https://me-au.github.io/engineering-case-studies/#demos) · [All projects](https://github.com/Me-AU/Me-AU/blob/main/PROJECTS.md)
 
-- **Research** · [GeMorph and 3D vision](#user-content-gemorph--modeling-3d-facial-shape-from-genomic-data) · [Publications](https://github.com/Me-AU/Me-AU/blob/main/README.md#selected-publications)
-- **Applied AI** · [Investigative AI](#user-content-investigative-ai--reconstructing-events-from-conflicting-accounts) · [Solar power](#user-content-industrial-ml--when-does-a-solar-plant-need-inspection)
-- **Data and products** · [Client work](#user-content-client-data-engineering--property-research-across-42-million-rows) · [Pricegram](https://github.com/Me-AU/Me-AU/blob/main/README.md#pricegram--one-laptop-search-across-five-pakistani-retailers) · [Automation and markets](https://github.com/Me-AU/Me-AU/blob/main/README.md#automation-and-financial-analytics)
+| Selected work | What I worked on |
+|---|---|
+| [GeMorph](#user-content-gemorph--modeling-3d-facial-shape-from-genomic-data) | 3D facial models and genomic data |
+| [Investigative AI](#user-content-investigative-ai--reconstructing-events-from-conflicting-accounts) | Search planning and claim verification |
+| [Client work](#user-content-client-data-engineering--property-research-across-42-million-rows) | 4.2 million property and mortgage rows |
+| [Industrial ML](#user-content-industrial-ml--when-does-a-solar-plant-need-inspection) | A digital twin for solar power |
+| [Pricegram](https://github.com/Me-AU/Me-AU/blob/main/README.md#pricegram--one-laptop-search-across-five-pakistani-retailers) | Product search across five retailers |
+| [Automation](https://github.com/Me-AU/Me-AU/blob/main/README.md#automation-and-financial-analytics) | Email, trading tools and scheduled jobs |
+| [Publications](https://github.com/Me-AU/Me-AU/blob/main/README.md#selected-publications) | A 25-study review and a white paper |
 
 <a name="syed-ahsan-ullah-tanweer"></a><a name="selected-work"></a><a name="gemorph--from-a-research-question-to-a-prototype"></a><a name="gemorph--3d-research-and-product-engineering"></a><a name="gemorph--3d-facial-modeling-from-genomic-data"></a><a name="gemorph--from-university-research-to-a-startup"></a><a name="gemorph--from-computational-genomics-to-a-3d-research-prototype"></a><a name="gemorph--modeling-facial-shape-from-genomic-data"></a><a name="gemorph--what-can-dna-tell-us-about-facial-shape"></a>
 
@@ -16,21 +22,23 @@ My team and I also built investigative AI. I designed checks that let investigat
 
 ### [GeMorph · Modeling 3D facial shape from genomic data](https://github.com/Me-AU/GeMorph)
 
-When a DNA search finds no match, could facial traits offer investigators a lead? Our [three-person NUST team](https://vision.seecs.edu.pk/projects/gemorph-generating-3d-facial-models-genomic) explored that question through computational genomics and 3D computer vision.
+When a DNA search finds no match, could physical traits offer investigators a lead? Our [three-person NUST team](https://vision.seecs.edu.pk/projects/gemorph-generating-3d-facial-models-genomic) studied 3D facial shape and pigmentation in separate cohorts. We compared ways to represent a face, looked for genetic associations and tested models for individual traits.
 
-Our reconstructions were closer to the measured faces when we supplied the right group’s average face as a starting point. But we couldn’t reliably choose that group from DNA alone. I built a shared reference from aligned meshes and mapped where our reconstructions lost detail. How much DNA adds beyond an average face remains an open question.
+**The starting face changed the result.** Reconstruction error fell when we supplied the correct group’s average face. We couldn’t reliably choose that group from DNA alone for a new person. I built a shared reference from aligned meshes and mapped where each reconstruction lost detail.
+
+**What did the DNA add?** We still need to compare predictions with the unchanged reference on people held out of training. In [our review of 25 studies](https://github.com/Me-AU/Me-AU/blob/main/README.md#selected-publications), Navaira Rehman and I examined how researchers separate the contribution of the input signal from details a model can generate on its own. We share first authorship of the preprint.
 
 I built and tested the [Flutter and FastAPI reporting workflow](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/prototype-to-report.md). A saved request ID let users close the app during processing and return for the same report.
 
-Our prototype won [first place in the industry category at SEECS Open House 2025](https://www.linkedin.com/posts/ahsan-ullah-tanweer_were-proud-to-announce-that-gemorph-won-activity-7331298245375143937-69jc). In 2026, the Punjab Information Technology Board selected GeMorph for [Accelerate Punjab](https://www.gemorph.com/).
+That prototype became the basis for GeMorph. It won [first place in the industry category at SEECS Open House 2025](https://www.linkedin.com/posts/ahsan-ullah-tanweer_were-proud-to-announce-that-gemorph-won-activity-7331298245375143937-69jc). In 2026, the Punjab Information Technology Board selected GeMorph for [Accelerate Punjab](https://www.gemorph.com/).
 
-In a [separate 3D experiment](https://github.com/Me-AU/mesh-fit-diagnostics#a-reconstruction-experiment) on 32 synthetic surfaces, adding four principal components lowered average error on every surface. On 17, the largest local error grew.
+In a [separate mesh experiment](https://github.com/Me-AU/mesh-fit-diagnostics#a-reconstruction-experiment) on 32 synthetic surfaces, adding four principal components lowered average error on every surface. On 17, the largest local error grew.
 
 [![A cross section and error map show a narrow peak lost during reconstruction of a synthetic surface.](https://raw.githubusercontent.com/Me-AU/mesh-fit-diagnostics/main/experiment/results.svg)](https://github.com/Me-AU/mesh-fit-diagnostics/tree/main/experiment)
 
-*On this synthetic surface, a lower average error masked the loss of a narrow peak.*
+*On this synthetic surface, a lower average error masked the loss of a narrow peak. This test measures reconstruction from a known surface.*
 
-[Study results and limits](https://github.com/Me-AU/GeMorph/blob/main/RESEARCH.md) · [Explore the 3D study](https://me-au.github.io/engineering-case-studies/story-geomorph.html) · [Our 25-study review · How much comes from the input?](https://github.com/Me-AU/Me-AU/blob/main/README.md#selected-publications)
+[Research findings and limitations](https://github.com/Me-AU/GeMorph/blob/main/RESEARCH.md) · [Compare starting faces](https://me-au.github.io/engineering-case-studies/story-geomorph.html#starting-face) · [Full project story](https://me-au.github.io/engineering-case-studies/story-geomorph.html)
 
 <a name="which-claims-can-an-answer-keep"></a><a name="ai-for-investigating-case-records"></a><a name="investigative-ai--tracing-an-answer-to-its-sources"></a><a name="investigative-ai--searching-case-records"></a><a name="investigative-ai--tracing-claims-through-conflicting-evidence"></a><a name="investigative-ai--reconstructing-events-from-conflicting-records"></a>
 
@@ -38,9 +46,9 @@ In a [separate 3D experiment](https://github.com/Me-AU/mesh-fit-diagnostics#a-re
 
 ### [Investigative AI · Reconstructing events from conflicting accounts](https://me-au.github.io/engineering-case-studies/story-investigation.html)
 
-A timestamp can settle when an event happened while reports disagree about why. We built a search planner that adapts to what it finds. I connected SQL queries, graph traversal and text retrieval so investigators can follow a timestamp to an event, its reports and the passages where accounts diverge.
+At GeMorph, we built an investigative platform that can change its next search as evidence comes in. I connected SQL queries, graph traversal and text retrieval. A timestamp can lead to an event, then to related reports and the passages where accounts diverge. [Follow the search from question to finding](https://me-au.github.io/engineering-case-studies/story-investigation.html#workflow).
 
-During testing, our AI reviewer sometimes introduced new claims while correcting an answer. I restricted it to checking claims already in the draft. Investigators could keep a verified timeline and leave the cause open.
+Our AI reviewer sometimes introduced new claims while correcting a draft. I restricted it to checking claims already in the answer. In our fictional example, the records establish a 14-minute delay. The cause remains disputed.
 
 [How the search works](https://me-au.github.io/engineering-case-studies/story-investigation.html#search) · [Explore a fictional investigation](https://me-au.github.io/engineering-case-studies/story-investigation.html#dispute) · [What 38 tests with simulated reviews covered](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/evidence-review.md#what-i-tested)
 
@@ -50,7 +58,7 @@ During testing, our AI reviewer sometimes introduced new claims while correcting
 
 ### [Client data engineering · Property research across 4.2 million rows](https://me-au.github.io/engineering-case-studies/story-data.html)
 
-A lender needed to compare property investors market by market. I designed the collection pipeline and delivered 24 filterable files with **4.2 million property and mortgage rows** across two potentially overlapping groups. The lender could filter one state at a time. If collection stalled in one state, it could resume from saved URLs while the others kept running. [Filter a fictional sample](https://me-au.github.io/engineering-case-studies/story-data.html#state-file).
+I delivered **4.2 million property and mortgage rows in 24 filterable files** so a lender could compare investors across markets. The two groups may overlap. I designed the pipeline so each state could resume from saved URLs while the others kept running. [Filter a fictional sample](https://me-au.github.io/engineering-case-studies/story-data.html#state-file).
 
 **[Marketplace intelligence](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/marketplace-histories.md)** · An effects pedal could sell and disappear from active listings. I started with the product directory and collected transaction histories so the client could rank pedals by units sold and revenue. **3,225 of 6,718** distinct product links showed a sale over 30 days.
 
@@ -62,7 +70,7 @@ A lender needed to compare property investors market by market. I designed the c
 
 ### [Industrial ML · When does a solar plant need inspection?](https://me-au.github.io/engineering-case-studies/story-solar.html)
 
-Weeks of poor output can teach a model to expect too little power. I screened solar plant SCADA readings and trained a behavioral digital twin on healthy operating periods. Operators could compare actual output with what the plant should generate in the same weather. Of the five models I evaluated, a random forest had the lowest mean absolute percentage error.
+A solar plant can underperform for so long that a model learns to treat the shortfall as normal. I screened SCADA readings and trained a behavioral digital twin on healthy periods to estimate what the plant should produce in the same weather. A persistent gap gives operators a reason to inspect the plant. Of five models I evaluated, a random forest had the lowest mean absolute percentage error.
 
 <a name="pricegram--the-data-behind-a-comparison-product"></a><a name="pricegram--nust-fics-2023-finalist"></a><a name="pricegram--one-search-across-five-pakistani-retailers"></a><a name="pricegram--comparing-laptops-across-five-pakistani-retailers"></a>
 
@@ -70,9 +78,9 @@ Weeks of poor output can teach a model to expect too little power. I screened so
 
 ### [Pricegram · One laptop search across five Pakistani retailers](https://me-au.github.io/engineering-case-studies/story-pricegram.html)
 
-Two laptops can match the same processor, memory and storage requirements and still be different models. As Pricegram’s founding data engineer, I developed the comparison service with four teammates. I [built five retailer integrations](https://github.com/Me-AU/pricegram-crawler#the-team-project) that kept model numbers, specifications and seller terms together.
+As founding data engineer, I developed Pricegram with four teammates to help shoppers in Pakistan compare offers. I [built five retailer integrations](https://github.com/Me-AU/pricegram-crawler#the-team-project). Two laptops could match every requested specification and still be different models, so we kept model numbers and seller terms beside each offer.
 
-Our [search engine](https://github.com/Me-AU/pricegram#how-a-shopper-finds-a-product) ranked laptops across seven combinations of three requirements, then checked shortlisted models field by field. We reached the NUST FICS 2023 finals. In a follow-up study, we tested the crawler’s handling of invalid inputs and asked students to find saved products and price history.
+Our [search engine](https://github.com/Me-AU/pricegram#how-a-shopper-finds-a-product) ranked laptops across seven combinations of three requirements, then checked shortlisted models field by field. We reached the NUST FICS 2023 finals. In 2024, we tested the crawler’s handling of invalid inputs and asked students to find saved products and price history.
 
 <a name="automation"></a>
 
@@ -96,6 +104,6 @@ Who can authorize a new use of genomic data when that decision also affects rela
 
 <a name="from-the-engineering-case-studies"></a><a name="geometric-learning--making-model-behavior-easier-to-check"></a><a name="more-projects"></a><a name="try-the-work"></a>
 
-[Research and entrepreneurship](https://github.com/Me-AU/Me-AU/blob/main/CASE-STUDIES.md) · [All 37 engineering cases](https://github.com/Me-AU/engineering-case-studies)
+[Research and entrepreneurship](https://github.com/Me-AU/Me-AU/blob/main/CASE-STUDIES.md) · [All 37 engineering cases](https://github.com/Me-AU/engineering-case-studies) · [Interactive portfolio](https://me-au.github.io/engineering-case-studies/)
 
-For collaborations on computational genomics, 3D vision, investigative AI, model evaluation or data engineering, [reach me on LinkedIn](https://www.linkedin.com/in/ahsan-ullah-tanweer/).
+I’m interested in collaborations on computational genomics, 3D vision, investigative AI and data engineering, especially where a team needs to evaluate a model and build software around it. [Reach me on LinkedIn](https://www.linkedin.com/in/ahsan-ullah-tanweer/).

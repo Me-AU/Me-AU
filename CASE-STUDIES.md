@@ -4,6 +4,8 @@
 
 [Profile](README.md) · [All projects](PROJECTS.md) · [Run the examples](WORK-SAMPLES.md) · [Engineering notes](https://github.com/Me-AU/engineering-case-studies)
 
+I co-founded GeMorph after our NUST team built DNA-to-Face. I co-led the computational research and built the reporting workflow. The question behind that work also runs through my research writing.
+
 ## Selected publications
 
 **How much of a reconstruction comes from the input?** A model might produce a plausible face by returning something close to the average. In our 3D work that makes the reference face a serious competitor. In our review, we looked at how other researchers isolate the contribution of the measurement itself.
@@ -32,7 +34,7 @@ We compare governance frameworks in the United States, the European Union and Ch
 
 I’m the technical co-founder of [GeMorph](https://me-au.github.io/engineering-case-studies/story-geomorph.html). Our first research project, DNA-to-Face (D2F), asked how much facial shape we could predict from DNA. We went on to build a separate investigative AI platform. Both projects ask how much of an output we can trace back to the evidence.
 
-Many of my projects began with an idea I brought to the team. I stayed involved as we designed the research, built and tested the software, revised it after failures and evaluated where it could be useful.
+I brought many of the original ideas to my teams. Together we designed the research, built and tested the software, and revised it as we found weaknesses. At Pricegram that meant following an offer from a retailer’s page to a shopper’s shortlist. At GeMorph it meant following a prediction from the choice of reference face to the report a user could retrieve.
 
 **2023 · [Pricegram](https://me-au.github.io/engineering-case-studies/story-pricegram.html)** — As founding data engineer, I developed the product with four teammates and integrated five Pakistani retailers into our comparison search. A missing model number could make two different laptops look interchangeable. Our team reached the NUST FICS finals.
 

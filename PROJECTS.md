@@ -2,6 +2,8 @@
 
 [Profile](https://github.com/Me-AU/) · [Five project stories](https://me-au.github.io/engineering-case-studies/) · [Try 12 demos](https://me-au.github.io/engineering-case-studies/#demos) · [Run the code](WORK-SAMPLES.md) · [Research and entrepreneurship](CASE-STUDIES.md)
 
+I co-led the computational research behind GeMorph’s DNA-to-Face prototype and helped build its investigative AI platform. Across these projects I’ve worked from study design through model evaluation, software integration and testing.
+
 | Area | Selected work |
 |---|---|
 | [GeMorph](#machine-learning-research-and-3d-vision) | DNA-to-Face (D2F), pigmentation, local ancestry and 3D reporting |
@@ -49,6 +51,8 @@ I developed GeMorph’s investigative AI platform with my team, from search desi
 
 ## Client work
 
+My client work spans data collection, normalization, enrichment and delivery. I design for the day a feed goes offline, a listing disappears or two records disagree. Those cases determine whether a client can trust the final dataset.
+
 For a lender, the deliverable was a set of property files that could be filtered by market. For a trader, it was a [futures dashboard](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/market-research-dashboard.md) that put conflicting signals on the same screen. For an executive, it was an assistant that could prepare a reply and leave the decision to her.
 
 [Explore automation and analytics](https://me-au.github.io/engineering-case-studies/#automation) · [See how I recover interrupted searches](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/scheduled-collection.md) · [Review a project handoff](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/sports-feed-mvp.md)
@@ -72,6 +76,8 @@ The two cohorts in the property files can overlap. The music study counts distin
 <a name="applied-vision-projects"></a>
 
 ## Industrial AI and computer vision
+
+Two questions guide this work. When does a drop in power warrant inspection? Which regions in a thermal image deserve a closer look?
 
 **[How the solar model works](https://me-au.github.io/engineering-case-studies/story-solar.html)** · [Telemetry Baselines](https://github.com/Me-AU/telemetry-baselines) · [Inspect one day of generated readings](https://me-au.github.io/engineering-case-studies/solar.html)
 
