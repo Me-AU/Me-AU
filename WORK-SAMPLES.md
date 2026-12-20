@@ -4,9 +4,13 @@
 
 ## Start here
 
-**Original project code** · [My Czone parser](https://github.com/Me-AU/pricegram-crawler/blob/main/Scraping/Czone/product_scraper.py) · [My CloudSnap handlers](https://github.com/Me-AU/usage-monitoring-microservice/blob/main/app.js) · [More team contributions](#code-i-contributed-to-team-projects)
+**3D vision** · [Inspect my SpiralNet++ adaptation](https://github.com/Me-AU/spiralnet_plus/commit/14e95960e15e7e7a0d271f4704b33038551d1a4a) and [check the scale of the recovered mesh](#geometry-adaptation-checks). [Run the separate synthetic reconstruction experiment](https://github.com/Me-AU/mesh-fit-diagnostics/tree/main/experiment).
 
-**Runnable experiments** · [Run the synthetic mesh test](https://github.com/Me-AU/mesh-fit-diagnostics/tree/main/experiment) · [Test retrieval on fictional records](https://github.com/Me-AU/claim-evidence-tracer/tree/main/evaluation)
+**Genomics** · [Review our SALAI-Net changes](https://github.com/Me-AU/SALAI-Net) for local ancestry inference. This work is separate from the [DNA-to-Face study](https://github.com/Me-AU/GeMorph/blob/main/RESEARCH.md#what-our-team-studied).
+
+**Investigative AI** · [Explore the planner and reviewer](https://me-au.github.io/engineering-case-studies/story-investigation.html#architecture). [Test citation errors on fictional records](https://github.com/Me-AU/claim-evidence-tracer/tree/main/evaluation) in my independent Python implementation.
+
+**Product engineering** · [My Czone parser](https://github.com/Me-AU/pricegram-crawler/blob/main/Scraping/Czone/product_scraper.py) · [My CloudSnap handlers](https://github.com/Me-AU/usage-monitoring-microservice/blob/main/app.js) · [More team contributions](#code-i-contributed-to-team-projects)
 
 ### Experiments you can reproduce
 

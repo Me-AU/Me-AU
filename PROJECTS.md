@@ -2,7 +2,9 @@
 
 [Profile](https://github.com/Me-AU/) · [Five project stories](https://me-au.github.io/engineering-case-studies/) · [Try 12 demos](https://me-au.github.io/engineering-case-studies/#demos) · [Run the code](WORK-SAMPLES.md) · [Research and entrepreneurship](CASE-STUDIES.md)
 
-I co-led the computational research behind GeMorph’s DNA-to-Face prototype. On our investigative AI platform, I co-designed the search planner and built the checks that connect claims to case records. I work with my team from the first research question through design, implementation, testing and delivery.
+I co-led the computational research behind GeMorph’s DNA-to-Face prototype and built its reporting workflow. On our investigative platform, I co-designed how the system searches case records and checks its answers. I work with my team from the initial research question through implementation, testing and delivery.
+
+[Recognition and project teams](https://github.com/Me-AU/Me-AU/blob/main/CASE-STUDIES.md#awards-and-recognition) · [Fintech data engineering](#fintech-data-engineering)
 
 | Area | Selected work |
 |---|---|
@@ -51,7 +53,7 @@ I developed GeMorph’s investigative AI platform with my team, from search desi
 
 ## Client work
 
-I translate a client’s decision into requirements for the data, software and handoff. For a lender, that meant designing state files the team could filter and collection jobs I could restart. For a sports news app, I planned the backend, coordinated two contributors and handed off the collection workflow.
+I planned the backend of a sports news app, coordinated two contributors and handed off the collection workflow. For an industrial client, I delivered nested catalog specifications and 453 linked documents as CSVs within eight hours. The client gave the project five stars and hired me again.
 
 For a lender, the deliverable was a set of property files that could be filtered by market. For a trader, it was a [futures dashboard](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/market-research-dashboard.md) that put conflicting signals on the same screen. For an executive, it was an assistant that could prepare a reply and leave the decision to her.
 
@@ -147,6 +149,11 @@ My teammates and I took Pricegram from product design to a working comparison se
 - [Discrete-event simulation](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/parking-flow-simulation.md) · An AnyLogic model of arrivals, parking and departures.
 
 
+
+### Fintech data engineering
+
+- **[Aawaz AI](https://www.linkedin.com/posts/nustofficial_nust-iamnust-startups-activity-7047086909780561920-x8JO)** · I led the collection and cleaning of more than 50,000 data points for a project on financial inclusion. Our team won the Asian Development Bank’s Tech4Women Challenge.
+- **[Finantler](https://www.youtube.com/watch?v=AWRb_mbQO6k)** · I built the crawler, data pipeline and warehouse for freelancer credit scoring. The team placed third in the 2022 NIC Fintech Hackathon with Allied Bank.
 
 ## Financial analytics and automation
 

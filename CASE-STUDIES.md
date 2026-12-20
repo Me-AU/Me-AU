@@ -6,6 +6,46 @@
 
 I co-founded GeMorph after our NUST team built DNA-to-Face. I co-led the computational research and built the Flutter and FastAPI workflow that let users return to a finished report without keeping the app open. Our prototype raised a question that also shaped my research writing. How much can a model infer from its input, and how would we know?
 
+[Competition results and startup programs](#awards-and-recognition) · [Leadership and mentoring](#leadership-and-mentoring) · [Engineering responsibilities](#my-engineering-and-team-responsibilities)
+
+## Awards and recognition
+
+### GeMorph and DNA-to-Face
+
+**2026 · Startup programs**  
+The Punjab Information Technology Board selected [GeMorph](https://www.gemorph.com/) as one of ten startups in Accelerate Punjab. We joined Cohort 2 of Saudi Arabia’s RDI Virtual Cluster and were selected for NVIDIA Inception and AWS Activate.
+
+**2025 · Research and innovation**  
+Our DNA-to-Face prototype won [first place in the industry category at NUST SEECS Open House](https://www.linkedin.com/posts/ahsan-ullah-tanweer_were-proud-to-announce-that-gemorph-won-activity-7331298245375143937-69jc). Our team placed **second** in the National Centre for Physics’ AI Innovative Ideas Competition in July.
+
+**2024 · Early recognition**  
+Our team placed **second** at the Creative Leadership Conference and reached the **top 16** of the Zindigi Prize.
+
+**From university to startup**  
+We took part in pre-incubation at NUST’s InnoHub and graduated from the National Incubation Center for Aerospace Technologies (NICAT) at NASTP. Alongside technical development, I worked with incubators and partners, prepared pitches and translated research results for nontechnical audiences.
+
+### Earlier project teams
+
+**Aawaz AI · First place, [ADB Tech4Women Challenge](https://www.linkedin.com/posts/nustofficial_nust-iamnust-startups-activity-7047086909780561920-x8JO)**  
+The project explored how alternative data could support access to finance for women-led businesses in Pakistan. As lead data miner, I collected and cleaned more than 50,000 data points on freelancers and helped build the processing pipeline for this HEC-funded project.
+
+**Pricegram · Finalist, [NUST FICS 2023](https://seecs.nust.edu.pk/wp-content/uploads/2025/05/BESE-2025-Graduate-Booklet.pdf#page=33)**  
+I joined four teammates to build a product comparison service. I built the five retailer integrations, designed the central price pipeline and developed the advertising and affiliate revenue model.
+
+**Finantler · Third place, [NIC Fintech Hackathon with Allied Bank, 2022](https://www.youtube.com/watch?v=AWRb_mbQO6k)**  
+I built the data pipeline and warehouse for a freelancer credit-scoring project. My crawler collected more than 10,000 profiles, and the pipeline processed up to 140 data points per minute. I also explored psychometric scoring with guidance from Dr. Seemab Latif.
+
+### Leadership and mentoring
+
+**Client work** · By October 2026, I had worked with at least ten clients on Upwork, earned Top Rated status and recorded a 100% Job Success Score. An industrial catalog project led to a five-star review and repeat work.
+
+I managed interns and partnerships at GeMorph, supervised an intern working on solar telemetry at Spectrave and taught Python to an enterprise client.
+
+- **NUST Educational Community Service** · In 2025 I founded the initiative and coordinated more than 30 final-year students providing career guidance across five schools.
+- **NUST Archery Club** · I led administration as the club rose to second in activity among more than 50 university societies.
+- **SEECS Student Forum** · I directed the HR team during a term in which the council resolved eight financial cases and over 15 academic or departmental issues.
+- **Science Bee and NUST Science Society** · I led the 23-volunteer Mathelatics team and managed a 133-volunteer scavenger hunt across 15 locations for about 500 participants.
+
 ## Selected publications
 
 **How much of a reconstruction comes from the input?** A model might produce a plausible face by returning something close to the average. In our 3D work that makes the reference face a serious competitor. In our review, we looked at how other researchers isolate the contribution of the measurement itself.
