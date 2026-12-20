@@ -2,7 +2,7 @@
 
 [Profile](https://github.com/Me-AU/) · [Five project stories](https://me-au.github.io/engineering-case-studies/) · [Try 12 demos](https://me-au.github.io/engineering-case-studies/#demos) · [Run the code](WORK-SAMPLES.md) · [Research and entrepreneurship](CASE-STUDIES.md)
 
-I co-led the computational research behind GeMorph’s DNA-to-Face prototype and helped build its investigative AI platform. Across these projects I’ve worked from study design through model evaluation, software integration and testing.
+I co-led the computational research behind GeMorph’s DNA-to-Face prototype. On our investigative AI platform, I co-designed the search planner and built the checks that connect claims to case records. I work with my team from the first research question through design, implementation, testing and delivery.
 
 | Area | Selected work |
 |---|---|
@@ -51,7 +51,7 @@ I developed GeMorph’s investigative AI platform with my team, from search desi
 
 ## Client work
 
-My client work spans data collection, normalization, enrichment and delivery. I design for the day a feed goes offline, a listing disappears or two records disagree. Those cases determine whether a client can trust the final dataset.
+I translate a client’s decision into requirements for the data, software and handoff. For a lender, that meant designing state files the team could filter and collection jobs I could restart. For a sports news app, I planned the backend, coordinated two contributors and handed off the collection workflow.
 
 For a lender, the deliverable was a set of property files that could be filtered by market. For a trader, it was a [futures dashboard](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/market-research-dashboard.md) that put conflicting signals on the same screen. For an executive, it was an assistant that could prepare a reply and leave the decision to her.
 
