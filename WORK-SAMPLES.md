@@ -4,9 +4,11 @@
 
 ## Start here
 
+[Run the 3D study](https://github.com/Me-AU/mesh-fit-diagnostics/tree/main/experiment) · [Test claim retrieval](https://github.com/Me-AU/claim-evidence-tracer/tree/main/evaluation) · [Inspect original team code](#code-i-contributed-to-team-projects)
+
 ### Experiments you can reproduce
 
-Change one condition, inspect the result and compare it with the saved output. The first experiment tests reconstruction on synthetic surfaces. Predicting a face from DNA is a separate research question.
+The GeMorph research raised a question I could test publicly. Can a better average fit hide a worse reconstruction in one region? Change the number of components and inspect the error map. The synthetic experiment tests reconstruction. Predicting a face from DNA requires separate evidence.
 
 | Start with a question | Inspect the implementation |
 |---|---|
@@ -25,7 +27,7 @@ The [original project decisions](https://github.com/Me-AU/Me-AU/blob/main/CASE-S
 
 **Research adaptations** · In [SpiralNet++ and 3D-CGAN](#geometry-adaptation-checks), I tested scale restoration and the shape of a discriminator’s output on a final batch of one. Both sections credit the original implementations.
 
-**Private systems** · The engineering notes describe [38 response composition tests with simulated reviews](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/evidence-review.md#what-i-tested) and [Flutter and FastAPI report handling](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/prototype-to-report.md). These describe tests on the original projects. The experiments below are independent public implementations.
+**Private systems** · The engineering notes describe [38 response composition tests with simulated reviews](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/evidence-review.md#what-i-tested) and [Flutter and FastAPI report handling](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/prototype-to-report.md). These describe tests on the original projects. The experiments above are independent public implementations.
 
 [Open the interactive demos](https://me-au.github.io/engineering-case-studies/#demos) · [Review the original project decisions](https://github.com/Me-AU/Me-AU/blob/main/CASE-STUDIES.md)
 

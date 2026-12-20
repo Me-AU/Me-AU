@@ -2,16 +2,16 @@
 
 [Profile](https://github.com/Me-AU/) · [Five project stories](https://me-au.github.io/engineering-case-studies/) · [Try 12 demos](https://me-au.github.io/engineering-case-studies/#demos) · [Run the code](WORK-SAMPLES.md) · [Research and entrepreneurship](CASE-STUDIES.md)
 
-| Area | What I built or studied |
+| Area | Selected work |
 |---|---|
-| [GeMorph](#machine-learning-research-and-3d-vision) | Co-designed a NUST study of DNA and 3D facial shape. Built the reference face, error maps and reporting app. |
-| [Investigative AI](#ai-agents-and-intelligent-systems) | Connected search across SQL, graphs and text so investigators can trace disputed claims to the case file. |
-| [Industrial AI](#industrial-ai-and-computer-vision) | Modeled healthy solar output to flag unexplained shortfalls and studied overlapping detections in thermal images. |
-| [Client work](#client-work) | Delivered 4.2 million property and mortgage rows across two potentially overlapping groups. Tracked sales after marketplace listings disappeared. |
-| [Data engineering](#data-engineering-and-intelligence) | Built collection workflows that resume interrupted jobs and preserve changes between snapshots. |
-| [Products](#product-and-software-engineering) | Integrated five retailers for Pricegram and built CloudSnap’s bandwidth and alert service. |
-| [Automation and markets](#financial-analytics-and-automation) | Built a futures dashboard and a recurring search monitor. My [email assistant](#automation-and-analytics) left approval with the executive. |
-| [Publications](CASE-STUDIES.md#selected-publications) | Shared first authorship on a review preprint covering 25 studies and co-authored a white paper on genomic data governance. |
+| [GeMorph](#machine-learning-research-and-3d-vision) | DNA, facial shape and a 3D reporting prototype |
+| [Investigative AI](#ai-agents-and-intelligent-systems) | Case search and claim review across conflicting records |
+| [Industrial AI](#industrial-ai-and-computer-vision) | Solar performance and thermal inspection |
+| [Client work](#client-work) | Property research and marketplace sales histories |
+| [Data engineering](#data-engineering-and-intelligence) | Resumable collection and change tracking |
+| [Products](#product-and-software-engineering) | Pricegram retail search and CloudSnap photo sharing |
+| [Automation and markets](#financial-analytics-and-automation) | Futures analysis, scheduled searches and an [email assistant](#automation-and-analytics) |
+| [Publications](CASE-STUDIES.md#selected-publications) | A 25-study review preprint and a genomic governance white paper |
 
 <a name="research-and-geometric-learning"></a>
 
@@ -19,7 +19,7 @@
 
 **[From research to GeMorph](https://me-au.github.io/engineering-case-studies/story-geomorph.html)** · [GeMorph](https://github.com/Me-AU/GeMorph) · [NUST project record](https://vision.seecs.edu.pk/projects/gemorph-generating-3d-facial-models-genomic) · [Research design](https://github.com/Me-AU/GeMorph/blob/main/RESEARCH.md) · [Explore the 3D surface](https://me-au.github.io/engineering-case-studies/geometry.html)
 
-Our [NUST prototype](https://vision.seecs.edu.pk/projects/gemorph-generating-3d-facial-models-genomic) won first place in the industry category at SEECS Open House 2025. I co-designed the study, worked on modeling and built [tools for evaluating reconstructions](https://github.com/Me-AU/mesh-fit-diagnostics). In related geometric deep learning work, I checked whether the evaluator could recover a known displacement after restoring the original coordinate scale in [SpiralNet++](https://github.com/Me-AU/spiralnet_plus) and model interfaces in [3D-CGAN](https://github.com/Me-AU/3D-CGAN).
+Our [NUST prototype](https://vision.seecs.edu.pk/projects/gemorph-generating-3d-facial-models-genomic) won first place in the industry category at SEECS Open House 2025. My team and I designed the study, developed the models and built the reporting prototype. I built [tools for evaluating reconstructions](https://github.com/Me-AU/mesh-fit-diagnostics). In related geometric deep learning work, I checked whether the evaluator could recover a known displacement after restoring the original coordinate scale in [SpiralNet++](https://github.com/Me-AU/spiralnet_plus) and model interfaces in [3D-CGAN](https://github.com/Me-AU/3D-CGAN).
 
 [Reproduce the held-out surface experiment](https://github.com/Me-AU/mesh-fit-diagnostics/tree/main/experiment) · [Check triangle ordering](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/mesh-reference-geometry.md)
 
@@ -35,7 +35,7 @@ Our [NUST prototype](https://vision.seecs.edu.pk/projects/gemorph-generating-3d-
 
 **[See an investigation unfold](https://me-au.github.io/engineering-case-studies/story-investigation.html)** · [Claim Evidence Tracer](https://github.com/Me-AU/claim-evidence-tracer) · [Review the sources](https://me-au.github.io/engineering-case-studies/evidence.html)
 
-On our investigation platform, my team and I combined structured records, graph traversal and text retrieval. I built the review logic that ties a statement back to its source. [Inspect the independent evidence evaluation](https://github.com/Me-AU/claim-evidence-tracer/tree/main/evaluation).
+I developed GeMorph’s investigative AI platform with my team, from search design through response evaluation. We combined structured records, graph traversal and text retrieval. I built the review logic that ties a statement back to its source. [Inspect the independent evidence evaluation](https://github.com/Me-AU/claim-evidence-tracer/tree/main/evaluation).
 
 - [Investigative AI and evidence review](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/evidence-review.md) · Search planning across SQL, graphs and text, with citations tied to individual claims.
 - [Executive inbox automation](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/inbox-workflow.md) · A Python workflow for Gmail attachments, labels, draft replies and Calendar availability.
@@ -49,11 +49,11 @@ For a lender, the deliverable was a set of property files that could be filtered
 
 [Explore automation and analytics](https://me-au.github.io/engineering-case-studies/#automation) · [See how I recover interrupted searches](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/scheduled-collection.md) · [Review a project handoff](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/sports-feed-mvp.md)
 
-| Client question | What I delivered | Explore |
-|---|---|---|
-| How can a lender research property investors market by market? | State files with filterable property and mortgage records. The pipeline saved **4,210,184 rows** across two cohorts and could resume a single state. | [Filter a fictional state file](https://me-au.github.io/engineering-case-studies/story-data.html#state-file) |
-| Which effects pedals sold, and which accounted for the most sales revenue? | A 30-day analysis built from product histories so sales still counted after listings disappeared. **3,225 of 6,718** distinct product links showed a sale. | [How I measured demand](https://me-au.github.io/engineering-case-studies/story-data.html#marketplace) |
-| Which messages can an executive delegate without giving up approval? | A Gmail and Calendar assistant that filed routine mail, prepared threaded drafts and suggested meeting times. | [Design and scheduling limits](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/inbox-workflow.md) |
+| Client question | What I delivered |
+|---|---|
+| How can a lender compare markets? | Filterable state files with **4,210,184 property and mortgage rows** across two cohorts. Collection could resume by state. [Filter a fictional state file](https://me-au.github.io/engineering-case-studies/story-data.html#state-file) |
+| Which pedals led in units and revenue? | Product histories included expired listings. **3,225 of 6,718** distinct links showed a sale in 30 days. [How I measured demand](https://me-au.github.io/engineering-case-studies/story-data.html#marketplace) |
+| What can an executive delegate? | Gmail filing, threaded drafts and Calendar suggestions. She retained approval. [Design and scheduling limits](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/inbox-workflow.md) |
 
 The two cohorts in the property files can overlap. The music study counts distinct links. Interactive examples use fictional data.
 
@@ -130,7 +130,7 @@ For the collection system I split work by state and resumed from URLs saved to d
 
 **[Inside Pricegram](https://me-au.github.io/engineering-case-studies/story-pricegram.html)** · [Pricegram](https://github.com/Me-AU/pricegram) · [Retailer code](https://github.com/Me-AU/pricegram-crawler) · [Compare two offers](https://me-au.github.io/engineering-case-studies/price.html)
 
-I co-designed Pricegram on the founding team and built its retail data pipeline. We reached the NUST FICS 2023 finals. For [CloudSnap](https://github.com/Me-AU/CloudSnap), I co-designed the gallery architecture and built its [bandwidth and email service](https://github.com/Me-AU/usage-monitoring-microservice).
+My teammates and I took Pricegram from product design to a working comparison service and reached the NUST FICS 2023 finals. I built the retail data pipeline. On another team project, I co-developed [CloudSnap](https://github.com/Me-AU/CloudSnap), a five-service photo gallery. I implemented and tested its [bandwidth and email service](https://github.com/Me-AU/usage-monitoring-microservice).
 
 - [E-commerce price intelligence](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/comparison-records.md) · Pricegram’s offer model and a separate study of retailer terms.
 - [Sports news aggregation](https://github.com/Me-AU/engineering-case-studies/blob/main/cases/sports-feed-mvp.md) · I planned the backend, coordinated two contributors and handed off a workflow for collecting news from team channels.
